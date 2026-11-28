@@ -31,7 +31,7 @@
       ],
       "topics": [],
       "stars": 1,
-      "stars_7d": 0,
+      "stars_7d": 1,
       "added_at": "2026-11-21T19:27:13Z",
       "updated_at": "2026-11-21T10:54:48Z",
       "readme": "readmes/finder42lab--securo-tbank-sync--973809f0c42a358895eaed04954668350366f737.md",
@@ -201,21 +201,21 @@
     {
       "id": "marceltov/securo-ing-fints",
       "repository": "https://github.com/marceltov/securo-ing-fints",
-      "release": "v0.2.0",
-      "commit": "82874fba0206b9f8f3afa12a5887e4ada297b1f9",
-      "manifest": "manifests/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.json",
-      "manifest_sha256": "440b8f7df642e14391afdde4cbbe15fdb0c04b24357f62d384db70baf3578040",
+      "release": "v0.3.0",
+      "commit": "09d70e189d22ba9370372f40f6efa8b846015113",
+      "manifest": "manifests/marceltov--securo-ing-fints--09d70e189d22ba9370372f40f6efa8b846015113.json",
+      "manifest_sha256": "7f858475276f8b649fe3746f237460f5e4e79cd540d7fed150cd9a91b57a272a",
       "name": {
         "en": "ING Germany (FinTS)",
         "de": "ING Deutschland (FinTS)"
       },
       "description": {
-        "en": "Read-only ING Germany sync over FinTS: Girokonto with pending entries, Extra-Konten and Direkt-Depot positions with their buy-in, with readable payees and descriptions.",
-        "de": "Lesender ING-Abruf über FinTS: Girokonto mit vorgemerkten Umsätzen, Extra-Konten und Direkt-Depot-Positionen mit Einstandskurs, mit lesbaren Empfängern und Verwendungszwecken."
+        "en": "Read-only ING Germany sync over FinTS: Girokonto with pending entries, Extra-Konten and Direkt-Depot positions with their buy-in; entries named as the ING app lists them, the purpose text in the notes.",
+        "de": "Lesender ING-Abruf über FinTS: Girokonto mit vorgemerkten Umsätzen, Extra-Konten und Direkt-Depot-Positionen mit Einstandskurs; Umsätze benannt wie in der ING-App, der Verwendungszweck in den Notizen."
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "license": "MIT",
-      "min_securo_version": "0.20.0",
+      "min_securo_version": "0.23.0",
       "contributes": {
         "integrations": 1
       },
@@ -233,19 +233,19 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-23T07:52:24Z",
-      "updated_at": "2026-11-24T08:42:34Z",
-      "readme": "readmes/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.md",
-      "readme_sha256": "3c4b0d92bb8c48fcfacad7687941767474096c108e33c13a4cdc3277317b8b77",
-      "archive": "archives/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.tar.gz",
-      "archive_sha256": "341f2fe9ecb2d28b2eaa3f16ee9ddf3ec04e0565c7679d3a2b7fb763decfcdc4"
+      "updated_at": "2026-11-28T22:29:38Z",
+      "readme": "readmes/marceltov--securo-ing-fints--09d70e189d22ba9370372f40f6efa8b846015113.md",
+      "readme_sha256": "4b412dd5d6a02a63132f3e61afa9a7d963e9fa18c17d1cf1a7047bbbbf575de5",
+      "archive": "archives/marceltov--securo-ing-fints--09d70e189d22ba9370372f40f6efa8b846015113.tar.gz",
+      "archive_sha256": "b5b235529e635185d7bcea518faae50fe88d53d1a049eadb2ead44a4479c7118"
     },
     {
       "id": "marceltov/securo-trade-republic",
       "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.2.3",
-      "commit": "f256929e0aa7f7e541ca3bad9b73246b12fb6c12",
-      "manifest": "manifests/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.json",
-      "manifest_sha256": "30d120b4d5ef908f550f1262f9f0303cfc9f168db1a76b0a018b1e6920c4e3a3",
+      "release": "v0.3.1",
+      "commit": "6479069c04481d22643e221e133a72139e81c554",
+      "manifest": "manifests/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.json",
+      "manifest_sha256": "1f9dd016e1c1b3317d1610af96b89907df0fc63ce5c36d3594bea49c39b640f5",
       "name": {
         "en": "Trade Republic",
         "de": "Trade Republic"
@@ -254,9 +254,9 @@
         "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
         "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
       },
-      "version": "0.2.3",
+      "version": "0.3.1",
       "license": "MIT",
-      "min_securo_version": "0.20.0",
+      "min_securo_version": "0.23.0",
       "contributes": {
         "integrations": 1
       },
@@ -273,11 +273,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-11-24T07:26:21Z",
-      "readme": "readmes/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.md",
-      "readme_sha256": "3e3b39e82e85bcde7bb7ac1b27def2a0d7acec17ea85ff0f15f4ecfe3b517bc6",
-      "archive": "archives/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.tar.gz",
-      "archive_sha256": "2ffa96bbad1b1d2e7a1db903002591e052cb2135d3e0a57b14d5cdb1d12fe9d6"
+      "updated_at": "2026-11-28T22:52:05Z",
+      "readme": "readmes/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.md",
+      "readme_sha256": "e6ef76ca4e11f370a243735d55e47c4eb74a4c2d1196f02d721cf864ce09712b",
+      "archive": "archives/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.tar.gz",
+      "archive_sha256": "e049634cc1e2c2b2dce1218716c7371427be486f41b226442eee7a0aa901a4fc"
     },
     {
       "id": "nunomluz/securo-kraken",
