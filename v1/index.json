@@ -242,10 +242,10 @@
     {
       "id": "marceltov/securo-trade-republic",
       "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.3.1",
-      "commit": "6479069c04481d22643e221e133a72139e81c554",
-      "manifest": "manifests/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.json",
-      "manifest_sha256": "1f9dd016e1c1b3317d1610af96b89907df0fc63ce5c36d3594bea49c39b640f5",
+      "release": "v0.3.2",
+      "commit": "e21625c221a0de16ca45f435b6c8dd5540de82b6",
+      "manifest": "manifests/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.json",
+      "manifest_sha256": "fbd823be9e4dd534d80e77fab49e65c754397f071cf3a6b6307bbb4848f66d52",
       "name": {
         "en": "Trade Republic",
         "de": "Trade Republic"
@@ -254,7 +254,7 @@
         "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
         "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
       },
-      "version": "0.3.1",
+      "version": "0.3.2",
       "license": "MIT",
       "min_securo_version": "0.23.0",
       "contributes": {
@@ -273,11 +273,53 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-11-28T22:52:05Z",
-      "readme": "readmes/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.md",
+      "updated_at": "2026-11-29T09:07:01Z",
+      "readme": "readmes/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.md",
       "readme_sha256": "e6ef76ca4e11f370a243735d55e47c4eb74a4c2d1196f02d721cf864ce09712b",
-      "archive": "archives/marceltov--securo-trade-republic--6479069c04481d22643e221e133a72139e81c554.tar.gz",
-      "archive_sha256": "e049634cc1e2c2b2dce1218716c7371427be486f41b226442eee7a0aa901a4fc"
+      "archive": "archives/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.tar.gz",
+      "archive_sha256": "ae9c721d7029a59ecbf82a2800d8fc31de3211363cf148da5b1794cb62ede3ad"
+    },
+    {
+      "id": "moonmaia/securo-pierre",
+      "repository": "https://github.com/moonmaia/securo-pierre",
+      "release": "v0.2.0",
+      "commit": "c838f637c9b526035b1f0322768021182e5c9d9e",
+      "manifest": "manifests/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.json",
+      "manifest_sha256": "9738aceaa68899f65e0f3ddc1fe5615bef98b5a68d1943faa7b324f9380d99bd",
+      "name": {
+        "en": "Pierre Finance (unofficial)",
+        "pt-BR": "Pierre Finance (não oficial)"
+      },
+      "description": {
+        "en": "Sync your Open Finance accounts, balances, transactions, card bills and installments from Pierre Finance. Bank logos load from cdn.pluggy.ai.",
+        "pt-BR": "Sincroniza contas, saldos, transações, faturas e parcelamentos do Open Finance pelo Pierre Finance. Os logos dos bancos são carregados de cdn.pluggy.ai."
+      },
+      "version": "0.2.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.23.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "open-finance-brasil",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-11-29T17:50:30Z",
+      "updated_at": "2026-11-29T17:42:18Z",
+      "readme": "readmes/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.md",
+      "readme_sha256": "85183ac6ec7676c33105b65d21d3c8f59585fba06d575c7086265a1c299d4fad",
+      "archive": "archives/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.tar.gz",
+      "archive_sha256": "6fb0ea3e4c58908ceccb46baeda4afe06ce04ccf47ae2b9ff0dfaf4ad4962c81"
     },
     {
       "id": "nunomluz/securo-kraken",

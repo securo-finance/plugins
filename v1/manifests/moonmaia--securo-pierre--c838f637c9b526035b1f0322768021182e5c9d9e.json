@@ -1,0 +1,65 @@
+{
+  "id": "moonmaia/securo-pierre",
+  "name": {"en": "Pierre Finance (unofficial)", "pt-BR": "Pierre Finance (não oficial)"},
+  "description": {
+    "en": "Sync your Open Finance accounts, balances, transactions, card bills and installments from Pierre Finance. Bank logos load from cdn.pluggy.ai.",
+    "pt-BR": "Sincroniza contas, saldos, transações, faturas e parcelamentos do Open Finance pelo Pierre Finance. Os logos dos bancos são carregados de cdn.pluggy.ai."
+  },
+  "version": "0.2.0",
+  "repository": "https://github.com/moonmaia/securo-pierre",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.23.0",
+  "runtime": {"entrypoint": "pierre_finance.plugin:plugin"},
+  "network": [
+    {
+      "host": "www.pierre.finance",
+      "purpose": {
+        "en": "Read your accounts, balances, transactions, card bills and installments from Pierre's API, and ask Pierre to refresh them from your banks.",
+        "pt-BR": "Ler suas contas, saldos, transações, faturas e parcelamentos pela API do Pierre, e pedir ao Pierre que os atualize a partir dos seus bancos."
+      }
+    },
+    {
+      "host": "pierre.finance",
+      "purpose": {
+        "en": "The same Pierre API on its bare domain, used only if Pierre redirects there.",
+        "pt-BR": "A mesma API do Pierre no domínio sem www, usada só se o Pierre redirecionar para lá."
+      }
+    },
+    {
+      "host": "cdn.pluggy.ai",
+      "purpose": {
+        "en": "Bank logo images shown next to your accounts. Your browser loads them from Pluggy's image server (Pierre's data provider). No account or financial data is sent; Pluggy only sees that a logo was requested, from your IP address.",
+        "pt-BR": "Logos dos bancos exibidos ao lado das suas contas. Seu navegador os carrega do servidor de imagens da Pluggy (provedora de dados do Pierre). Nenhum dado de conta ou financeiro é enviado; a Pluggy só vê que um logo foi pedido, a partir do seu IP."
+      }
+    }
+  ],
+  "contributes": {
+    "integrations": [
+      {
+        "key": "pierre",
+        "name": {"en": "Pierre Finance (unofficial)", "pt-BR": "Pierre Finance (não oficial)"},
+        "description": {
+          "en": "Paste your Pierre API key (sk-...); it needs an active Pierre subscription. The first sync imports all the history Pierre holds. Leave 'Import from' empty unless you want to skip older history.",
+          "pt-BR": "Cole sua chave de API do Pierre (sk-...); ela exige uma assinatura ativa do Pierre. A primeira sincronização importa todo o histórico que o Pierre guarda. Deixe 'Importar a partir de' vazio, a menos que queira pular o histórico mais antigo."
+        },
+        "auth": "credentials",
+        "fields": [
+          {"key": "api_key", "label": {"en": "Pierre API key", "pt-BR": "Chave de API do Pierre"}, "secret": true},
+          {"key": "start_date", "label": {"en": "Import from (YYYY-MM-DD, optional)", "pt-BR": "Importar a partir de (AAAA-MM-DD, opcional)"}, "required": false}
+        ],
+        "sync_minutes": 60,
+        "provides": ["accounts", "transactions", "bills"],
+        "complete_feed": true,
+        "routines": [
+          {
+            "key": "refresh",
+            "name": {"en": "Refresh from banks", "pt-BR": "Atualizar dos bancos"},
+            "description": {"en": "Asks Pierre to fetch fresh data from your banks.", "pt-BR": "Pede ao Pierre dados novos dos seus bancos."},
+            "every_minutes": 720,
+            "timeout_seconds": 60
+          }
+        ]
+      }
+    ]
+  }
+}
