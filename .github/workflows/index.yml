@@ -49,6 +49,8 @@ jobs:
       - name: Build the index
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Plugins kept out of the index, one rule per line; a secret, so the list isn't public.
+          HIDDEN_PLUGINS: ${{ secrets.HIDDEN_PLUGINS }}
         run: |
           cp site/v1/state.json "$RUNNER_TEMP/state.json" 2>/dev/null || true
           rm -rf site/v1

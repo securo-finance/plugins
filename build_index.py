@@ -24,6 +24,7 @@ import io
 import subprocess
 import sys
 import tarfile
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -229,6 +230,55 @@ def load_revoked(path: Path) -> dict[str, str]:
     return {item["id"]: item.get("reason", "") for item in json.loads(path.read_text())}
 
 
+#: The environment variable holding the hidden list. It is kept as a secret, never in this repository,
+#: so the rules aren't public: the code below is, the list isn't.
+HIDDEN_ENV = "HIDDEN_PLUGINS"
+
+
+def _fold(text: str) -> str:
+    """Lowercase without accents, so `Pierre`, `PIERRE` and `Piérre` read the same."""
+    decomposed = unicodedata.normalize("NFKD", text.casefold())
+    return "".join(c for c in decomposed if not unicodedata.combining(c))
+
+
+def load_hidden(value: str | None) -> tuple[frozenset[str], tuple[str, ...]]:
+    """The hidden list, one rule per line (or comma separated): `owner/repo` hides that plugin,
+    anything else is a word that hides every plugin whose id, name, description or topics contain it."""
+    ids, words = set(), []
+    for rule in re.split(r"[\n,]", value or ""):
+        rule = _fold(rule.strip())
+        if not rule or rule.startswith("#"):
+            continue
+        if ID_PATTERN.match(rule):
+            ids.add(rule)
+        else:
+            words.append(rule)
+    return frozenset(ids), tuple(words)
+
+
+def _all_text(value) -> list[str]:
+    if isinstance(value, str):
+        return [value]
+    if isinstance(value, dict):
+        return [t for item in value.values() for t in _all_text(item)]
+    if isinstance(value, list):
+        return [t for item in value for t in _all_text(item)]
+    return []
+
+
+def is_hidden(hidden: tuple[frozenset[str], tuple[str, ...]], manifest: dict, repo: dict | None = None) -> bool:
+    """Whether the plugin matches the hidden list, in any locale of its text."""
+    ids, words = hidden
+    if _fold(manifest["id"]) in ids:
+        return True
+    if not words:
+        return False
+    repo = repo or {}
+    text = _fold(" ".join([manifest["id"], *_all_text(manifest.get("name")), *_all_text(manifest.get("description")),
+                           repo.get("description") or "", *repo.get("topics", [])]))
+    return any(word in text for word in words)
+
+
 # --- local ------------------------------------------------------------------
 
 def _git_commit(folder: Path) -> str:
@@ -347,11 +397,18 @@ def _github_icon(gh: GitHub, full: str, commit: str) -> bytes | None:
     return None
 
 
-def build_github(gh: GitHub, out: Output, state: dict) -> tuple[int, dict]:
-    """Lists every tagged repository at the commit of its latest release."""
-    today, failed, seen = now(), 0, {}
+def build_github(gh: GitHub, out: Output, state: dict,
+                 hidden: tuple[frozenset[str], tuple[str, ...]] = (frozenset(), ())) -> tuple[int, int, dict]:
+    """Lists every tagged repository at the commit of its latest release, but the hidden ones.
+
+    A hidden plugin leaves no trace in what is published: nothing of it is copied, the log doesn't
+    name it and the state forgets it. Only the count is printed."""
+    today, failed, skipped, seen = now(), 0, 0, {}
     for repo in gh.repositories():
         full = repo["full_name"]
+        if _fold(full) in hidden[0]:
+            skipped += 1
+            continue
         try:
             try:
                 release = gh.json(f"/repos/{full}/releases/latest")
@@ -363,6 +420,9 @@ def build_github(gh: GitHub, out: Output, state: dict) -> tuple[int, dict]:
             commit = gh.json(f"/repos/{full}/commits/{urllib.parse.quote(tag, safe='')}")["sha"]
             body = gh.get(f"https://raw.githubusercontent.com/{full}/{commit}/{MANIFEST_FILE}", limit=MAX_MANIFEST_BYTES)
             manifest = check_manifest(body, plugin_id=full.lower(), repository=repo["html_url"])
+            if is_hidden(hidden, manifest, repo):
+                skipped += 1
+                continue
             try:
                 readme = gh.get(f"/repos/{full}/readme?ref={commit}", accept="application/vnd.github.raw")
             except (urllib.error.HTTPError, Invalid):
@@ -387,7 +447,7 @@ def build_github(gh: GitHub, out: Output, state: dict) -> tuple[int, dict]:
         except (Invalid, urllib.error.URLError, KeyError, ValueError) as exc:
             print(f"✗ {full}: {exc}", file=sys.stderr)
             failed += 1
-    return failed, seen
+    return failed, skipped, seen
 
 
 def load_state(source: str | None) -> dict:
@@ -414,16 +474,18 @@ def main() -> int:
     args = parser.parse_args()
 
     out = Output(args.out)
+    hidden_count = 0
     if args.mode == "local":
         if not args.paths:
             parser.error("local mode needs at least one plugin folder")
         failed = build_local(args.paths, out)
         index = out.write(load_revoked(args.revoked))
     else:
-        failed, state = build_github(GitHub(os.environ.get("GITHUB_TOKEN")), out, load_state(args.state))
+        failed, hidden_count, state = build_github(GitHub(os.environ.get("GITHUB_TOKEN")), out, load_state(args.state),
+                                                   load_hidden(os.environ.get(HIDDEN_ENV)))
         (out.v1 / "state.json").write_text(json.dumps(state, indent=1) + "\n")
         index = out.write(load_revoked(args.revoked))
-    print(f"{len(out.entries)} plugin(s) in {index}, {failed} skipped")
+    print(f"{len(out.entries)} plugin(s) in {index}, {failed} skipped, {hidden_count} hidden")
     return 1 if args.mode == "local" and failed else 0
 
 

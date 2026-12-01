@@ -208,5 +208,74 @@ class Revoked(unittest.TestCase):
         self.assertEqual(index["plugins"][0]["revoked_reason"], "Matches far too much")
 
 
+class FakeIndexGitHub(FakeGitHub):
+    """Repositories with the topic, each with a release and the example manifest under its own id."""
+
+    def __init__(self, repos: dict[str, dict]) -> None:
+        super().__init__({})
+        self.repos = repos
+
+    def repositories(self) -> list[dict]:
+        return [{"full_name": full, "html_url": f"https://github.com/{full}", "stargazers_count": 0,
+                 "topics": ["securo-plugin", *info.get("topics", [])], "description": info.get("about")}
+                for full, info in self.repos.items()]
+
+    def json(self, url: str):
+        self.asked.append(url)
+        if url.endswith("/releases/latest"):
+            return {"tag_name": "v1.0.0", "published_at": None}
+        return {"sha": "1" * 40}
+
+    def get(self, url: str, *, accept: str = "", limit: int | None = None) -> bytes:
+        self.asked.append(url)
+        for full, info in self.repos.items():
+            if url.startswith(f"https://raw.githubusercontent.com/{full}/") and url.endswith("/securo-plugin.json"):
+                data = json.loads((EXAMPLE / "securo-plugin.json").read_text())
+                data |= {"id": full.lower(), "repository": f"https://github.com/{full}"} | info.get("manifest", {})
+                return json.dumps(data).encode()
+        raise urllib.error.HTTPError(url, 404, "error", None, None)  # type: ignore[arg-type]
+
+
+class Hidden(unittest.TestCase):
+    def run_index(self, repos: dict, rules: str):
+        gh, out, log = FakeIndexGitHub(repos), build_index.Output(Path(tempfile.mkdtemp())), io.StringIO()
+        with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            failed, hidden, state = build_index.build_github(  # type: ignore[arg-type]
+                gh, out, {}, build_index.load_hidden(rules))
+        self.assertEqual(failed, 0, log.getvalue())
+        return [e["id"] for e in out.entries], hidden, state, log.getvalue(), gh, out
+
+    def test_no_list_hides_nothing(self):
+        ids, hidden, *_ = self.run_index({"maria/casa": {}, "rival/sync": {}}, "")
+        self.assertEqual((ids, hidden), (["maria/casa", "rival/sync"], 0))
+
+    def test_an_exact_id_is_hidden_before_anything_of_it_is_fetched(self):
+        ids, hidden, state, log, gh, _ = self.run_index({"maria/casa": {}, "Rival/Sync": {}}, "rival/sync")
+        self.assertEqual((ids, hidden), (["maria/casa"], 1))
+        self.assertNotIn("rival/sync", log.lower())
+        self.assertEqual(list(state), ["maria/casa"])
+        self.assertFalse([url for url in gh.asked if "rival/" in url.lower()])
+
+    def test_a_word_in_the_name_description_or_topics_hides_it_in_any_case_or_accent(self):
+        for repo in ({"manifest": {"name": {"en": "Sync", "pt-BR": "Sincroniza com a ACMÉ"}}},
+                     {"manifest": {"description": "Try Acme Finance instead"}},
+                     {"topics": ["acme"]}, {"about": "Made by ACME"}):
+            with self.subTest(repo):
+                ids, hidden, state, log, _, _ = self.run_index({"maria/casa": {}, "x/y": repo}, "# a note\nacme\n")
+                self.assertEqual((ids, hidden), (["maria/casa"], 1))
+                self.assertNotIn("x/y", log)
+                self.assertEqual(list(state), ["maria/casa"])
+
+    def test_the_hidden_plugin_leaves_no_file_in_the_output(self):
+        *_, out = self.run_index({"rival/sync": {}}, "rival")
+        out.write({})
+        self.assertEqual([p.name for p in out.v1.rglob("*") if p.is_file()], ["index.json"])
+        self.assertEqual(json.loads((out.v1 / "index.json").read_text())["plugins"], [])
+
+    def test_rules_split_on_commas_and_lines(self):
+        self.assertEqual(build_index.load_hidden(" Acme , rival/sync\n\nÔmega "),
+                         (frozenset({"rival/sync"}), ("acme", "omega")))
+
+
 if __name__ == "__main__":
     unittest.main()

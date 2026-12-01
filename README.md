@@ -116,6 +116,8 @@ You can host a mirror or your own index anywhere that serves static files and po
 
 A revoked plugin can't be installed or updated; workspaces that have it can still remove it. To report a plugin, open an issue.
 
+The maintainers can also leave a plugin out of the published index altogether. That list is kept as a repository secret (`HIDDEN_PLUGINS`, one plugin id or word per line), not in this repository.
+
 ## License
 
 [AGPL-3.0](LICENSE)
