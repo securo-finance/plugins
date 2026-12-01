@@ -310,48 +310,6 @@
       "archive_sha256": "ae9c721d7029a59ecbf82a2800d8fc31de3211363cf148da5b1794cb62ede3ad"
     },
     {
-      "id": "moonmaia/securo-pierre",
-      "repository": "https://github.com/moonmaia/securo-pierre",
-      "release": "v0.2.0",
-      "commit": "c838f637c9b526035b1f0322768021182e5c9d9e",
-      "manifest": "manifests/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.json",
-      "manifest_sha256": "9738aceaa68899f65e0f3ddc1fe5615bef98b5a68d1943faa7b324f9380d99bd",
-      "name": {
-        "en": "Pierre Finance (unofficial)",
-        "pt-BR": "Pierre Finance (não oficial)"
-      },
-      "description": {
-        "en": "Sync your Open Finance accounts, balances, transactions, card bills and installments from Pierre Finance. Bank logos load from cdn.pluggy.ai.",
-        "pt-BR": "Sincroniza contas, saldos, transações, faturas e parcelamentos do Open Finance pelo Pierre Finance. Os logos dos bancos são carregados de cdn.pluggy.ai."
-      },
-      "version": "0.2.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.23.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "open-finance-brasil",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-11-29T17:50:30Z",
-      "updated_at": "2026-11-29T17:42:18Z",
-      "readme": "readmes/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.md",
-      "readme_sha256": "85183ac6ec7676c33105b65d21d3c8f59585fba06d575c7086265a1c299d4fad",
-      "archive": "archives/moonmaia--securo-pierre--c838f637c9b526035b1f0322768021182e5c9d9e.tar.gz",
-      "archive_sha256": "6fb0ea3e4c58908ceccb46baeda4afe06ce04ccf47ae2b9ff0dfaf4ad4962c81"
-    },
-    {
       "id": "nunomluz/securo-kraken",
       "repository": "https://github.com/nunomluz/securo-kraken",
       "release": "v0.1.1",
