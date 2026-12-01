@@ -201,13 +201,13 @@
     {
       "id": "kenny00111/securo-rule-actions",
       "repository": "https://github.com/kenny00111/securo-rule-actions",
-      "release": "v0.3.0",
-      "commit": "67de1c029b90458c9be3cf35fb4007019b31c864",
-      "manifest": "manifests/kenny00111--securo-rule-actions--67de1c029b90458c9be3cf35fb4007019b31c864.json",
-      "manifest_sha256": "a4523fc4a023618a6ecb148dd651626c62a2c5d01870d6c8e1696d75fe21ba01",
+      "release": "v0.4.0",
+      "commit": "948cc0126fd05ff181509b7116860ab7106c9f24",
+      "manifest": "manifests/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.json",
+      "manifest_sha256": "d77cae2f19e0cfa851008a9575c181aac46e02f17f8fcf7efda84ee65f6cae86",
       "name": "Rule Actions: Transfers & Group Expenses",
-      "description": "Run existing Securo categorization rules to create linked transfers or add expenses to Groups. Supports scheduled and bulk historical processing, dry-run, duplicate guards, and equal/percentage splitting.",
-      "version": "0.3.0",
+      "description": "Run existing Securo rules to create linked transfers using named Cash Wallet-style destinations directly in the GUI, or configured routes; also supports Group expenses, bulk runs, and dry-run.",
+      "version": "0.4.0",
       "license": "MIT",
       "min_securo_version": "0.23.0",
       "contributes": {
@@ -222,11 +222,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-30T22:34:21Z",
-      "updated_at": "2026-11-30T18:45:05Z",
-      "readme": "readmes/kenny00111--securo-rule-actions--67de1c029b90458c9be3cf35fb4007019b31c864.md",
-      "readme_sha256": "78410faf300556b3e3401e395573d0c9dfb3939b50289830b714cd75c10f9fc3",
-      "archive": "archives/kenny00111--securo-rule-actions--67de1c029b90458c9be3cf35fb4007019b31c864.tar.gz",
-      "archive_sha256": "001159d4df823d245134eda9fea0a0826467bb6602030e312b4fac8f3e225f28"
+      "updated_at": "2026-12-01T07:39:13Z",
+      "readme": "readmes/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.md",
+      "readme_sha256": "0195ade96b26240b798728159d653ed0b9a91f699a3d8b2e350c4e0d2e87b0fc",
+      "archive": "archives/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.tar.gz",
+      "archive_sha256": "963ee7e7b8c8f5ca32f678dd58b2100ed09268efbcb2d1e786e8b7b253c3a74f"
     },
     {
       "id": "marceltov/securo-ing-fints",
