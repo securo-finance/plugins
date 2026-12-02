@@ -74,7 +74,7 @@
         "securo"
       ],
       "stars": 4,
-      "stars_7d": 1,
+      "stars_7d": 0,
       "added_at": "2026-11-16T22:17:36Z",
       "updated_at": "2026-11-20T22:09:45Z",
       "readme": "readmes/fredson-sumi--securo-ibkr--346962d535609c663c561a95e467a71de0e6f328.md",
@@ -131,13 +131,13 @@
     {
       "id": "jschaufuss/securo-fixed-costs-report",
       "repository": "https://github.com/jschaufuss/securo-fixed-costs-report",
-      "release": "v1.1.0",
-      "commit": "154d4bbaf3e7369f6412dc69f45e1ac547c33202",
-      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--154d4bbaf3e7369f6412dc69f45e1ac547c33202.json",
-      "manifest_sha256": "07b3cb83c28067bfc6348702cb52d0fcb4a9b77cf9007406c23665c05e3175f5",
+      "release": "v1.1.1",
+      "commit": "5fedabda9c5856369f4bd39e09bbebc6d58e5501",
+      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.json",
+      "manifest_sha256": "3f10e5726c6d82d6c51f1e9e9ff5569321193f74949af977083b879f3332ddc8",
       "name": "Fixed Costs and Subscriptions",
       "description": "Finds potentially recurring expenses and shows their monthly cost.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "license": "MIT",
       "min_securo_version": "0.22.0",
       "contributes": {
@@ -152,15 +152,15 @@
         "en"
       ],
       "topics": [],
-      "stars": 1,
-      "stars_7d": 0,
+      "stars": 2,
+      "stars_7d": 1,
       "added_at": "2026-11-24T00:02:05Z",
-      "updated_at": "2026-11-24T15:52:08Z",
-      "readme": "readmes/jschaufuss--securo-fixed-costs-report--154d4bbaf3e7369f6412dc69f45e1ac547c33202.md",
-      "readme_sha256": "469bcc1fe0ed7059064430619fdde3d8cb662b5054db200b47c99128f3f06dc6",
+      "updated_at": "2026-12-01T21:38:30Z",
+      "readme": "readmes/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.md",
+      "readme_sha256": "75fd6521f9dd3b5cdf704db270b53e7b53c143193f19dc64959bad1d952898a8",
       "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
-      "archive": "archives/jschaufuss--securo-fixed-costs-report--154d4bbaf3e7369f6412dc69f45e1ac547c33202.tar.gz",
-      "archive_sha256": "8a43c3590a87e977cfe65a99d76d10662a26b1cbb1944181e1b701b873f6ca65"
+      "archive": "archives/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.tar.gz",
+      "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3"
     },
     {
       "id": "jschaufuss/securo-ing-fints",
@@ -188,8 +188,8 @@
         "en"
       ],
       "topics": [],
-      "stars": 1,
-      "stars_7d": 0,
+      "stars": 2,
+      "stars_7d": 1,
       "added_at": "2026-11-18T20:40:34Z",
       "updated_at": "2026-11-27T07:03:58Z",
       "readme": "readmes/jschaufuss--securo-ing-fints--a17408c5cabe51434e65b66702806016ae570ddd.md",
@@ -201,13 +201,13 @@
     {
       "id": "kenny00111/securo-rule-actions",
       "repository": "https://github.com/kenny00111/securo-rule-actions",
-      "release": "v0.4.0",
-      "commit": "948cc0126fd05ff181509b7116860ab7106c9f24",
-      "manifest": "manifests/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.json",
-      "manifest_sha256": "d77cae2f19e0cfa851008a9575c181aac46e02f17f8fcf7efda84ee65f6cae86",
+      "release": "v0.5.1",
+      "commit": "1b1dba32552c6bef14606d3ebe023e496c826c1f",
+      "manifest": "manifests/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.json",
+      "manifest_sha256": "c3e1003ea801070d10e679ce216d4e4eb3ca683033142477d57f0b796bd561d9",
       "name": "Rule Actions: Transfers & Group Expenses",
-      "description": "Run existing Securo rules to create linked transfers using named Cash Wallet-style destinations directly in the GUI, or configured routes; also supports Group expenses, bulk runs, and dry-run.",
-      "version": "0.4.0",
+      "description": "Apply rule markers to transfers and Group expenses, including GUI-only named transfer destinations and named Group markers backed by a configured Group ID, as well as advanced routes and dry-run.",
+      "version": "0.5.1",
       "license": "MIT",
       "min_securo_version": "0.23.0",
       "contributes": {
@@ -222,11 +222,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-30T22:34:21Z",
-      "updated_at": "2026-12-01T07:39:13Z",
-      "readme": "readmes/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.md",
-      "readme_sha256": "0195ade96b26240b798728159d653ed0b9a91f699a3d8b2e350c4e0d2e87b0fc",
-      "archive": "archives/kenny00111--securo-rule-actions--948cc0126fd05ff181509b7116860ab7106c9f24.tar.gz",
-      "archive_sha256": "963ee7e7b8c8f5ca32f678dd58b2100ed09268efbcb2d1e786e8b7b253c3a74f"
+      "updated_at": "2026-12-01T22:08:13Z",
+      "readme": "readmes/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.md",
+      "readme_sha256": "4bd5fb9d56ae7f62fc3b7fee50d1b05b8e84b56ea7e11acd8490ca1e9879b40c",
+      "archive": "archives/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.tar.gz",
+      "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf"
     },
     {
       "id": "marceltov/securo-ing-fints",
@@ -435,7 +435,7 @@
         "theme"
       ],
       "stars": 3,
-      "stars_7d": 1,
+      "stars_7d": 0,
       "added_at": "2026-11-14T15:35:57Z",
       "updated_at": "2026-11-19T21:01:48Z",
       "readme": "readmes/securo-finance--plugin-neon-themes--a5bedea2181c908f17052e0773f86a994c6f765f.md",
