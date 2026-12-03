@@ -1,0 +1,360 @@
+{
+  "id": "augustaklug/securo-ai-categorizer",
+  "name": {
+    "en": "AI categorizer",
+    "pt-BR": "Categorizador por IA"
+  },
+  "description": {
+    "en": "Suggests a category for transactions that have none, with a language model of your choice (OpenRouter, OpenAI, Anthropic or Google Gemini) and your own API key. Each suggestion is applied, flagged and tagged, so you review it in the flagged list.",
+    "pt-BR": "Sugere a categoria das transações que não têm nenhuma, com um modelo de linguagem à sua escolha (OpenRouter, OpenAI, Anthropic ou Google Gemini) e a sua própria chave de API. Cada sugestão é aplicada, sinalizada e marcada com uma tag, para você revisar na lista de sinalizadas."
+  },
+  "version": "0.3.0",
+  "repository": "https://github.com/augustaklug/securo-ai-categorizer",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.24.0",
+  "runtime": {
+    "entrypoint": "aicat.plugin:plugin"
+  },
+  "network": [
+    {
+      "host": "openrouter.ai",
+      "purpose": {
+        "en": "Only for a connection that uses OpenRouter: the description, date, amount, currency and type of each transaction with no category, your category names and examples of descriptions you already categorized go to the model you chose. Also lists the models your key can use.",
+        "pt-BR": "Só para uma conexão que usa OpenRouter: a descrição, a data, o valor, a moeda e o tipo de cada transação sem categoria, os nomes das suas categorias e exemplos de descrições que você já categorizou vão para o modelo escolhido. Também lista os modelos que a sua chave pode usar."
+      }
+    },
+    {
+      "host": "api.openai.com",
+      "purpose": {
+        "en": "Only for a connection that uses OpenAI: the description, date, amount, currency and type of each transaction with no category, your category names and examples of descriptions you already categorized go to the model you chose. Also lists the models your key can use.",
+        "pt-BR": "Só para uma conexão que usa OpenAI: a descrição, a data, o valor, a moeda e o tipo de cada transação sem categoria, os nomes das suas categorias e exemplos de descrições que você já categorizou vão para o modelo escolhido. Também lista os modelos que a sua chave pode usar."
+      }
+    },
+    {
+      "host": "api.anthropic.com",
+      "purpose": {
+        "en": "Only for a connection that uses Anthropic: the description, date, amount, currency and type of each transaction with no category, your category names and examples of descriptions you already categorized go to the model you chose. Also lists the models your key can use.",
+        "pt-BR": "Só para uma conexão que usa Anthropic: a descrição, a data, o valor, a moeda e o tipo de cada transação sem categoria, os nomes das suas categorias e exemplos de descrições que você já categorizou vão para o modelo escolhido. Também lista os modelos que a sua chave pode usar."
+      }
+    },
+    {
+      "host": "generativelanguage.googleapis.com",
+      "purpose": {
+        "en": "Only for a connection that uses Google Gemini: the description, date, amount, currency and type of each transaction with no category, your category names and examples of descriptions you already categorized go to the model you chose. Also lists the models your key can use.",
+        "pt-BR": "Só para uma conexão que usa Google Gemini: a descrição, a data, o valor, a moeda e o tipo de cada transação sem categoria, os nomes das suas categorias e exemplos de descrições que você já categorizou vão para o modelo escolhido. Também lista os modelos que a sua chave pode usar."
+      }
+    }
+  ],
+  "api_scopes": [
+    {
+      "scope": "transactions:write",
+      "purpose": {
+        "en": "Reads transactions (the ones with no category, and recent categorized ones as examples) and writes the suggested category, the flag with the model's reason and the tag.",
+        "pt-BR": "Lê as transações (as sem categoria, e as recentes já categorizadas como exemplos) e grava a categoria sugerida, a sinalização com o motivo do modelo e a tag."
+      }
+    },
+    {
+      "scope": "categories:read",
+      "purpose": {
+        "en": "Reads the names of your categories and groups, the only ones the model may choose from.",
+        "pt-BR": "Lê os nomes das suas categorias e grupos, os únicos que o modelo pode escolher."
+      }
+    }
+  ],
+  "contributes": {
+    "integrations": [
+      {
+        "key": "openrouter",
+        "name": "OpenRouter",
+        "description": {
+          "en": "One key for models from many companies.",
+          "pt-BR": "Uma chave para modelos de várias empresas."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "OpenRouter API key",
+              "pt-BR": "Chave de API da OpenRouter"
+            },
+            "secret": true
+          },
+          {
+            "key": "model",
+            "label": {
+              "en": "Model (type ? to list)",
+              "pt-BR": "Modelo (digite ? para listar)"
+            }
+          },
+          {
+            "key": "strong_model",
+            "label": {
+              "en": "Second model (hard cases)",
+              "pt-BR": "Segundo modelo (casos difíceis)"
+            },
+            "required": false
+          },
+          {
+            "key": "tag",
+            "label": {
+              "en": "Tag for rows already seen (default: ai)",
+              "pt-BR": "Tag das já vistas (padrão: ai)"
+            },
+            "required": false
+          },
+          {
+            "key": "daily_limit",
+            "label": {
+              "en": "Transactions per day (default: 500)",
+              "pt-BR": "Transações por dia (padrão: 500)"
+            },
+            "required": false
+          },
+          {
+            "key": "run_at",
+            "label": {
+              "en": "Daily time, as 06:00 -03:00 (empty: every hour)",
+              "pt-BR": "Horário diário, ex.: 06:00 -03:00 (vazio: a cada hora)"
+            },
+            "required": false
+          }
+        ],
+        "routines": [
+          {
+            "key": "categorize",
+            "name": {
+              "en": "Categorize new transactions",
+              "pt-BR": "Categorizar transações novas"
+            },
+            "description": {
+              "en": "Sends transactions with no category to the model and writes its suggestions.",
+              "pt-BR": "Envia as transações sem categoria ao modelo e grava as sugestões."
+            },
+            "every_minutes": 60,
+            "timeout_seconds": 600
+          }
+        ]
+      },
+      {
+        "key": "openai",
+        "name": "OpenAI",
+        "description": {
+          "en": "Key from platform.openai.com.",
+          "pt-BR": "Chave de platform.openai.com."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "OpenAI API key",
+              "pt-BR": "Chave de API da OpenAI"
+            },
+            "secret": true
+          },
+          {
+            "key": "model",
+            "label": {
+              "en": "Model (type ? to list)",
+              "pt-BR": "Modelo (digite ? para listar)"
+            }
+          },
+          {
+            "key": "strong_model",
+            "label": {
+              "en": "Second model (hard cases)",
+              "pt-BR": "Segundo modelo (casos difíceis)"
+            },
+            "required": false
+          },
+          {
+            "key": "tag",
+            "label": {
+              "en": "Tag for rows already seen (default: ai)",
+              "pt-BR": "Tag das já vistas (padrão: ai)"
+            },
+            "required": false
+          },
+          {
+            "key": "daily_limit",
+            "label": {
+              "en": "Transactions per day (default: 500)",
+              "pt-BR": "Transações por dia (padrão: 500)"
+            },
+            "required": false
+          },
+          {
+            "key": "run_at",
+            "label": {
+              "en": "Daily time, as 06:00 -03:00 (empty: every hour)",
+              "pt-BR": "Horário diário, ex.: 06:00 -03:00 (vazio: a cada hora)"
+            },
+            "required": false
+          }
+        ],
+        "routines": [
+          {
+            "key": "categorize",
+            "name": {
+              "en": "Categorize new transactions",
+              "pt-BR": "Categorizar transações novas"
+            },
+            "description": {
+              "en": "Sends transactions with no category to the model and writes its suggestions.",
+              "pt-BR": "Envia as transações sem categoria ao modelo e grava as sugestões."
+            },
+            "every_minutes": 60,
+            "timeout_seconds": 600
+          }
+        ]
+      },
+      {
+        "key": "anthropic",
+        "name": "Anthropic (Claude)",
+        "description": {
+          "en": "Key from the Claude Console.",
+          "pt-BR": "Chave do Claude Console."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "Anthropic API key",
+              "pt-BR": "Chave de API da Anthropic"
+            },
+            "secret": true
+          },
+          {
+            "key": "model",
+            "label": {
+              "en": "Model (type ? to list)",
+              "pt-BR": "Modelo (digite ? para listar)"
+            }
+          },
+          {
+            "key": "strong_model",
+            "label": {
+              "en": "Second model (hard cases)",
+              "pt-BR": "Segundo modelo (casos difíceis)"
+            },
+            "required": false
+          },
+          {
+            "key": "tag",
+            "label": {
+              "en": "Tag for rows already seen (default: ai)",
+              "pt-BR": "Tag das já vistas (padrão: ai)"
+            },
+            "required": false
+          },
+          {
+            "key": "daily_limit",
+            "label": {
+              "en": "Transactions per day (default: 500)",
+              "pt-BR": "Transações por dia (padrão: 500)"
+            },
+            "required": false
+          },
+          {
+            "key": "run_at",
+            "label": {
+              "en": "Daily time, as 06:00 -03:00 (empty: every hour)",
+              "pt-BR": "Horário diário, ex.: 06:00 -03:00 (vazio: a cada hora)"
+            },
+            "required": false
+          }
+        ],
+        "routines": [
+          {
+            "key": "categorize",
+            "name": {
+              "en": "Categorize new transactions",
+              "pt-BR": "Categorizar transações novas"
+            },
+            "description": {
+              "en": "Sends transactions with no category to the model and writes its suggestions.",
+              "pt-BR": "Envia as transações sem categoria ao modelo e grava as sugestões."
+            },
+            "every_minutes": 60,
+            "timeout_seconds": 600
+          }
+        ]
+      },
+      {
+        "key": "gemini",
+        "name": "Google Gemini",
+        "description": {
+          "en": "Key from Google AI Studio.",
+          "pt-BR": "Chave do Google AI Studio."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "Google Gemini API key",
+              "pt-BR": "Chave de API do Google AI Studio"
+            },
+            "secret": true
+          },
+          {
+            "key": "model",
+            "label": {
+              "en": "Model (type ? to list)",
+              "pt-BR": "Modelo (digite ? para listar)"
+            }
+          },
+          {
+            "key": "strong_model",
+            "label": {
+              "en": "Second model (hard cases)",
+              "pt-BR": "Segundo modelo (casos difíceis)"
+            },
+            "required": false
+          },
+          {
+            "key": "tag",
+            "label": {
+              "en": "Tag for rows already seen (default: ai)",
+              "pt-BR": "Tag das já vistas (padrão: ai)"
+            },
+            "required": false
+          },
+          {
+            "key": "daily_limit",
+            "label": {
+              "en": "Transactions per day (default: 500)",
+              "pt-BR": "Transações por dia (padrão: 500)"
+            },
+            "required": false
+          },
+          {
+            "key": "run_at",
+            "label": {
+              "en": "Daily time, as 06:00 -03:00 (empty: every hour)",
+              "pt-BR": "Horário diário, ex.: 06:00 -03:00 (vazio: a cada hora)"
+            },
+            "required": false
+          }
+        ],
+        "routines": [
+          {
+            "key": "categorize",
+            "name": {
+              "en": "Categorize new transactions",
+              "pt-BR": "Categorizar transações novas"
+            },
+            "description": {
+              "en": "Sends transactions with no category to the model and writes its suggestions.",
+              "pt-BR": "Envia as transações sem categoria ao modelo e grava as sugestões."
+            },
+            "every_minutes": 60,
+            "timeout_seconds": 600
+          }
+        ]
+      }
+    ]
+  }
+}

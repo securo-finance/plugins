@@ -1,12 +1,182 @@
 {
   "plugins": [
     {
+      "id": "augustaklug/securo-ai-categorizer",
+      "repository": "https://github.com/augustaklug/securo-ai-categorizer",
+      "release": "v0.3.0",
+      "commit": "de20c7fd4f0c967283c75c5a8c86d6c09f60d591",
+      "manifest": "manifests/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.json",
+      "manifest_sha256": "649609ea2a60dc4e9daddd482208f40533f0c389bef9ae0568033ad8dbf647e7",
+      "name": {
+        "en": "AI categorizer",
+        "pt-BR": "Categorizador por IA"
+      },
+      "description": {
+        "en": "Suggests a category for transactions that have none, with a language model of your choice (OpenRouter, OpenAI, Anthropic or Google Gemini) and your own API key. Each suggestion is applied, flagged and tagged, so you review it in the flagged list.",
+        "pt-BR": "Sugere a categoria das transações que não têm nenhuma, com um modelo de linguagem à sua escolha (OpenRouter, OpenAI, Anthropic ou Google Gemini) e a sua própria chave de API. Cada sugestão é aplicada, sinalizada e marcada com uma tag, para você revisar na lista de sinalizadas."
+      },
+      "version": "0.3.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.24.0",
+      "contributes": {
+        "integrations": 4
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-03T17:18:46Z",
+      "updated_at": "2026-12-03T16:46:56Z",
+      "readme": "readmes/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.md",
+      "readme_sha256": "20beedca9d9c1db5a9be364759dc0e8b9c849573a3936671fc8a441515dbae35",
+      "icon": "icons/471513c81f8f85f2ded073674502e79f7112f2068d1b3f9e67092002a7afa0bb.png",
+      "archive": "archives/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.tar.gz",
+      "archive_sha256": "af30a8e5031e5ce5230362c7ad71c2152b7cb8e6e88badee2027439909c6a831"
+    },
+    {
+      "id": "augustaklug/securo-editor-themes",
+      "repository": "https://github.com/augustaklug/securo-editor-themes",
+      "release": "v0.2.0",
+      "commit": "028ba246d98b4e588630bb743bada41fd90cf88d",
+      "manifest": "manifests/augustaklug--securo-editor-themes--028ba246d98b4e588630bb743bada41fd90cf88d.json",
+      "manifest_sha256": "4dbe99add625aa8ad59a5f680440f8a8606e14abc4635f2e4b85cd12baa6ae08",
+      "name": {
+        "en": "Editor themes",
+        "pt-BR": "Temas de editor"
+      },
+      "description": {
+        "en": "Thirteen looks borrowed from code editors, each in light and dark: GitHub, VS Code, One, Nord, Solarized, Rosé Pine, Everforest, Catppuccin, Gruvbox, Night Owl, Tokyo Night, Dracula and Monokai.",
+        "pt-BR": "Treze aparências emprestadas de editores de código, cada uma em claro e escuro: GitHub, VS Code, One, Nord, Solarized, Rosé Pine, Everforest, Catppuccin, Gruvbox, Night Owl, Tokyo Night, Dracula e Monokai."
+      },
+      "version": "0.2.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.24.0",
+      "contributes": {
+        "themes": 13
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "color-scheme",
+        "editor-theme",
+        "personal-finance",
+        "securo",
+        "theme"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-03T17:18:46Z",
+      "updated_at": "2026-12-03T16:57:06Z",
+      "readme": "readmes/augustaklug--securo-editor-themes--028ba246d98b4e588630bb743bada41fd90cf88d.md",
+      "readme_sha256": "e200024791a2a180da94f0b28a0d9d7b386d83e436a7a1a1c7abf6871b4d73dc",
+      "icon": "icons/6044b7cba42c662262707515a83f27982b57fe5305aad5cd2f5b3f9b92f1d94a.png"
+    },
+    {
+      "id": "augustaklug/securo-foco",
+      "repository": "https://github.com/augustaklug/securo-foco",
+      "release": "v0.1.0",
+      "commit": "259b6312aae6e4e3e0084df881db18d05a007653",
+      "manifest": "manifests/augustaklug--securo-foco--259b6312aae6e4e3e0084df881db18d05a007653.json",
+      "manifest_sha256": "f44637e9de18b337b464610639843c94c1698f769e270c387e6c1c5c3f5832c7",
+      "name": "Foco",
+      "description": {
+        "en": "Calm themes with one accent, soft contrast and quiet charts, in light and dark.",
+        "pt-BR": "Temas calmos, com um só acento, contraste suave e gráficos discretos, em claro e escuro."
+      },
+      "version": "0.1.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.24.0",
+      "contributes": {
+        "themes": 5
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "accessibility",
+        "focus",
+        "personal-finance",
+        "securo",
+        "theme"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-03T17:18:46Z",
+      "updated_at": "2026-12-03T16:57:26Z",
+      "readme": "readmes/augustaklug--securo-foco--259b6312aae6e4e3e0084df881db18d05a007653.md",
+      "readme_sha256": "193eece4db40cfc2f455b2f89cce34531e1cca0c1a3c1f32eb02b0846f4cca6a",
+      "icon": "icons/99156ae243a971e1cdf3dca1507186e3c774616a9d9beee190bb845dbe8249a7.png"
+    },
+    {
+      "id": "augustaklug/securo-oled",
+      "repository": "https://github.com/augustaklug/securo-oled",
+      "release": "v0.1.0",
+      "commit": "b640e37a3c88dbfee185e0eee583ed6714a71ff4",
+      "manifest": "manifests/augustaklug--securo-oled--b640e37a3c88dbfee185e0eee583ed6714a71ff4.json",
+      "manifest_sha256": "93ab9377524d7bcf6d115fedefc2f957e77860f78826b9108ee58f806b087a78",
+      "name": {
+        "en": "OLED black",
+        "pt-BR": "Preto OLED"
+      },
+      "description": {
+        "en": "True-black dark themes for OLED and AMOLED screens: page, cards and menu at #000000, in six accent colors.",
+        "pt-BR": "Temas escuros de preto verdadeiro para telas OLED e AMOLED: página, cartões e menu em #000000, em seis cores de acento."
+      },
+      "version": "0.1.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.24.0",
+      "contributes": {
+        "themes": 6
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "amoled",
+        "dark-theme",
+        "oled",
+        "personal-finance",
+        "securo",
+        "theme"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-03T17:18:46Z",
+      "updated_at": "2026-12-03T16:57:30Z",
+      "readme": "readmes/augustaklug--securo-oled--b640e37a3c88dbfee185e0eee583ed6714a71ff4.md",
+      "readme_sha256": "29959e5f20acbcd74820475432d7a8e72b83cecb7ff7a36158d8e0ebfa7801e0",
+      "icon": "icons/ef01d46a8bc03d446c13ca3e9735e72d91013b397f1700861b1a23e2e5cf2eea.png"
+    },
+    {
       "id": "finder42lab/securo-tbank-sync",
       "repository": "https://github.com/Finder42Lab/securo-tbank-sync",
-      "release": "v0.1.8",
-      "commit": "973809f0c42a358895eaed04954668350366f737",
-      "manifest": "manifests/finder42lab--securo-tbank-sync--973809f0c42a358895eaed04954668350366f737.json",
-      "manifest_sha256": "34a1470151b024b66bf15b9dc61a790f70da3c5ea698230019fa69da8c3ad636",
+      "release": "v0.1.9",
+      "commit": "db476564b845453ccc417626927a473a9cd53a56",
+      "manifest": "manifests/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.json",
+      "manifest_sha256": "2e88fbbc6f49126a6f331a14e2a3963f59f9be0e5b24c97e68a9661e416e3b02",
       "name": {
         "en": "T-Bank Investments",
         "ru": "Т-Банк Инвестиции"
@@ -15,7 +185,7 @@
         "en": "Imports brokerage cash, operations, positions and trades from T-Bank Invest API.",
         "ru": "Импортирует брокерские счета, операции, позиции и сделки из API Т-Банк Инвестиций."
       },
-      "version": "0.1.8",
+      "version": "0.1.9",
       "license": "MIT",
       "min_securo_version": "0.19.0",
       "contributes": {
@@ -33,11 +203,11 @@
       "stars": 1,
       "stars_7d": 0,
       "added_at": "2026-11-21T19:27:13Z",
-      "updated_at": "2026-11-21T10:54:48Z",
-      "readme": "readmes/finder42lab--securo-tbank-sync--973809f0c42a358895eaed04954668350366f737.md",
+      "updated_at": "2026-12-02T18:50:28Z",
+      "readme": "readmes/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.md",
       "readme_sha256": "97ac79fb86ea4c7082bf05cbc7680105633d19fe1719cab1bdd2135e1ba5649a",
-      "archive": "archives/finder42lab--securo-tbank-sync--973809f0c42a358895eaed04954668350366f737.tar.gz",
-      "archive_sha256": "d438506ef9240a44941568211d7411a440c7376917e4c57fc4f0b4f253868d9a"
+      "archive": "archives/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.tar.gz",
+      "archive_sha256": "a99d9c9528186133eb9341226cf61523d724a83f88453333dc51e25525b9adac"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
@@ -227,6 +397,36 @@
       "readme_sha256": "4bd5fb9d56ae7f62fc3b7fee50d1b05b8e84b56ea7e11acd8490ca1e9879b40c",
       "archive": "archives/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.tar.gz",
       "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf"
+    },
+    {
+      "id": "luchdom/securo-coinstats",
+      "repository": "https://github.com/luchdom/securo-coinstats",
+      "release": "v0.1.3",
+      "commit": "c7867d50503d46aa82186644690d264e9e3e6fb7",
+      "manifest": "manifests/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.json",
+      "manifest_sha256": "d09f9f5c9821a68547c545fea15cf6815100e57bdcf45a81271dcba225a1ad7e",
+      "name": "CoinStats",
+      "description": "Sync the USD value of a CoinStats portfolio as one asset.",
+      "version": "0.1.3",
+      "license": "UNLICENSED",
+      "min_securo_version": "0.23.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [],
+      "topics": [],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-03T17:18:46Z",
+      "updated_at": "2026-12-03T15:16:07Z",
+      "readme": "readmes/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.md",
+      "readme_sha256": "39c0f26ed993b4881afe17666497515d0c924a2d06e4f0e07df8ee0d21058cdf",
+      "archive": "archives/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.tar.gz",
+      "archive_sha256": "72104d8edfa1018542b45d04dcbabcff5efba9ba0ac400d363df358bad75d74a"
     },
     {
       "id": "marceltov/securo-ing-fints",
@@ -582,7 +782,7 @@
       ],
       "topics": [],
       "stars": 1,
-      "stars_7d": 0,
+      "stars_7d": 1,
       "added_at": "2026-11-26T16:53:43Z",
       "updated_at": "2026-11-26T10:52:36Z",
       "readme": "readmes/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.md",
