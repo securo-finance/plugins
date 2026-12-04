@@ -3,10 +3,10 @@
     {
       "id": "augustaklug/securo-ai-categorizer",
       "repository": "https://github.com/augustaklug/securo-ai-categorizer",
-      "release": "v0.3.0",
-      "commit": "de20c7fd4f0c967283c75c5a8c86d6c09f60d591",
-      "manifest": "manifests/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.json",
-      "manifest_sha256": "649609ea2a60dc4e9daddd482208f40533f0c389bef9ae0568033ad8dbf647e7",
+      "release": "v0.4.0",
+      "commit": "0adaa499cd4e2d1033f8b050e92842b231656875",
+      "manifest": "manifests/augustaklug--securo-ai-categorizer--0adaa499cd4e2d1033f8b050e92842b231656875.json",
+      "manifest_sha256": "3a40105da97267b16376bc27b5f89bd141f3e16350f3545eaa08ce0c3f555731",
       "name": {
         "en": "AI categorizer",
         "pt-BR": "Categorizador por IA"
@@ -15,7 +15,7 @@
         "en": "Suggests a category for transactions that have none, with a language model of your choice (OpenRouter, OpenAI, Anthropic or Google Gemini) and your own API key. Each suggestion is applied, flagged and tagged, so you review it in the flagged list.",
         "pt-BR": "Sugere a categoria das transações que não têm nenhuma, com um modelo de linguagem à sua escolha (OpenRouter, OpenAI, Anthropic ou Google Gemini) e a sua própria chave de API. Cada sugestão é aplicada, sinalizada e marcada com uma tag, para você revisar na lista de sinalizadas."
       },
-      "version": "0.3.0",
+      "version": "0.4.0",
       "license": "AGPL-3.0-only",
       "min_securo_version": "0.24.0",
       "contributes": {
@@ -33,12 +33,12 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-03T17:18:46Z",
-      "updated_at": "2026-12-03T16:46:56Z",
-      "readme": "readmes/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.md",
-      "readme_sha256": "20beedca9d9c1db5a9be364759dc0e8b9c849573a3936671fc8a441515dbae35",
+      "updated_at": "2026-12-03T19:41:13Z",
+      "readme": "readmes/augustaklug--securo-ai-categorizer--0adaa499cd4e2d1033f8b050e92842b231656875.md",
+      "readme_sha256": "32409dbb154fee8e10502d903c00befc52349ba3657a160f7db95c1cc6a84db6",
       "icon": "icons/471513c81f8f85f2ded073674502e79f7112f2068d1b3f9e67092002a7afa0bb.png",
-      "archive": "archives/augustaklug--securo-ai-categorizer--de20c7fd4f0c967283c75c5a8c86d6c09f60d591.tar.gz",
-      "archive_sha256": "af30a8e5031e5ce5230362c7ad71c2152b7cb8e6e88badee2027439909c6a831"
+      "archive": "archives/augustaklug--securo-ai-categorizer--0adaa499cd4e2d1033f8b050e92842b231656875.tar.gz",
+      "archive_sha256": "429ca104baa18c076830a43b73b8df771f7b0f19aa50d429b593bfcec1b9e342"
     },
     {
       "id": "augustaklug/securo-editor-themes",
@@ -76,7 +76,7 @@
         "securo",
         "theme"
       ],
-      "stars": 0,
+      "stars": 1,
       "stars_7d": 0,
       "added_at": "2026-12-03T17:18:46Z",
       "updated_at": "2026-12-03T16:57:06Z",
