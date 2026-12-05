@@ -18,7 +18,7 @@
     "de": "Lässt deine Agenten mit Firecrawl im Web suchen und jede Seite lesen: Preisseiten, Tarifbedingungen, Angebote. Benötigt einen Firecrawl-API-Schlüssel (kostenloser Tarif verfügbar).",
     "it": "Permette ai tuoi agenti di cercare sul web e leggere qualsiasi pagina con Firecrawl: pagine di prezzi, condizioni dei piani, offerte. Richiede una chiave API Firecrawl (piano gratuito disponibile)."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": "https://github.com/securo-finance/plugin-firecrawl",
   "license": "AGPL-3.0-only",
   "min_securo_version": "0.25.0",

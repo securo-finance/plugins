@@ -589,10 +589,10 @@
     {
       "id": "securo-finance/plugin-firecrawl",
       "repository": "https://github.com/securo-finance/plugin-firecrawl",
-      "release": "v1.0.0",
-      "commit": "5d5ed80c260ddc24d0ab2495808d68ca28cd9564",
-      "manifest": "manifests/securo-finance--plugin-firecrawl--5d5ed80c260ddc24d0ab2495808d68ca28cd9564.json",
-      "manifest_sha256": "85b424449d2e68f7143cd814dd904183e8aebc395c455607eefd8f5b207dd738",
+      "release": "v1.0.1",
+      "commit": "ce21897cb7e184aa43ae89ee68d0c815a5ba3dad",
+      "manifest": "manifests/securo-finance--plugin-firecrawl--ce21897cb7e184aa43ae89ee68d0c815a5ba3dad.json",
+      "manifest_sha256": "a616ebf5f931245419ef37e5c2913867f2ba473fd71ea7c3ff8c8af74506d1ba",
       "name": {
         "en": "Firecrawl web reader",
         "pt-BR": "Leitor de páginas Firecrawl",
@@ -611,7 +611,7 @@
         "de": "Lässt deine Agenten mit Firecrawl im Web suchen und jede Seite lesen: Preisseiten, Tarifbedingungen, Angebote. Benötigt einen Firecrawl-API-Schlüssel (kostenloser Tarif verfügbar).",
         "it": "Permette ai tuoi agenti di cercare sul web e leggere qualsiasi pagina con Firecrawl: pagine di prezzi, condizioni dei piani, offerte. Richiede una chiave API Firecrawl (piano gratuito disponibile)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "AGPL-3.0-only",
       "min_securo_version": "0.25.0",
       "contributes": {
@@ -637,17 +637,18 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-05T15:34:26Z",
-      "updated_at": "2026-12-05T15:29:45Z",
-      "readme": "readmes/securo-finance--plugin-firecrawl--5d5ed80c260ddc24d0ab2495808d68ca28cd9564.md",
-      "readme_sha256": "199cbda2ac549890dc57d4d948bc409d3879da2f1828d3bd4a286411b4676813"
+      "updated_at": "2026-12-05T15:37:25Z",
+      "readme": "readmes/securo-finance--plugin-firecrawl--ce21897cb7e184aa43ae89ee68d0c815a5ba3dad.md",
+      "readme_sha256": "199cbda2ac549890dc57d4d948bc409d3879da2f1828d3bd4a286411b4676813",
+      "icon": "icons/50725ced1421a8209ebe34343924c7fb7a80478d7f75320570177509e735ce07.png"
     },
     {
       "id": "securo-finance/plugin-linkup",
       "repository": "https://github.com/securo-finance/plugin-linkup",
-      "release": "v1.0.0",
-      "commit": "c4c521f149eadd6b23b20bc80dd6d15a80783c6f",
-      "manifest": "manifests/securo-finance--plugin-linkup--c4c521f149eadd6b23b20bc80dd6d15a80783c6f.json",
-      "manifest_sha256": "594459de0cfae6d8fbc7a9bed0ac39dd32683320f925ab12a7073d6be6be5351",
+      "release": "v1.0.1",
+      "commit": "29da40c1aa3da98e795dd94364ba6db416335f79",
+      "manifest": "manifests/securo-finance--plugin-linkup--29da40c1aa3da98e795dd94364ba6db416335f79.json",
+      "manifest_sha256": "cb9c2a757562866ddfed81d2ef0b968afb7e9fcf0c9f5fb0b31e5472ca8538b7",
       "name": {
         "en": "Linkup web search",
         "pt-BR": "Busca na web Linkup",
@@ -666,7 +667,7 @@
         "de": "Lässt deine Agenten mit Linkup im Web suchen und Seiten lesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Linkup-API-Schlüssel (kostenloser Tarif verfügbar).",
         "it": "Permette ai tuoi agenti di cercare sul web e leggere pagine con Linkup: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Linkup (piano gratuito disponibile)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "AGPL-3.0-only",
       "min_securo_version": "0.25.0",
       "contributes": {
@@ -692,9 +693,10 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-05T15:34:26Z",
-      "updated_at": "2026-12-05T15:29:36Z",
-      "readme": "readmes/securo-finance--plugin-linkup--c4c521f149eadd6b23b20bc80dd6d15a80783c6f.md",
-      "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d"
+      "updated_at": "2026-12-05T15:37:21Z",
+      "readme": "readmes/securo-finance--plugin-linkup--29da40c1aa3da98e795dd94364ba6db416335f79.md",
+      "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d",
+      "icon": "icons/629a92ed914de512d3afd358c1d166e827565bdb974f01d0d7a35bddc6ec0df4.png"
     },
     {
       "id": "securo-finance/plugin-neon-themes",
@@ -868,10 +870,10 @@
     {
       "id": "securo-finance/plugin-tavily",
       "repository": "https://github.com/securo-finance/plugin-tavily",
-      "release": "v1.0.0",
-      "commit": "fc611c1a5e2761c1d1464b9b076356664567231f",
-      "manifest": "manifests/securo-finance--plugin-tavily--fc611c1a5e2761c1d1464b9b076356664567231f.json",
-      "manifest_sha256": "d2f4e135252912cc7f60a5ffecd7b309b3930c73291d3591bfd353551c432428",
+      "release": "v1.0.1",
+      "commit": "4f0b0f8167ce716dc325c7eddfded7e188122673",
+      "manifest": "manifests/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.json",
+      "manifest_sha256": "16d30e040d75f0eda60a468b26b8ba5a0691fcd38c605edc94177a1bb302eabb",
       "name": {
         "en": "Tavily web search",
         "pt-BR": "Busca na web Tavily",
@@ -890,7 +892,7 @@
         "de": "Lässt deine Agenten mit Tavily im Web suchen und Seiten auslesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Tavily-API-Schlüssel (kostenloser Tarif verfügbar).",
         "it": "Permette ai tuoi agenti di cercare sul web ed estrarre pagine con Tavily: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Tavily (piano gratuito disponibile)."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "AGPL-3.0-only",
       "min_securo_version": "0.25.0",
       "contributes": {
@@ -916,9 +918,10 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-05T15:34:26Z",
-      "updated_at": "2026-12-05T15:29:54Z",
-      "readme": "readmes/securo-finance--plugin-tavily--fc611c1a5e2761c1d1464b9b076356664567231f.md",
-      "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4"
+      "updated_at": "2026-12-05T15:37:28Z",
+      "readme": "readmes/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.md",
+      "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4",
+      "icon": "icons/05a8237214f847ae785dcdf39f739bc4bcf5d7eeba91800f93d688432619e2d0.webp"
     },
     {
       "id": "waterlilith0/securo-generic-fints",

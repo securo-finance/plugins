@@ -18,7 +18,7 @@
     "de": "Lässt deine Agenten mit Tavily im Web suchen und Seiten auslesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Tavily-API-Schlüssel (kostenloser Tarif verfügbar).",
     "it": "Permette ai tuoi agenti di cercare sul web ed estrarre pagine con Tavily: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Tavily (piano gratuito disponibile)."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": "https://github.com/securo-finance/plugin-tavily",
   "license": "AGPL-3.0-only",
   "min_securo_version": "0.25.0",
