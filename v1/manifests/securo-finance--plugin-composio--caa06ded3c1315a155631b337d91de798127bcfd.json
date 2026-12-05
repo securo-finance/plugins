@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-composio",
+  "name": {
+    "en": "Composio app connections",
+    "pt-BR": "Conexões de apps Composio",
+    "pt-PT": "Ligações de apps Composio",
+    "es": "Conexiones de apps Composio",
+    "fr": "Connexions d'apps Composio",
+    "de": "App-Verbindungen Composio",
+    "it": "Connessioni app Composio"
+  },
+  "description": {
+    "en": "Connects your agents to Gmail, Google Drive, Google Sheets, Calendar and many other apps through Composio: find bills and receipts in your email, log expenses to a spreadsheet, keep statements in Drive. You connect each app once on Composio. Needs a Composio API key (free plan available).",
+    "pt-BR": "Conecta seus agentes ao Gmail, Google Drive, Google Sheets, Agenda e muitos outros apps pelo Composio: achar faturas e recibos no seu e-mail, registrar gastos numa planilha, guardar extratos no Drive. Você conecta cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
+    "pt-PT": "Liga os seus agentes ao Gmail, Google Drive, Google Sheets, Calendário e muitas outras apps através do Composio: encontrar faturas e recibos no seu e-mail, registar despesas numa folha de cálculo, guardar extratos no Drive. Liga cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
+    "es": "Conecta tus agentes a Gmail, Google Drive, Google Sheets, Calendar y muchas otras apps mediante Composio: encontrar facturas y recibos en tu correo, anotar gastos en una hoja de cálculo, guardar extractos en Drive. Conectas cada app una vez en Composio. Necesita una clave de API de Composio (hay plan gratuito).",
+    "fr": "Relie vos agents à Gmail, Google Drive, Google Sheets, Agenda et bien d'autres apps via Composio : retrouver factures et reçus dans vos e-mails, noter des dépenses dans un tableur, ranger vos relevés dans Drive. Vous connectez chaque app une fois sur Composio. Nécessite une clé API Composio (offre gratuite disponible).",
+    "de": "Verbindet deine Agenten über Composio mit Gmail, Google Drive, Google Sheets, Kalender und vielen anderen Apps: Rechnungen und Belege in deinen E-Mails finden, Ausgaben in eine Tabelle eintragen, Kontoauszüge in Drive ablegen. Du verbindest jede App einmal bei Composio. Benötigt einen Composio-API-Schlüssel (kostenloser Tarif verfügbar).",
+    "it": "Collega i tuoi agenti a Gmail, Google Drive, Google Sheets, Calendar e molte altre app tramite Composio: trovare fatture e ricevute nella tua email, annotare spese in un foglio di calcolo, archiviare estratti conto su Drive. Colleghi ogni app una volta su Composio. Richiede una chiave API Composio (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-composio",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "connect.composio.dev",
+      "purpose": "The Composio MCP server, for the apps you connect there"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "composio",
+        "name": {
+          "en": "Composio",
+          "pt-BR": "Composio",
+          "pt-PT": "Composio",
+          "es": "Composio",
+          "fr": "Composio",
+          "de": "Composio",
+          "it": "Composio"
+        },
+        "description": {
+          "en": "Gmail, Drive, Sheets and other apps",
+          "pt-BR": "Gmail, Drive, Sheets e outros apps",
+          "pt-PT": "Gmail, Drive, Sheets e outras apps",
+          "es": "Gmail, Drive, Sheets y otras apps",
+          "fr": "Gmail, Drive, Sheets et autres apps",
+          "de": "Gmail, Drive, Sheets und weitere Apps",
+          "it": "Gmail, Drive, Sheets e altre app"
+        },
+        "url": "https://connect.composio.dev/mcp",
+        "headers": {
+          "x-consumer-api-key": "{{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "Consumer API key",
+              "pt-BR": "Chave de API (consumer)",
+              "pt-PT": "Chave de API (consumer)",
+              "es": "Clave de API (consumer)",
+              "fr": "Clé API (consumer)",
+              "de": "Consumer-API-Schlüssel",
+              "it": "Chiave API (consumer)"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

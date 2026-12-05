@@ -643,6 +643,62 @@
       "icon": "icons/3d3322fe7278649df606966359b36267032d780ecf76906895dc17c329cbb1a2.png"
     },
     {
+      "id": "securo-finance/plugin-apify",
+      "repository": "https://github.com/securo-finance/plugin-apify",
+      "release": "v1.0.0",
+      "commit": "08a98749ba51e98ede3582f0e198fff33d20aae4",
+      "manifest": "manifests/securo-finance--plugin-apify--08a98749ba51e98ede3582f0e198fff33d20aae4.json",
+      "manifest_sha256": "a92e6295bf09aa787bc48225afbcace50e6f69d15fd7f91d4e0abee0293b2c71",
+      "name": {
+        "en": "Apify web data",
+        "pt-BR": "Dados da web Apify",
+        "pt-PT": "Dados da web Apify",
+        "es": "Datos web Apify",
+        "fr": "Données web Apify",
+        "de": "Webdaten Apify",
+        "it": "Dati web Apify"
+      },
+      "description": {
+        "en": "Lets your agents collect data from websites that have no API with Apify's ready-made scrapers: prices from a store, rates and fees from a bank's page, listings you're watching. Needs an Apify API token (free plan available).",
+        "pt-BR": "Deixa seus agentes coletarem dados de sites que não têm API com os extratores prontos da Apify: preços de uma loja, taxas e tarifas na página de um banco, anúncios que você acompanha. Precisa de um token de API da Apify (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes recolher dados de sites sem API com os extratores prontos da Apify: preços de uma loja, taxas e comissões na página de um banco, anúncios que acompanha. Precisa de um token de API da Apify (há plano gratuito).",
+        "es": "Permite que tus agentes recojan datos de sitios web sin API con los extractores listos de Apify: precios de una tienda, tasas y comisiones en la página de un banco, anuncios que sigues. Necesita un token de API de Apify (hay plan gratuito).",
+        "fr": "Permet à vos agents de collecter des données sur des sites sans API avec les extracteurs prêts à l'emploi d'Apify : prix d'une boutique, taux et frais sur la page d'une banque, annonces que vous suivez. Nécessite un jeton API Apify (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit den fertigen Scrapern von Apify Daten von Websites ohne API sammeln: Preise eines Shops, Zinsen und Gebühren auf der Seite einer Bank, Angebote, die du beobachtest. Benötigt ein Apify-API-Token (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di raccogliere dati da siti senza API con gli estrattori pronti di Apify: prezzi di un negozio, tassi e commissioni sulla pagina di una banca, annunci che segui. Richiede un token API Apify (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:23:44Z",
+      "updated_at": "2026-12-05T16:23:24Z",
+      "readme": "readmes/securo-finance--plugin-apify--08a98749ba51e98ede3582f0e198fff33d20aae4.md",
+      "readme_sha256": "1d431e1c39996b6c1fb15382231715c94b815511c02ad22185b34973638e8c83",
+      "icon": "icons/bd364b7e13e0f030c3db9840dbf8e4cb46bcff8771da4652dac96431246e0bc9.png"
+    },
+    {
       "id": "securo-finance/plugin-brapi",
       "repository": "https://github.com/securo-finance/plugin-brapi",
       "release": "v1.0.0",
@@ -753,6 +809,62 @@
       "readme": "readmes/securo-finance--plugin-coingecko--dbb2d6b275bbd6a6e82a852cf6f9029315115085.md",
       "readme_sha256": "93503d7c85cce1cbf62745101646e922da9e163a9ecb540485e16d06c65d78bb",
       "icon": "icons/71abf416d6bd3e0fa9614e1890dc32d40140a2e3ffde76c2cd2657a872d0620d.png"
+    },
+    {
+      "id": "securo-finance/plugin-composio",
+      "repository": "https://github.com/securo-finance/plugin-composio",
+      "release": "v1.0.0",
+      "commit": "caa06ded3c1315a155631b337d91de798127bcfd",
+      "manifest": "manifests/securo-finance--plugin-composio--caa06ded3c1315a155631b337d91de798127bcfd.json",
+      "manifest_sha256": "ab05e928bf92dfa4bfbf8632f94958b7abb87e9f9c73f1a2eb0f13d9c9bcdb53",
+      "name": {
+        "en": "Composio app connections",
+        "pt-BR": "Conexões de apps Composio",
+        "pt-PT": "Ligações de apps Composio",
+        "es": "Conexiones de apps Composio",
+        "fr": "Connexions d'apps Composio",
+        "de": "App-Verbindungen Composio",
+        "it": "Connessioni app Composio"
+      },
+      "description": {
+        "en": "Connects your agents to Gmail, Google Drive, Google Sheets, Calendar and many other apps through Composio: find bills and receipts in your email, log expenses to a spreadsheet, keep statements in Drive. You connect each app once on Composio. Needs a Composio API key (free plan available).",
+        "pt-BR": "Conecta seus agentes ao Gmail, Google Drive, Google Sheets, Agenda e muitos outros apps pelo Composio: achar faturas e recibos no seu e-mail, registrar gastos numa planilha, guardar extratos no Drive. Você conecta cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
+        "pt-PT": "Liga os seus agentes ao Gmail, Google Drive, Google Sheets, Calendário e muitas outras apps através do Composio: encontrar faturas e recibos no seu e-mail, registar despesas numa folha de cálculo, guardar extratos no Drive. Liga cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
+        "es": "Conecta tus agentes a Gmail, Google Drive, Google Sheets, Calendar y muchas otras apps mediante Composio: encontrar facturas y recibos en tu correo, anotar gastos en una hoja de cálculo, guardar extractos en Drive. Conectas cada app una vez en Composio. Necesita una clave de API de Composio (hay plan gratuito).",
+        "fr": "Relie vos agents à Gmail, Google Drive, Google Sheets, Agenda et bien d'autres apps via Composio : retrouver factures et reçus dans vos e-mails, noter des dépenses dans un tableur, ranger vos relevés dans Drive. Vous connectez chaque app une fois sur Composio. Nécessite une clé API Composio (offre gratuite disponible).",
+        "de": "Verbindet deine Agenten über Composio mit Gmail, Google Drive, Google Sheets, Kalender und vielen anderen Apps: Rechnungen und Belege in deinen E-Mails finden, Ausgaben in eine Tabelle eintragen, Kontoauszüge in Drive ablegen. Du verbindest jede App einmal bei Composio. Benötigt einen Composio-API-Schlüssel (kostenloser Tarif verfügbar).",
+        "it": "Collega i tuoi agenti a Gmail, Google Drive, Google Sheets, Calendar e molte altre app tramite Composio: trovare fatture e ricevute nella tua email, annotare spese in un foglio di calcolo, archiviare estratti conto su Drive. Colleghi ogni app una volta su Composio. Richiede una chiave API Composio (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:23:44Z",
+      "updated_at": "2026-12-05T16:22:56Z",
+      "readme": "readmes/securo-finance--plugin-composio--caa06ded3c1315a155631b337d91de798127bcfd.md",
+      "readme_sha256": "26d551e88010b76553cc287651b35f4a9e4e6c95afa1205357feceb3185e4772",
+      "icon": "icons/aeb745bb54377db6caf9ccca97b86af5ea70b7e9660e1883b337cca4187ac7e0.png"
     },
     {
       "id": "securo-finance/plugin-exchangerate",
@@ -1036,6 +1148,62 @@
       "icon": "icons/dac09c39419cb0d36503fc6fea3c9a045cad348a1bb568eb63fe14725c7c4a81.png"
     },
     {
+      "id": "securo-finance/plugin-resend",
+      "repository": "https://github.com/securo-finance/plugin-resend",
+      "release": "v1.0.0",
+      "commit": "416a3f356a4bc0e1d3ea1620d3241f4664d1d660",
+      "manifest": "manifests/securo-finance--plugin-resend--416a3f356a4bc0e1d3ea1620d3241f4664d1d660.json",
+      "manifest_sha256": "a63b69d8773093f1e26b486871d4c5254680b4ddc188e5bd2d41762fddca19c3",
+      "name": {
+        "en": "Resend email",
+        "pt-BR": "E-mail Resend",
+        "pt-PT": "E-mail Resend",
+        "es": "Correo Resend",
+        "fr": "E-mail Resend",
+        "de": "E-Mail Resend",
+        "it": "Email Resend"
+      },
+      "description": {
+        "en": "Lets your agents send email with Resend: your monthly summary, a reminder before a bill is due, or a report from a routine, straight to your inbox. Needs a Resend API key and a sender domain or address set up there (free plan available).",
+        "pt-BR": "Deixa seus agentes enviarem e-mails com o Resend: o resumo do mês, um lembrete antes do vencimento de uma conta ou o relatório de uma rotina, direto na sua caixa de entrada. Precisa de uma chave de API do Resend e de um domínio ou endereço de envio configurado lá (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes enviar e-mails com o Resend: o resumo do mês, um lembrete antes do vencimento de uma conta ou o relatório de uma rotina, diretamente na sua caixa de entrada. Precisa de uma chave de API do Resend e de um domínio ou endereço de envio configurado lá (há plano gratuito).",
+        "es": "Permite que tus agentes envíen correos con Resend: tu resumen mensual, un recordatorio antes del vencimiento de una factura o el informe de una rutina, directo a tu bandeja. Necesita una clave de API de Resend y un dominio o dirección de envío configurado allí (hay plan gratuito).",
+        "fr": "Permet à vos agents d'envoyer des e-mails avec Resend : votre résumé du mois, un rappel avant l'échéance d'une facture ou le rapport d'une routine, directement dans votre boîte. Nécessite une clé API Resend et un domaine ou une adresse d'envoi configurés là-bas (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit Resend E-Mails senden: deine Monatsübersicht, eine Erinnerung vor einer fälligen Rechnung oder den Bericht einer Routine, direkt in dein Postfach. Benötigt einen Resend-API-Schlüssel und eine dort eingerichtete Absenderdomain oder -adresse (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di inviare email con Resend: il riepilogo del mese, un promemoria prima della scadenza di una bolletta o il report di una routine, direttamente nella tua casella. Richiede una chiave API Resend e un dominio o indirizzo di invio configurato lì (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:23:44Z",
+      "updated_at": "2026-12-05T16:23:14Z",
+      "readme": "readmes/securo-finance--plugin-resend--416a3f356a4bc0e1d3ea1620d3241f4664d1d660.md",
+      "readme_sha256": "3969c4c47c3406fefc7bf96fa1d44492e60b0f2ba705a7ff5a4602f76d07ee16",
+      "icon": "icons/96b65bbc1f209d47dcb7d9578b238cbadc9bca4051796c016e7e20a18c0f0652.png"
+    },
+    {
       "id": "securo-finance/plugin-streaming",
       "repository": "https://github.com/securo-finance/plugin-streaming",
       "release": "v1.1.1",
@@ -1202,6 +1370,62 @@
       "readme": "readmes/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.md",
       "readme_sha256": "bf7766d5b4dd4c7f00a95d493193dedef7b755958084ea81c31256c90bad9765",
       "icon": "icons/f64bf3d826d37e558d61bedd405bb936517714a79d6196c0dce15750333b95ac.png"
+    },
+    {
+      "id": "securo-finance/plugin-zapier",
+      "repository": "https://github.com/securo-finance/plugin-zapier",
+      "release": "v1.0.0",
+      "commit": "0426d1591ca57d4b9f50ffedcb54be9e974f3aab",
+      "manifest": "manifests/securo-finance--plugin-zapier--0426d1591ca57d4b9f50ffedcb54be9e974f3aab.json",
+      "manifest_sha256": "ffb855f858f5d6498c09d5bb19baf29f3c82e4ef93b3cfbd15b86034ef83ab02",
+      "name": {
+        "en": "Zapier app actions",
+        "pt-BR": "Ações em apps Zapier",
+        "pt-PT": "Ações em apps Zapier",
+        "es": "Acciones en apps Zapier",
+        "fr": "Actions d'apps Zapier",
+        "de": "App-Aktionen Zapier",
+        "it": "Azioni su app Zapier"
+      },
+      "description": {
+        "en": "Lets your agents act in the apps you pick on Zapier, such as Gmail, Google Sheets, Google Drive and Calendar: find bills in your email, add a row to your budget sheet, set a reminder for a due date. You choose the apps and actions on Zapier. Needs a Zapier connection token (free plan available).",
+        "pt-BR": "Deixa seus agentes agirem nos apps que você escolher no Zapier, como Gmail, Google Sheets, Google Drive e Agenda: achar faturas no seu e-mail, adicionar uma linha na planilha do orçamento, criar um lembrete de vencimento. Você escolhe os apps e as ações no Zapier. Precisa de um token de conexão do Zapier (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes agir nas apps que escolher no Zapier, como Gmail, Google Sheets, Google Drive e Calendário: encontrar faturas no seu e-mail, acrescentar uma linha à folha do orçamento, criar um lembrete de vencimento. Escolhe as apps e as ações no Zapier. Precisa de um token de ligação do Zapier (há plano gratuito).",
+        "es": "Permite que tus agentes actúen en las apps que elijas en Zapier, como Gmail, Google Sheets, Google Drive y Calendar: encontrar facturas en tu correo, añadir una fila a tu hoja de presupuesto, crear un recordatorio de vencimiento. Eliges las apps y las acciones en Zapier. Necesita un token de conexión de Zapier (hay plan gratuito).",
+        "fr": "Permet à vos agents d'agir dans les apps que vous choisissez sur Zapier, comme Gmail, Google Sheets, Google Drive et Agenda : retrouver des factures dans vos e-mails, ajouter une ligne à votre tableau de budget, créer un rappel d'échéance. Vous choisissez les apps et les actions sur Zapier. Nécessite un jeton de connexion Zapier (offre gratuite disponible).",
+        "de": "Lässt deine Agenten in den Apps handeln, die du bei Zapier auswählst, etwa Gmail, Google Sheets, Google Drive und Kalender: Rechnungen in deinen E-Mails finden, eine Zeile in deine Budgettabelle eintragen, eine Erinnerung für eine Fälligkeit anlegen. Apps und Aktionen wählst du bei Zapier. Benötigt ein Zapier-Verbindungstoken (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di agire nelle app che scegli su Zapier, come Gmail, Google Sheets, Google Drive e Calendar: trovare fatture nella tua email, aggiungere una riga al foglio del budget, creare un promemoria di scadenza. Scegli app e azioni su Zapier. Richiede un token di connessione Zapier (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:23:44Z",
+      "updated_at": "2026-12-05T16:23:05Z",
+      "readme": "readmes/securo-finance--plugin-zapier--0426d1591ca57d4b9f50ffedcb54be9e974f3aab.md",
+      "readme_sha256": "3c7e66077192e72bbf386ac2abe6645425f2aff3c73399a03a634936f1dad1d1",
+      "icon": "icons/7aaf46aa3725d01d0aae0c90c804f3737509f46dfe6822310829dd09031600b5.png"
     },
     {
       "id": "waterlilith0/securo-generic-fints",

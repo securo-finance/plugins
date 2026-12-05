@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-resend",
+  "name": {
+    "en": "Resend email",
+    "pt-BR": "E-mail Resend",
+    "pt-PT": "E-mail Resend",
+    "es": "Correo Resend",
+    "fr": "E-mail Resend",
+    "de": "E-Mail Resend",
+    "it": "Email Resend"
+  },
+  "description": {
+    "en": "Lets your agents send email with Resend: your monthly summary, a reminder before a bill is due, or a report from a routine, straight to your inbox. Needs a Resend API key and a sender domain or address set up there (free plan available).",
+    "pt-BR": "Deixa seus agentes enviarem e-mails com o Resend: o resumo do mês, um lembrete antes do vencimento de uma conta ou o relatório de uma rotina, direto na sua caixa de entrada. Precisa de uma chave de API do Resend e de um domínio ou endereço de envio configurado lá (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes enviar e-mails com o Resend: o resumo do mês, um lembrete antes do vencimento de uma conta ou o relatório de uma rotina, diretamente na sua caixa de entrada. Precisa de uma chave de API do Resend e de um domínio ou endereço de envio configurado lá (há plano gratuito).",
+    "es": "Permite que tus agentes envíen correos con Resend: tu resumen mensual, un recordatorio antes del vencimiento de una factura o el informe de una rutina, directo a tu bandeja. Necesita una clave de API de Resend y un dominio o dirección de envío configurado allí (hay plan gratuito).",
+    "fr": "Permet à vos agents d'envoyer des e-mails avec Resend : votre résumé du mois, un rappel avant l'échéance d'une facture ou le rapport d'une routine, directement dans votre boîte. Nécessite une clé API Resend et un domaine ou une adresse d'envoi configurés là-bas (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit Resend E-Mails senden: deine Monatsübersicht, eine Erinnerung vor einer fälligen Rechnung oder den Bericht einer Routine, direkt in dein Postfach. Benötigt einen Resend-API-Schlüssel und eine dort eingerichtete Absenderdomain oder -adresse (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di inviare email con Resend: il riepilogo del mese, un promemoria prima della scadenza di una bolletta o il report di una routine, direttamente nella tua casella. Richiede una chiave API Resend e un dominio o indirizzo di invio configurato lì (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-resend",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.resend.com",
+      "purpose": "The Resend MCP server, for sending email"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "resend",
+        "name": {
+          "en": "Resend",
+          "pt-BR": "Resend",
+          "pt-PT": "Resend",
+          "es": "Resend",
+          "fr": "Resend",
+          "de": "Resend",
+          "it": "Resend"
+        },
+        "description": {
+          "en": "Send email",
+          "pt-BR": "Envio de e-mails",
+          "pt-PT": "Envio de e-mails",
+          "es": "Envío de correos",
+          "fr": "Envoi d'e-mails",
+          "de": "E-Mails senden",
+          "it": "Invio di email"
+        },
+        "url": "https://mcp.resend.com/mcp",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

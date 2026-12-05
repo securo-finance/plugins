@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-apify",
+  "name": {
+    "en": "Apify web data",
+    "pt-BR": "Dados da web Apify",
+    "pt-PT": "Dados da web Apify",
+    "es": "Datos web Apify",
+    "fr": "Données web Apify",
+    "de": "Webdaten Apify",
+    "it": "Dati web Apify"
+  },
+  "description": {
+    "en": "Lets your agents collect data from websites that have no API with Apify's ready-made scrapers: prices from a store, rates and fees from a bank's page, listings you're watching. Needs an Apify API token (free plan available).",
+    "pt-BR": "Deixa seus agentes coletarem dados de sites que não têm API com os extratores prontos da Apify: preços de uma loja, taxas e tarifas na página de um banco, anúncios que você acompanha. Precisa de um token de API da Apify (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes recolher dados de sites sem API com os extratores prontos da Apify: preços de uma loja, taxas e comissões na página de um banco, anúncios que acompanha. Precisa de um token de API da Apify (há plano gratuito).",
+    "es": "Permite que tus agentes recojan datos de sitios web sin API con los extractores listos de Apify: precios de una tienda, tasas y comisiones en la página de un banco, anuncios que sigues. Necesita un token de API de Apify (hay plan gratuito).",
+    "fr": "Permet à vos agents de collecter des données sur des sites sans API avec les extracteurs prêts à l'emploi d'Apify : prix d'une boutique, taux et frais sur la page d'une banque, annonces que vous suivez. Nécessite un jeton API Apify (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit den fertigen Scrapern von Apify Daten von Websites ohne API sammeln: Preise eines Shops, Zinsen und Gebühren auf der Seite einer Bank, Angebote, die du beobachtest. Benötigt ein Apify-API-Token (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di raccogliere dati da siti senza API con gli estrattori pronti di Apify: prezzi di un negozio, tassi e commissioni sulla pagina di una banca, annunci che segui. Richiede un token API Apify (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-apify",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.apify.com",
+      "purpose": "The Apify MCP server, for web scrapers"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "apify",
+        "name": {
+          "en": "Apify",
+          "pt-BR": "Apify",
+          "pt-PT": "Apify",
+          "es": "Apify",
+          "fr": "Apify",
+          "de": "Apify",
+          "it": "Apify"
+        },
+        "description": {
+          "en": "Data from websites without an API",
+          "pt-BR": "Dados de sites sem API",
+          "pt-PT": "Dados de sites sem API",
+          "es": "Datos de sitios sin API",
+          "fr": "Données de sites sans API",
+          "de": "Daten von Websites ohne API",
+          "it": "Dati da siti senza API"
+        },
+        "url": "https://mcp.apify.com",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API token",
+              "pt-BR": "Token de API",
+              "pt-PT": "Token de API",
+              "es": "Token de API",
+              "fr": "Jeton API",
+              "de": "API-Token",
+              "it": "Token API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}
