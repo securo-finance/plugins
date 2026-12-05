@@ -1,0 +1,72 @@
+{
+  "id": "securo-finance/plugin-alphavantage",
+  "name": {
+    "en": "Alpha Vantage markets and economy",
+    "pt-BR": "Mercado e economia Alpha Vantage",
+    "pt-PT": "Mercados e economia Alpha Vantage",
+    "es": "Mercados y economía Alpha Vantage",
+    "fr": "Marchés et économie Alpha Vantage",
+    "de": "Märkte und Konjunktur Alpha Vantage",
+    "it": "Mercati ed economia Alpha Vantage"
+  },
+  "description": {
+    "en": "Lets your agents look up stocks, fundamentals and economic indicators such as inflation, interest rates and GDP with Alpha Vantage: put your returns next to inflation. Needs a free Alpha Vantage API key (the free plan allows a few dozen requests a day).",
+    "pt-BR": "Deixa seus agentes consultarem ações, fundamentos e indicadores econômicos como inflação, juros e PIB com a Alpha Vantage: comparar seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de consultas por dia).",
+    "pt-PT": "Permite aos seus agentes consultar ações, fundamentais e indicadores económicos como inflação, juros e PIB com a Alpha Vantage: comparar o seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de pedidos por dia).",
+    "es": "Permite que tus agentes consulten acciones, fundamentales e indicadores económicos como inflación, tipos de interés y PIB con Alpha Vantage: comparar tu rentabilidad con la inflación. Necesita una clave de API gratuita de Alpha Vantage (el plan gratuito permite unas decenas de consultas al día).",
+    "fr": "Permet à vos agents de consulter les actions, les fondamentaux et les indicateurs économiques comme l'inflation, les taux d'intérêt et le PIB avec Alpha Vantage : comparer votre rendement à l'inflation. Nécessite une clé API Alpha Vantage gratuite (l'offre gratuite permet quelques dizaines de requêtes par jour).",
+    "de": "Lässt deine Agenten mit Alpha Vantage Aktien, Fundamentaldaten und Wirtschaftsindikatoren wie Inflation, Zinsen und BIP abfragen: deine Rendite neben die Inflation stellen. Benötigt einen kostenlosen Alpha-Vantage-API-Schlüssel (der kostenlose Tarif erlaubt einige Dutzend Abfragen am Tag).",
+    "it": "Permette ai tuoi agenti di consultare azioni, fondamentali e indicatori economici come inflazione, tassi d'interesse e PIL con Alpha Vantage: confrontare il tuo rendimento con l'inflazione. Richiede una chiave API Alpha Vantage gratuita (il piano gratuito consente alcune decine di richieste al giorno)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-alphavantage",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.alphavantage.co",
+      "purpose": "The Alpha Vantage MCP server, for market and economic data"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "alphavantage",
+        "name": {
+          "en": "Alpha Vantage",
+          "pt-BR": "Alpha Vantage",
+          "pt-PT": "Alpha Vantage",
+          "es": "Alpha Vantage",
+          "fr": "Alpha Vantage",
+          "de": "Alpha Vantage",
+          "it": "Alpha Vantage"
+        },
+        "description": {
+          "en": "Stocks, fundamentals and economic indicators",
+          "pt-BR": "Ações, fundamentos e indicadores econômicos",
+          "pt-PT": "Ações, fundamentais e indicadores económicos",
+          "es": "Acciones, fundamentales e indicadores económicos",
+          "fr": "Actions, fondamentaux et indicateurs économiques",
+          "de": "Aktien, Fundamentaldaten und Wirtschaftsindikatoren",
+          "it": "Azioni, fondamentali e indicatori economici"
+        },
+        "url": "https://mcp.alphavantage.co/mcp?apikey={{api_key}}",
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

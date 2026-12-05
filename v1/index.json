@@ -587,6 +587,230 @@
       "archive_sha256": "6f9f17dd37dfeb17ed0dc7543ef8ac693d42cb5adfe1c0746e5de302ed1facba"
     },
     {
+      "id": "securo-finance/plugin-alphavantage",
+      "repository": "https://github.com/securo-finance/plugin-alphavantage",
+      "release": "v1.0.0",
+      "commit": "6d0f6827a7a030c8929d918f88350c4dc26714ff",
+      "manifest": "manifests/securo-finance--plugin-alphavantage--6d0f6827a7a030c8929d918f88350c4dc26714ff.json",
+      "manifest_sha256": "c8dd6e27b9c563339a60e2f0aa36bfeb28f1cd142cc5723221e50197eed0712c",
+      "name": {
+        "en": "Alpha Vantage markets and economy",
+        "pt-BR": "Mercado e economia Alpha Vantage",
+        "pt-PT": "Mercados e economia Alpha Vantage",
+        "es": "Mercados y economía Alpha Vantage",
+        "fr": "Marchés et économie Alpha Vantage",
+        "de": "Märkte und Konjunktur Alpha Vantage",
+        "it": "Mercati ed economia Alpha Vantage"
+      },
+      "description": {
+        "en": "Lets your agents look up stocks, fundamentals and economic indicators such as inflation, interest rates and GDP with Alpha Vantage: put your returns next to inflation. Needs a free Alpha Vantage API key (the free plan allows a few dozen requests a day).",
+        "pt-BR": "Deixa seus agentes consultarem ações, fundamentos e indicadores econômicos como inflação, juros e PIB com a Alpha Vantage: comparar seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de consultas por dia).",
+        "pt-PT": "Permite aos seus agentes consultar ações, fundamentais e indicadores económicos como inflação, juros e PIB com a Alpha Vantage: comparar o seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de pedidos por dia).",
+        "es": "Permite que tus agentes consulten acciones, fundamentales e indicadores económicos como inflación, tipos de interés y PIB con Alpha Vantage: comparar tu rentabilidad con la inflación. Necesita una clave de API gratuita de Alpha Vantage (el plan gratuito permite unas decenas de consultas al día).",
+        "fr": "Permet à vos agents de consulter les actions, les fondamentaux et les indicateurs économiques comme l'inflation, les taux d'intérêt et le PIB avec Alpha Vantage : comparer votre rendement à l'inflation. Nécessite une clé API Alpha Vantage gratuite (l'offre gratuite permet quelques dizaines de requêtes par jour).",
+        "de": "Lässt deine Agenten mit Alpha Vantage Aktien, Fundamentaldaten und Wirtschaftsindikatoren wie Inflation, Zinsen und BIP abfragen: deine Rendite neben die Inflation stellen. Benötigt einen kostenlosen Alpha-Vantage-API-Schlüssel (der kostenlose Tarif erlaubt einige Dutzend Abfragen am Tag).",
+        "it": "Permette ai tuoi agenti di consultare azioni, fondamentali e indicatori economici come inflazione, tassi d'interesse e PIL con Alpha Vantage: confrontare il tuo rendimento con l'inflazione. Richiede una chiave API Alpha Vantage gratuita (il piano gratuito consente alcune decine di richieste al giorno)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:06:04Z",
+      "updated_at": "2026-12-05T16:05:30Z",
+      "readme": "readmes/securo-finance--plugin-alphavantage--6d0f6827a7a030c8929d918f88350c4dc26714ff.md",
+      "readme_sha256": "1e9f448c4e5b1e068ad5085065a760f803ac2e31c910e50f0acacdfe48a3b485",
+      "icon": "icons/3d3322fe7278649df606966359b36267032d780ecf76906895dc17c329cbb1a2.png"
+    },
+    {
+      "id": "securo-finance/plugin-brapi",
+      "repository": "https://github.com/securo-finance/plugin-brapi",
+      "release": "v1.0.0",
+      "commit": "9a8f6c610025dd90b52cd3fa2ec544a388a4e01a",
+      "manifest": "manifests/securo-finance--plugin-brapi--9a8f6c610025dd90b52cd3fa2ec544a388a4e01a.json",
+      "manifest_sha256": "723a617306a10a488a14d87b00301149d15f0aaaf34cf4f2d41edc257fb6ab77",
+      "name": {
+        "en": "brapi Brazilian stocks",
+        "pt-BR": "Ações da B3 brapi",
+        "pt-PT": "Ações brasileiras brapi",
+        "es": "Acciones brasileñas brapi",
+        "fr": "Actions brésiliennes brapi",
+        "de": "Brasilianische Aktien brapi",
+        "it": "Azioni brasiliane brapi"
+      },
+      "description": {
+        "en": "Lets your agents look up Brazilian stocks, real estate funds (FIIs), dividends and economic indicators with brapi: quotes, price history and what your holdings paid. Needs a brapi token (free plan available).",
+        "pt-BR": "Deixa seus agentes consultarem ações da B3, FIIs, dividendos e indicadores econômicos com a brapi: cotações, histórico de preços e quanto seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes consultar ações brasileiras, fundos imobiliários (FII), dividendos e indicadores económicos com a brapi: cotações, histórico de preços e quanto os seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
+        "es": "Permite que tus agentes consulten acciones brasileñas, fondos inmobiliarios (FII), dividendos e indicadores económicos con brapi: cotizaciones, historial de precios y lo que pagaron tus activos. Necesita un token de brapi (hay plan gratuito).",
+        "fr": "Permet à vos agents de consulter les actions brésiliennes, les fonds immobiliers (FII), les dividendes et les indicateurs économiques avec brapi : cours, historique des prix et ce que vos titres ont versé. Nécessite un jeton brapi (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit brapi brasilianische Aktien, Immobilienfonds (FII), Dividenden und Wirtschaftsindikatoren abfragen: Kurse, Kursverlauf und was deine Anlagen ausgeschüttet haben. Benötigt ein brapi-Token (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di consultare azioni brasiliane, fondi immobiliari (FII), dividendi e indicatori economici con brapi: quotazioni, storico dei prezzi e quanto hanno pagato i tuoi titoli. Richiede un token brapi (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:06:04Z",
+      "updated_at": "2026-12-05T16:04:54Z",
+      "readme": "readmes/securo-finance--plugin-brapi--9a8f6c610025dd90b52cd3fa2ec544a388a4e01a.md",
+      "readme_sha256": "9d4e29084da5191331f7371dd3ee1cf1dce99578c5168e9551362ae6be93afea",
+      "icon": "icons/c58fecfdcf8d552100832204efc14fd5cde6e23fab9d5e5f141116fc7250da75.png"
+    },
+    {
+      "id": "securo-finance/plugin-coingecko",
+      "repository": "https://github.com/securo-finance/plugin-coingecko",
+      "release": "v1.0.0",
+      "commit": "dbb2d6b275bbd6a6e82a852cf6f9029315115085",
+      "manifest": "manifests/securo-finance--plugin-coingecko--dbb2d6b275bbd6a6e82a852cf6f9029315115085.json",
+      "manifest_sha256": "1fde7f9c01e92408cb5736cf9a9bc9ededba3af2231027cc233ed0008470b287",
+      "name": {
+        "en": "CoinGecko crypto prices",
+        "pt-BR": "Preços de cripto CoinGecko",
+        "pt-PT": "Preços de cripto CoinGecko",
+        "es": "Precios cripto CoinGecko",
+        "fr": "Cours crypto CoinGecko",
+        "de": "Kryptokurse CoinGecko",
+        "it": "Prezzi cripto CoinGecko"
+      },
+      "description": {
+        "en": "Lets your agents check cryptocurrency prices, market data and history with CoinGecko, in any currency: what your coins are worth today, or how they moved this year. No account or key needed.",
+        "pt-BR": "Deixa seus agentes consultarem preços, dados de mercado e histórico de criptomoedas com a CoinGecko, em qualquer moeda: quanto valem suas moedas hoje ou como variaram no ano. Não precisa de conta nem de chave.",
+        "pt-PT": "Permite aos seus agentes consultar preços, dados de mercado e histórico de criptomoedas com a CoinGecko, em qualquer moeda: quanto valem as suas moedas hoje ou como variaram no ano. Não precisa de conta nem de chave.",
+        "es": "Permite que tus agentes consulten precios, datos de mercado e historial de criptomonedas con CoinGecko, en cualquier moneda: cuánto valen tus monedas hoy o cómo variaron este año. No necesita cuenta ni clave.",
+        "fr": "Permet à vos agents de consulter les cours, les données de marché et l'historique des cryptomonnaies avec CoinGecko, dans n'importe quelle devise : ce que valent vos jetons aujourd'hui ou leur évolution cette année. Sans compte ni clé.",
+        "de": "Lässt deine Agenten mit CoinGecko Kryptokurse, Marktdaten und Verläufe in jeder Währung abfragen: was deine Coins heute wert sind oder wie sie sich dieses Jahr entwickelt haben. Kein Konto und kein Schlüssel nötig.",
+        "it": "Permette ai tuoi agenti di consultare prezzi, dati di mercato e storico delle criptovalute con CoinGecko, in qualsiasi valuta: quanto valgono oggi le tue monete o come sono andate quest'anno. Non servono account né chiave."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:06:04Z",
+      "updated_at": "2026-12-05T16:05:04Z",
+      "readme": "readmes/securo-finance--plugin-coingecko--dbb2d6b275bbd6a6e82a852cf6f9029315115085.md",
+      "readme_sha256": "93503d7c85cce1cbf62745101646e922da9e163a9ecb540485e16d06c65d78bb",
+      "icon": "icons/71abf416d6bd3e0fa9614e1890dc32d40140a2e3ffde76c2cd2657a872d0620d.png"
+    },
+    {
+      "id": "securo-finance/plugin-exchangerate",
+      "repository": "https://github.com/securo-finance/plugin-exchangerate",
+      "release": "v1.0.0",
+      "commit": "a5de94c6e5020c5fb16fdcbfb86213958a18d98a",
+      "manifest": "manifests/securo-finance--plugin-exchangerate--a5de94c6e5020c5fb16fdcbfb86213958a18d98a.json",
+      "manifest_sha256": "d59794e17332e0404ee59d9d83c887f91bb52f0435d635aceeae9a7d210d2f08",
+      "name": {
+        "en": "ExchangeRate.dev currency rates",
+        "pt-BR": "Câmbio ExchangeRate.dev",
+        "pt-PT": "Câmbio ExchangeRate.dev",
+        "es": "Tipos de cambio ExchangeRate.dev",
+        "fr": "Taux de change ExchangeRate.dev",
+        "de": "Wechselkurse ExchangeRate.dev",
+        "it": "Tassi di cambio ExchangeRate.dev"
+      },
+      "description": {
+        "en": "Lets your agents convert between currencies and look up exchange rates, today's or past ones, with ExchangeRate.dev: what a trip abroad cost in your currency, or how a rate moved. Indicative rates. No account or key needed.",
+        "pt-BR": "Deixa seus agentes converterem moedas e consultarem cotações de câmbio, de hoje ou passadas, com o ExchangeRate.dev: quanto uma viagem custou na sua moeda ou como o câmbio variou. Cotações indicativas. Não precisa de conta nem de chave.",
+        "pt-PT": "Permite aos seus agentes converter moedas e consultar taxas de câmbio, de hoje ou passadas, com o ExchangeRate.dev: quanto uma viagem custou na sua moeda ou como o câmbio variou. Taxas indicativas. Não precisa de conta nem de chave.",
+        "es": "Permite que tus agentes conviertan monedas y consulten tipos de cambio, de hoy o pasados, con ExchangeRate.dev: cuánto costó un viaje en tu moneda o cómo varió el cambio. Tipos indicativos. No necesita cuenta ni clave.",
+        "fr": "Permet à vos agents de convertir des devises et de consulter les taux de change, du jour ou passés, avec ExchangeRate.dev : ce qu'un voyage a coûté dans votre devise ou l'évolution d'un taux. Taux indicatifs. Sans compte ni clé.",
+        "de": "Lässt deine Agenten mit ExchangeRate.dev Währungen umrechnen und aktuelle oder frühere Wechselkurse abfragen: was eine Reise in deiner Währung gekostet hat oder wie sich ein Kurs entwickelt hat. Indikative Kurse. Kein Konto und kein Schlüssel nötig.",
+        "it": "Permette ai tuoi agenti di convertire valute e consultare tassi di cambio, di oggi o passati, con ExchangeRate.dev: quanto è costato un viaggio nella tua valuta o come è variato un cambio. Tassi indicativi. Non servono account né chiave."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:06:04Z",
+      "updated_at": "2026-12-05T16:05:12Z",
+      "readme": "readmes/securo-finance--plugin-exchangerate--a5de94c6e5020c5fb16fdcbfb86213958a18d98a.md",
+      "readme_sha256": "8b9df1976fcdbfd42d0b71114aaf3752280bb08e877dcb3cfaaab5648f302806",
+      "icon": "icons/c52802ad4b59e5714148d186686b6f64a9a2ab7665777b4038b9644224cd8d97.png"
+    },
+    {
       "id": "securo-finance/plugin-firecrawl",
       "repository": "https://github.com/securo-finance/plugin-firecrawl",
       "release": "v1.0.1",
@@ -922,6 +1146,62 @@
       "readme": "readmes/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.md",
       "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4",
       "icon": "icons/05a8237214f847ae785dcdf39f739bc4bcf5d7eeba91800f93d688432619e2d0.webp"
+    },
+    {
+      "id": "securo-finance/plugin-tickerlayer",
+      "repository": "https://github.com/securo-finance/plugin-tickerlayer",
+      "release": "v1.0.0",
+      "commit": "e0df9e69643b74136c4f1baa0cd38587811a3ddf",
+      "manifest": "manifests/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.json",
+      "manifest_sha256": "c9dffe0b2539c4cc38e5d932706f1b76eb33de7bb245dbced11a4c30abbeb4ad",
+      "name": {
+        "en": "TickerLayer market quotes",
+        "pt-BR": "Cotações TickerLayer",
+        "pt-PT": "Cotações TickerLayer",
+        "es": "Cotizaciones TickerLayer",
+        "fr": "Cotations TickerLayer",
+        "de": "Marktkurse TickerLayer",
+        "it": "Quotazioni TickerLayer"
+      },
+      "description": {
+        "en": "Lets your agents check quotes and history for US and global stocks, ETFs, indices, commodities, bond yields and currencies with TickerLayer: how your foreign holdings are doing. Needs a TickerLayer API key (free plan available).",
+        "pt-BR": "Deixa seus agentes consultarem cotações e histórico de ações dos EUA e do mundo, ETFs, índices, commodities, juros de títulos e moedas com o TickerLayer: como vão seus investimentos no exterior. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes consultar cotações e histórico de ações dos EUA e do mundo, ETF, índices, matérias-primas, taxas de obrigações e moedas com o TickerLayer: como vão os seus investimentos no estrangeiro. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
+        "es": "Permite que tus agentes consulten cotizaciones e historial de acciones de EE. UU. y del mundo, ETF, índices, materias primas, rendimientos de bonos y monedas con TickerLayer: cómo van tus inversiones en el exterior. Necesita una clave de API de TickerLayer (hay plan gratuito).",
+        "fr": "Permet à vos agents de consulter les cours et l'historique des actions américaines et mondiales, ETF, indices, matières premières, taux obligataires et devises avec TickerLayer : où en sont vos placements à l'étranger. Nécessite une clé API TickerLayer (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit TickerLayer Kurse und Verläufe von US- und internationalen Aktien, ETFs, Indizes, Rohstoffen, Anleiherenditen und Währungen abfragen: wie es deinen Auslandsanlagen geht. Benötigt einen TickerLayer-API-Schlüssel (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di consultare quotazioni e storico di azioni USA e mondiali, ETF, indici, materie prime, rendimenti obbligazionari e valute con TickerLayer: come vanno i tuoi investimenti all'estero. Richiede una chiave API TickerLayer (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T16:06:04Z",
+      "updated_at": "2026-12-05T16:05:21Z",
+      "readme": "readmes/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.md",
+      "readme_sha256": "bf7766d5b4dd4c7f00a95d493193dedef7b755958084ea81c31256c90bad9765",
+      "icon": "icons/f64bf3d826d37e558d61bedd405bb936517714a79d6196c0dce15750333b95ac.png"
     },
     {
       "id": "waterlilith0/securo-generic-fints",

@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-tickerlayer",
+  "name": {
+    "en": "TickerLayer market quotes",
+    "pt-BR": "Cotações TickerLayer",
+    "pt-PT": "Cotações TickerLayer",
+    "es": "Cotizaciones TickerLayer",
+    "fr": "Cotations TickerLayer",
+    "de": "Marktkurse TickerLayer",
+    "it": "Quotazioni TickerLayer"
+  },
+  "description": {
+    "en": "Lets your agents check quotes and history for US and global stocks, ETFs, indices, commodities, bond yields and currencies with TickerLayer: how your foreign holdings are doing. Needs a TickerLayer API key (free plan available).",
+    "pt-BR": "Deixa seus agentes consultarem cotações e histórico de ações dos EUA e do mundo, ETFs, índices, commodities, juros de títulos e moedas com o TickerLayer: como vão seus investimentos no exterior. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes consultar cotações e histórico de ações dos EUA e do mundo, ETF, índices, matérias-primas, taxas de obrigações e moedas com o TickerLayer: como vão os seus investimentos no estrangeiro. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
+    "es": "Permite que tus agentes consulten cotizaciones e historial de acciones de EE. UU. y del mundo, ETF, índices, materias primas, rendimientos de bonos y monedas con TickerLayer: cómo van tus inversiones en el exterior. Necesita una clave de API de TickerLayer (hay plan gratuito).",
+    "fr": "Permet à vos agents de consulter les cours et l'historique des actions américaines et mondiales, ETF, indices, matières premières, taux obligataires et devises avec TickerLayer : où en sont vos placements à l'étranger. Nécessite une clé API TickerLayer (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit TickerLayer Kurse und Verläufe von US- und internationalen Aktien, ETFs, Indizes, Rohstoffen, Anleiherenditen und Währungen abfragen: wie es deinen Auslandsanlagen geht. Benötigt einen TickerLayer-API-Schlüssel (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di consultare quotazioni e storico di azioni USA e mondiali, ETF, indici, materie prime, rendimenti obbligazionari e valute con TickerLayer: come vanno i tuoi investimenti all'estero. Richiede una chiave API TickerLayer (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-tickerlayer",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.tickerlayer.com",
+      "purpose": "The TickerLayer MCP server, for market quotes"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "tickerlayer",
+        "name": {
+          "en": "TickerLayer",
+          "pt-BR": "TickerLayer",
+          "pt-PT": "TickerLayer",
+          "es": "TickerLayer",
+          "fr": "TickerLayer",
+          "de": "TickerLayer",
+          "it": "TickerLayer"
+        },
+        "description": {
+          "en": "Global stocks, ETFs, indices and bond yields",
+          "pt-BR": "Ações globais, ETFs, índices e juros de títulos",
+          "pt-PT": "Ações globais, ETF, índices e taxas de obrigações",
+          "es": "Acciones globales, ETF, índices y bonos",
+          "fr": "Actions mondiales, ETF, indices et taux obligataires",
+          "de": "Weltweite Aktien, ETFs, Indizes und Anleiherenditen",
+          "it": "Azioni globali, ETF, indici e rendimenti obbligazionari"
+        },
+        "url": "https://mcp.tickerlayer.com/mcp",
+        "headers": {
+          "x-api-key": "{{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}
