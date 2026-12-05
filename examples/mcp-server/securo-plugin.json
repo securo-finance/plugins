@@ -1,0 +1,38 @@
+{
+  "id": "your-name/web-search",
+  "name": {
+    "en": "Web search",
+    "pt-BR": "Busca na web"
+  },
+  "description": "Gives your agents a web search MCP server. Needs an API key from the service.",
+  "version": "1.0.0",
+  "repository": "https://github.com/your-name/web-search",
+  "license": "MIT",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.example.com",
+      "purpose": "The service's MCP server"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "web-search",
+        "name": "Web search",
+        "description": "Search the web and read pages",
+        "url": "https://mcp.example.com/mcp",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": "API key",
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

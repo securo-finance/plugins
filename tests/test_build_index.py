@@ -17,6 +17,7 @@ import build_index  # noqa: E402
 
 EXAMPLE = ROOT / "examples" / "streaming"
 CODE_EXAMPLE = ROOT / "examples" / "hello-sync"
+MCP_EXAMPLE = ROOT / "examples" / "mcp-server"
 
 
 def build(*folders: Path) -> tuple[subprocess.CompletedProcess, Path]:
@@ -69,6 +70,13 @@ class LocalIndex(unittest.TestCase):
     def test_data_plugins_ship_no_source(self):
         _, v1 = self.build(EXAMPLE)
         [entry] = json.loads((v1 / "index.json").read_text())["plugins"]
+        self.assertNotIn("archive", entry)
+
+    def test_a_plugin_that_brings_mcp_servers_is_listed_without_code(self):
+        result, v1 = self.build(MCP_EXAMPLE)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        [entry] = json.loads((v1 / "index.json").read_text())["plugins"]
+        self.assertEqual(entry["contributes"], {"mcp_servers": 1})
         self.assertNotIn("archive", entry)
 
 
@@ -184,6 +192,15 @@ class Manifest(unittest.TestCase):
             with self.subTest(changes), self.assertRaises(build_index.Invalid):
                 build_index.check_manifest(self.manifest(**changes))
 
+
+    def test_network_without_code_is_only_for_mcp_servers(self):
+        hosts = [{"host": "api.example.com", "purpose": "x"}]
+        with self.assertRaisesRegex(build_index.Invalid, "runtime"):
+            build_index.check_manifest(self.manifest(network=hosts))
+        mcp = json.loads((MCP_EXAMPLE / "securo-plugin.json").read_text())
+        self.assertEqual(build_index.check_manifest(json.dumps(mcp).encode())["network"], mcp["network"])
+        with self.assertRaisesRegex(build_index.Invalid, "runtime"):
+            build_index.check_manifest(json.dumps(mcp | {"contributes": {"mcp_servers": [], "rules": [{}]}}).encode())
 
     def test_a_plugin_can_be_limited_to_one_workspace_type(self):
         self.assertEqual(build_index.check_manifest(self.manifest(workspaces=["business"]))["workspaces"], ["business"])

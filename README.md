@@ -2,7 +2,7 @@
 
 The index behind the plugin catalog in [Securo](https://github.com/securo-finance/securo).
 
-A plugin is a public GitHub repository with a `securo-plugin.json` at its root. A data plugin brings categories, category groups and rules to a workspace. A plugin with code adds integrations with outside services, run by Securo in an isolated runner. Securo shows a preview of exactly what changes before anything is installed: for a plugin with code, the hosts it reaches and what it may read or change, each with your stated reason.
+A plugin is a public GitHub repository with a `securo-plugin.json` at its root. A data plugin brings categories, category groups and rules to a workspace. A plugin with code adds integrations with outside services, run by Securo in an isolated runner. A plugin can also bring an MCP server for the workspace's AI agents, with no code. Securo shows a preview of exactly what changes before anything is installed: for a plugin with code, the hosts it reaches and what it may read or change, each with your stated reason.
 
 There's no review step: any repository with the `securo-plugin` topic, a release and a valid manifest is listed. Plugins aren't reviewed by the Securo team, so read the preview.
 
@@ -52,6 +52,33 @@ To show your own icon in the catalog, add `icon.png` or `icon.webp` at the root 
 - Plugins with code add `runtime`, `network` and `api_scopes` (below).
 
 Securo validates the whole manifest again before installing, so the preview is the final word on whether it applies.
+
+## Plugins that bring an MCP server
+
+A plugin can give a workspace's AI agents an MCP server, with no code of its own: the manifest says where the server is and what to send it. Start from [`examples/mcp-server`](examples/mcp-server). It needs Securo 0.25 or later, with agents enabled.
+
+```json
+{
+  "min_securo_version": "0.25.0",
+  "network": [{ "host": "mcp.example.com", "purpose": "The service's MCP server" }],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "web-search",
+        "name": "Web search",
+        "url": "https://mcp.example.com/mcp",
+        "headers": { "Authorization": "Bearer {{api_key}}" },
+        "fields": [{ "key": "api_key", "label": "API key", "secret": true }]
+      }
+    ]
+  }
+}
+```
+
+- The server's host must be listed in `network`, over `https`. A `{{field}}` fills in what the person types (an API key) in the path, the query or a header, never the host.
+- `fields` are text; a `secret` field is stored encrypted and never shown again. Prefer a header to a key in the address.
+- Securo sets the protocol headers itself (`Content-Type`, `Accept`, `Mcp-Session-Id` and the like): don't declare them.
+- Only the workspace owner installs it; the preview shows the server and its host. The server gets no Securo token, and only what the agent sends it.
 
 ## Plugins with code
 

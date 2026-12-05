@@ -110,7 +110,11 @@ def check_manifest(body: bytes, *, plugin_id: str | None = None, repository: str
         raise Invalid(f"{MANIFEST_FILE} isn't JSON") from exc
     if not isinstance(manifest, dict):
         raise Invalid(f"{MANIFEST_FILE} isn't an object")
-    code = [field for field in CODE_FIELDS if field in manifest]
+    # A plugin that brings MCP servers runs no code, yet declares the hosts
+    # those servers are on: `network` without a `runtime` is fine for it.
+    contributed = manifest.get("contributes")
+    brings_mcp = isinstance(contributed, dict) and bool(contributed.get("mcp_servers"))
+    code = [field for field in CODE_FIELDS if field in manifest and not (field == "network" and brings_mcp)]
     if code and not isinstance(manifest.get("runtime"), dict):
         raise Invalid(f"{', '.join(code)} need a `runtime` with an `entrypoint`")
     if code and not isinstance(manifest["runtime"].get("entrypoint"), str):
