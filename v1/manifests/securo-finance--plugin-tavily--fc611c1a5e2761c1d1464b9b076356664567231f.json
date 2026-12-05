@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-tavily",
+  "name": {
+    "en": "Tavily web search",
+    "pt-BR": "Busca na web Tavily",
+    "pt-PT": "Pesquisa na web Tavily",
+    "es": "Búsqueda web Tavily",
+    "fr": "Recherche web Tavily",
+    "de": "Tavily-Websuche",
+    "it": "Ricerca web Tavily"
+  },
+  "description": {
+    "en": "Lets your agents search the web and extract pages with Tavily: compare prices, find cheaper plans, check news about your investments. Needs a Tavily API key (free plan available).",
+    "pt-BR": "Deixa seus agentes buscarem na web e extraírem páginas com o Tavily: comparar preços, achar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes pesquisar na web e extrair páginas com o Tavily: comparar preços, encontrar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
+    "es": "Permite que tus agentes busquen en la web y extraigan páginas con Tavily: comparar precios, encontrar planes más baratos, ver noticias de tus inversiones. Necesita una clave de API de Tavily (hay plan gratuito).",
+    "fr": "Permet à vos agents de chercher sur le web et d'extraire des pages avec Tavily : comparer des prix, trouver des offres moins chères, suivre l'actualité de vos placements. Nécessite une clé API Tavily (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit Tavily im Web suchen und Seiten auslesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Tavily-API-Schlüssel (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di cercare sul web ed estrarre pagine con Tavily: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Tavily (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-tavily",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.tavily.com",
+      "purpose": "The Tavily MCP server, for web search and extracting pages"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "tavily",
+        "name": {
+          "en": "Tavily",
+          "pt-BR": "Tavily",
+          "pt-PT": "Tavily",
+          "es": "Tavily",
+          "fr": "Tavily",
+          "de": "Tavily",
+          "it": "Tavily"
+        },
+        "description": {
+          "en": "Web search and page extraction",
+          "pt-BR": "Busca na web e extração de páginas",
+          "pt-PT": "Pesquisa na web e extração de páginas",
+          "es": "Búsqueda web y extracción de páginas",
+          "fr": "Recherche web et extraction de pages",
+          "de": "Websuche und Seitenauszug",
+          "it": "Ricerca web ed estrazione di pagine"
+        },
+        "url": "https://mcp.tavily.com/mcp/",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

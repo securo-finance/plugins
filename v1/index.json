@@ -587,6 +587,116 @@
       "archive_sha256": "6f9f17dd37dfeb17ed0dc7543ef8ac693d42cb5adfe1c0746e5de302ed1facba"
     },
     {
+      "id": "securo-finance/plugin-firecrawl",
+      "repository": "https://github.com/securo-finance/plugin-firecrawl",
+      "release": "v1.0.0",
+      "commit": "5d5ed80c260ddc24d0ab2495808d68ca28cd9564",
+      "manifest": "manifests/securo-finance--plugin-firecrawl--5d5ed80c260ddc24d0ab2495808d68ca28cd9564.json",
+      "manifest_sha256": "85b424449d2e68f7143cd814dd904183e8aebc395c455607eefd8f5b207dd738",
+      "name": {
+        "en": "Firecrawl web reader",
+        "pt-BR": "Leitor de páginas Firecrawl",
+        "pt-PT": "Leitor de páginas Firecrawl",
+        "es": "Lector web Firecrawl",
+        "fr": "Lecteur web Firecrawl",
+        "de": "Firecrawl-Webleser",
+        "it": "Lettore web Firecrawl"
+      },
+      "description": {
+        "en": "Lets your agents search the web and read any page with Firecrawl: price pages, plan terms, offers. Needs a Firecrawl API key (free plan available).",
+        "pt-BR": "Deixa seus agentes buscarem na web e lerem qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes pesquisar na web e ler qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
+        "es": "Permite que tus agentes busquen en la web y lean cualquier página con Firecrawl: páginas de precios, condiciones de planes, ofertas. Necesita una clave de API de Firecrawl (hay plan gratuito).",
+        "fr": "Permet à vos agents de chercher sur le web et de lire n'importe quelle page avec Firecrawl : pages de prix, conditions d'offres, promotions. Nécessite une clé API Firecrawl (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit Firecrawl im Web suchen und jede Seite lesen: Preisseiten, Tarifbedingungen, Angebote. Benötigt einen Firecrawl-API-Schlüssel (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di cercare sul web e leggere qualsiasi pagina con Firecrawl: pagine di prezzi, condizioni dei piani, offerte. Richiede una chiave API Firecrawl (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T15:34:26Z",
+      "updated_at": "2026-12-05T15:29:45Z",
+      "readme": "readmes/securo-finance--plugin-firecrawl--5d5ed80c260ddc24d0ab2495808d68ca28cd9564.md",
+      "readme_sha256": "199cbda2ac549890dc57d4d948bc409d3879da2f1828d3bd4a286411b4676813"
+    },
+    {
+      "id": "securo-finance/plugin-linkup",
+      "repository": "https://github.com/securo-finance/plugin-linkup",
+      "release": "v1.0.0",
+      "commit": "c4c521f149eadd6b23b20bc80dd6d15a80783c6f",
+      "manifest": "manifests/securo-finance--plugin-linkup--c4c521f149eadd6b23b20bc80dd6d15a80783c6f.json",
+      "manifest_sha256": "594459de0cfae6d8fbc7a9bed0ac39dd32683320f925ab12a7073d6be6be5351",
+      "name": {
+        "en": "Linkup web search",
+        "pt-BR": "Busca na web Linkup",
+        "pt-PT": "Pesquisa na web Linkup",
+        "es": "Búsqueda web Linkup",
+        "fr": "Recherche web Linkup",
+        "de": "Linkup-Websuche",
+        "it": "Ricerca web Linkup"
+      },
+      "description": {
+        "en": "Lets your agents search the web and read pages with Linkup: compare prices, find cheaper plans, check news about your investments. Needs a Linkup API key (free plan available).",
+        "pt-BR": "Deixa seus agentes buscarem na web e lerem páginas com o Linkup: comparar preços, achar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Linkup (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes pesquisar na web e ler páginas com o Linkup: comparar preços, encontrar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Linkup (há plano gratuito).",
+        "es": "Permite que tus agentes busquen en la web y lean páginas con Linkup: comparar precios, encontrar planes más baratos, ver noticias de tus inversiones. Necesita una clave de API de Linkup (hay plan gratuito).",
+        "fr": "Permet à vos agents de chercher sur le web et de lire des pages avec Linkup : comparer des prix, trouver des offres moins chères, suivre l'actualité de vos placements. Nécessite une clé API Linkup (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit Linkup im Web suchen und Seiten lesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Linkup-API-Schlüssel (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di cercare sul web e leggere pagine con Linkup: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Linkup (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T15:34:26Z",
+      "updated_at": "2026-12-05T15:29:36Z",
+      "readme": "readmes/securo-finance--plugin-linkup--c4c521f149eadd6b23b20bc80dd6d15a80783c6f.md",
+      "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d"
+    },
+    {
       "id": "securo-finance/plugin-neon-themes",
       "repository": "https://github.com/securo-finance/plugin-neon-themes",
       "release": "v1.0.1",
@@ -754,6 +864,61 @@
       "readme": "readmes/securo-finance--plugin-streaming--cc7f15a3366512b4d2c984e377333496d7f7ff3f.md",
       "readme_sha256": "f49e4cf55097d2c270e406d7fe1630532e1b375b61e1cbfc52791c5db3ce7e09",
       "icon": "icons/8c4c56048b01302c647f1e7512a559f864ab1ba6ceca935f2a85092060de02a1.png"
+    },
+    {
+      "id": "securo-finance/plugin-tavily",
+      "repository": "https://github.com/securo-finance/plugin-tavily",
+      "release": "v1.0.0",
+      "commit": "fc611c1a5e2761c1d1464b9b076356664567231f",
+      "manifest": "manifests/securo-finance--plugin-tavily--fc611c1a5e2761c1d1464b9b076356664567231f.json",
+      "manifest_sha256": "d2f4e135252912cc7f60a5ffecd7b309b3930c73291d3591bfd353551c432428",
+      "name": {
+        "en": "Tavily web search",
+        "pt-BR": "Busca na web Tavily",
+        "pt-PT": "Pesquisa na web Tavily",
+        "es": "Búsqueda web Tavily",
+        "fr": "Recherche web Tavily",
+        "de": "Tavily-Websuche",
+        "it": "Ricerca web Tavily"
+      },
+      "description": {
+        "en": "Lets your agents search the web and extract pages with Tavily: compare prices, find cheaper plans, check news about your investments. Needs a Tavily API key (free plan available).",
+        "pt-BR": "Deixa seus agentes buscarem na web e extraírem páginas com o Tavily: comparar preços, achar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
+        "pt-PT": "Permite aos seus agentes pesquisar na web e extrair páginas com o Tavily: comparar preços, encontrar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
+        "es": "Permite que tus agentes busquen en la web y extraigan páginas con Tavily: comparar precios, encontrar planes más baratos, ver noticias de tus inversiones. Necesita una clave de API de Tavily (hay plan gratuito).",
+        "fr": "Permet à vos agents de chercher sur le web et d'extraire des pages avec Tavily : comparer des prix, trouver des offres moins chères, suivre l'actualité de vos placements. Nécessite une clé API Tavily (offre gratuite disponible).",
+        "de": "Lässt deine Agenten mit Tavily im Web suchen und Seiten auslesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Tavily-API-Schlüssel (kostenloser Tarif verfügbar).",
+        "it": "Permette ai tuoi agenti di cercare sul web ed estrarre pagine con Tavily: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Tavily (piano gratuito disponibile)."
+      },
+      "version": "1.0.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.25.0",
+      "contributes": {
+        "mcp_servers": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it",
+        "pt-BR",
+        "pt-PT"
+      ],
+      "topics": [
+        "mcp",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-05T15:34:26Z",
+      "updated_at": "2026-12-05T15:29:54Z",
+      "readme": "readmes/securo-finance--plugin-tavily--fc611c1a5e2761c1d1464b9b076356664567231f.md",
+      "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4"
     },
     {
       "id": "waterlilith0/securo-generic-fints",

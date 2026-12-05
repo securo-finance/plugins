@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-linkup",
+  "name": {
+    "en": "Linkup web search",
+    "pt-BR": "Busca na web Linkup",
+    "pt-PT": "Pesquisa na web Linkup",
+    "es": "Búsqueda web Linkup",
+    "fr": "Recherche web Linkup",
+    "de": "Linkup-Websuche",
+    "it": "Ricerca web Linkup"
+  },
+  "description": {
+    "en": "Lets your agents search the web and read pages with Linkup: compare prices, find cheaper plans, check news about your investments. Needs a Linkup API key (free plan available).",
+    "pt-BR": "Deixa seus agentes buscarem na web e lerem páginas com o Linkup: comparar preços, achar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Linkup (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes pesquisar na web e ler páginas com o Linkup: comparar preços, encontrar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Linkup (há plano gratuito).",
+    "es": "Permite que tus agentes busquen en la web y lean páginas con Linkup: comparar precios, encontrar planes más baratos, ver noticias de tus inversiones. Necesita una clave de API de Linkup (hay plan gratuito).",
+    "fr": "Permet à vos agents de chercher sur le web et de lire des pages avec Linkup : comparer des prix, trouver des offres moins chères, suivre l'actualité de vos placements. Nécessite une clé API Linkup (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit Linkup im Web suchen und Seiten lesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Linkup-API-Schlüssel (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di cercare sul web e leggere pagine con Linkup: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Linkup (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-linkup",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.linkup.so",
+      "purpose": "The Linkup MCP server, for web search and reading pages"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "linkup",
+        "name": {
+          "en": "Linkup",
+          "pt-BR": "Linkup",
+          "pt-PT": "Linkup",
+          "es": "Linkup",
+          "fr": "Linkup",
+          "de": "Linkup",
+          "it": "Linkup"
+        },
+        "description": {
+          "en": "Web search and page reading",
+          "pt-BR": "Busca na web e leitura de páginas",
+          "pt-PT": "Pesquisa na web e leitura de páginas",
+          "es": "Búsqueda web y lectura de páginas",
+          "fr": "Recherche web et lecture de pages",
+          "de": "Websuche und Seiten lesen",
+          "it": "Ricerca web e lettura di pagine"
+        },
+        "url": "https://mcp.linkup.so/mcp",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

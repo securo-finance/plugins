@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-firecrawl",
+  "name": {
+    "en": "Firecrawl web reader",
+    "pt-BR": "Leitor de páginas Firecrawl",
+    "pt-PT": "Leitor de páginas Firecrawl",
+    "es": "Lector web Firecrawl",
+    "fr": "Lecteur web Firecrawl",
+    "de": "Firecrawl-Webleser",
+    "it": "Lettore web Firecrawl"
+  },
+  "description": {
+    "en": "Lets your agents search the web and read any page with Firecrawl: price pages, plan terms, offers. Needs a Firecrawl API key (free plan available).",
+    "pt-BR": "Deixa seus agentes buscarem na web e lerem qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes pesquisar na web e ler qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
+    "es": "Permite que tus agentes busquen en la web y lean cualquier página con Firecrawl: páginas de precios, condiciones de planes, ofertas. Necesita una clave de API de Firecrawl (hay plan gratuito).",
+    "fr": "Permet à vos agents de chercher sur le web et de lire n'importe quelle page avec Firecrawl : pages de prix, conditions d'offres, promotions. Nécessite une clé API Firecrawl (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit Firecrawl im Web suchen und jede Seite lesen: Preisseiten, Tarifbedingungen, Angebote. Benötigt einen Firecrawl-API-Schlüssel (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di cercare sul web e leggere qualsiasi pagina con Firecrawl: pagine di prezzi, condizioni dei piani, offerte. Richiede una chiave API Firecrawl (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-firecrawl",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.firecrawl.dev",
+      "purpose": "The Firecrawl MCP server, for web search and reading pages"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "firecrawl",
+        "name": {
+          "en": "Firecrawl",
+          "pt-BR": "Firecrawl",
+          "pt-PT": "Firecrawl",
+          "es": "Firecrawl",
+          "fr": "Firecrawl",
+          "de": "Firecrawl",
+          "it": "Firecrawl"
+        },
+        "description": {
+          "en": "Web search and page reading",
+          "pt-BR": "Busca na web e leitura de páginas",
+          "pt-PT": "Pesquisa na web e leitura de páginas",
+          "es": "Búsqueda web y lectura de páginas",
+          "fr": "Recherche web et lecture de pages",
+          "de": "Websuche und Seiten lesen",
+          "it": "Ricerca web e lettura di pagine"
+        },
+        "url": "https://mcp.firecrawl.dev/v2/mcp",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "API key",
+              "pt-BR": "Chave de API",
+              "pt-PT": "Chave de API",
+              "es": "Clave de API",
+              "fr": "Clé API",
+              "de": "API-Schlüssel",
+              "it": "Chiave API"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}
