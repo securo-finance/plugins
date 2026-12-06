@@ -1,0 +1,45 @@
+{
+  "id": "matheushrc/securo-spending-by-weekday",
+  "name": {
+    "en": "Spending by weekday",
+    "pt-BR": "Gastos por dia da semana"
+  },
+  "description": {
+    "en": "A heatmap of your spending by weekday and month, and your average spending on each day of the week.",
+    "pt-BR": "Um mapa de calor dos seus gastos por dia da semana e mês, e quanto você gasta em média em cada dia da semana."
+  },
+  "version": "0.1.0",
+  "repository": "https://github.com/matheushrc/securo-spending-by-weekday",
+  "license": "MIT",
+  "min_securo_version": "0.22.0",
+  "runtime": {
+    "entrypoint": "spending_by_weekday:plugin"
+  },
+  "api_scopes": [
+    {
+      "scope": "transactions:read",
+      "purpose": "Add up your spending by the day of the week it happened."
+    },
+    {
+      "scope": "categories:read",
+      "purpose": "Leave out transfers and ignored categories, as Securo's own reports do."
+    }
+  ],
+  "contributes": {
+    "reports": [
+      {
+        "key": "spending-by-weekday",
+        "name": {
+          "en": "Spending by weekday",
+          "pt-BR": "Gastos por dia da semana"
+        },
+        "description": {
+          "en": "Which days of the week you spend the most, month by month.",
+          "pt-BR": "Em quais dias da semana você mais gasta, mês a mês."
+        },
+        "code": true,
+        "inputs": ["transactions", "categories"]
+      }
+    ]
+  }
+}
