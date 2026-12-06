@@ -162,7 +162,7 @@
         "securo",
         "theme"
       ],
-      "stars": 0,
+      "stars": 1,
       "stars_7d": 0,
       "added_at": "2026-12-03T17:18:46Z",
       "updated_at": "2026-12-03T16:57:30Z",
@@ -472,10 +472,10 @@
     {
       "id": "marceltov/securo-trade-republic",
       "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.3.2",
-      "commit": "e21625c221a0de16ca45f435b6c8dd5540de82b6",
-      "manifest": "manifests/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.json",
-      "manifest_sha256": "fbd823be9e4dd534d80e77fab49e65c754397f071cf3a6b6307bbb4848f66d52",
+      "release": "v0.3.3",
+      "commit": "47d89160442cb22c21043e2e7ef91492c3e37c6f",
+      "manifest": "manifests/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.json",
+      "manifest_sha256": "cd9f4bede297eade1c0b112633934bba091b708f11b19323e56c33d1340af360",
       "name": {
         "en": "Trade Republic",
         "de": "Trade Republic"
@@ -484,7 +484,7 @@
         "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
         "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
       },
-      "version": "0.3.2",
+      "version": "0.3.3",
       "license": "MIT",
       "min_securo_version": "0.23.0",
       "contributes": {
@@ -503,11 +503,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-11-29T09:07:01Z",
-      "readme": "readmes/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.md",
-      "readme_sha256": "e6ef76ca4e11f370a243735d55e47c4eb74a4c2d1196f02d721cf864ce09712b",
-      "archive": "archives/marceltov--securo-trade-republic--e21625c221a0de16ca45f435b6c8dd5540de82b6.tar.gz",
-      "archive_sha256": "ae9c721d7029a59ecbf82a2800d8fc31de3211363cf148da5b1794cb62ede3ad"
+      "updated_at": "2026-12-06T09:03:31Z",
+      "readme": "readmes/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.md",
+      "readme_sha256": "780312fb612c31dffac72a55df849704457796be63a35dce4381cc7a6dd98c43",
+      "archive": "archives/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.tar.gz",
+      "archive_sha256": "e1f692c8a9eb7b13a9328a9704aa85d6447fa4c0e953b8ef380ac7507cdc76b4"
     },
     {
       "id": "matheushrc/securo-spending-by-weekday",
