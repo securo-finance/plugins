@@ -171,6 +171,46 @@
       "icon": "icons/ef01d46a8bc03d446c13ca3e9735e72d91013b397f1700861b1a23e2e5cf2eea.png"
     },
     {
+      "id": "ch-johnson/securo-plaid",
+      "repository": "https://github.com/ch-johnson/securo-plaid",
+      "release": "v1.0.1",
+      "commit": "ab47d24cf9d84a721a56ea481bdd1ece5b683397",
+      "manifest": "manifests/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.json",
+      "manifest_sha256": "a356235113d1485175b336b16926ca5c9c24116fa63b1544c675cdc29c4fdc0e",
+      "name": "Plaid",
+      "description": {
+        "en": "Sync US, Canadian, and UK bank accounts, credit cards, student loans, mortgages, and investment holdings through the Plaid API using Hosted Link.",
+        "pt-BR": "Sincronize contas bancárias, cartões de crédito, financiamentos e investimentos via API do Plaid usando Hosted Link."
+      },
+      "version": "1.0.1",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.26.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "bank-sync",
+        "personal-finance",
+        "plaid"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-09T05:44:55Z",
+      "updated_at": "2026-12-08T22:48:17Z",
+      "readme": "readmes/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.md",
+      "readme_sha256": "b3bc00612393a6c12ae32e888e0123ac8f62ed34d4284dc866dc393a1e25696d",
+      "archive": "archives/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.tar.gz",
+      "archive_sha256": "3eb7e0646ff96175226522f7b354f668fc3de98a721fd3c5c1cea90e2add4fe5"
+    },
+    {
       "id": "finder42lab/securo-tbank-sync",
       "repository": "https://github.com/Finder42Lab/securo-tbank-sync",
       "release": "v0.1.9",
@@ -256,10 +296,10 @@
     {
       "id": "fredson-sumi/securo-wise",
       "repository": "https://github.com/fredson-sumi/securo-wise",
-      "release": "v0.1.1",
-      "commit": "a34df151f702b49a55682760e3726bc7feff8f54",
-      "manifest": "manifests/fredson-sumi--securo-wise--a34df151f702b49a55682760e3726bc7feff8f54.json",
-      "manifest_sha256": "fad39303826a25682e8ba607af0f57a8f7076b266367ebad9d5ceb12780abcb8",
+      "release": "v0.2.0",
+      "commit": "10fa6a36bcff6bed00f031cb5aad3de9e130701b",
+      "manifest": "manifests/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.json",
+      "manifest_sha256": "8c9e9ebf5dcffb446bc1c8e247f4969b14d8be1cf9abf73521aa96389bc9671a",
       "name": {
         "en": "Wise",
         "pt-BR": "Wise"
@@ -268,7 +308,7 @@
         "en": "Syncs Wise as a connected bank with a read-only API token: every currency balance of your personal and business profiles, and their activity.",
         "pt-BR": "Sincroniza a Wise como um banco conectado com um token de API somente leitura: cada saldo em moeda dos seus perfis pessoal e empresarial, e suas movimentações."
       },
-      "version": "0.1.1",
+      "version": "0.2.0",
       "license": "MIT",
       "min_securo_version": "0.20.0",
       "contributes": {
@@ -291,12 +331,12 @@
       "stars": 3,
       "stars_7d": 0,
       "added_at": "2026-11-19T07:37:43Z",
-      "updated_at": "2026-12-06T01:42:01Z",
-      "readme": "readmes/fredson-sumi--securo-wise--a34df151f702b49a55682760e3726bc7feff8f54.md",
+      "updated_at": "2026-12-09T00:12:04Z",
+      "readme": "readmes/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.md",
       "readme_sha256": "edde348f9ef29e882a7ef28a30e44a974677eaa7d8f4561a3ed4a4eb9bcba141",
       "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
-      "archive": "archives/fredson-sumi--securo-wise--a34df151f702b49a55682760e3726bc7feff8f54.tar.gz",
-      "archive_sha256": "f24d89d09b19610f7f2cf2007846e53c6f45e8f7a4eeeea2b063db7380afca01"
+      "archive": "archives/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.tar.gz",
+      "archive_sha256": "30ded030532e20280cb546b03fd3243e5b04b3e307ad0ded079165656ad3abd1"
     },
     {
       "id": "jschaufuss/securo-fixed-costs-report",
