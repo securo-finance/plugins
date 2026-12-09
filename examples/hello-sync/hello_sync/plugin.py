@@ -5,7 +5,9 @@ the standard library and the packages in requirements.txt available:
 
 - `context.secrets`: the connection's secret fields, and tokens from signing in
 - `context.config`: its other fields
-- `context.securo`: `api_url`, `workspace_id` and, if the manifest asks for
+- `context.securo`: `api_url`, `workspace_id`, `timezone` (the IANA name of
+  the workspace's timezone, like `America/Sao_Paulo`, to turn a provider's UTC
+  timestamps into the workspace's calendar days) and, if the manifest asks for
   `api_scopes`, a `token` for Securo's API limited to them
 
 `sync` gets the `state` it returned last time and returns the next one. Return
