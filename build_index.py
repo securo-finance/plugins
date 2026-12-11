@@ -220,6 +220,8 @@ class Output:
         for entry in self.entries:
             if entry["id"] in revoked:
                 entry |= {"revoked": True, "revoked_reason": revoked[entry["id"]] or None}
+        # By id, and in the order added within one (the latest release first): a Securo that
+        # reads only the first entry of a plugin gets its latest release, as before.
         self.entries.sort(key=lambda e: e["id"])
         path = self.v1 / "index.json"
         # No timestamp: an index that didn't change is byte for byte the same, so publishing it is a no-op.
@@ -401,9 +403,94 @@ def _github_icon(gh: GitHub, full: str, commit: str) -> bytes | None:
     return None
 
 
+#: Earlier releases looked at per plugin (one API page, drafts and pre-releases included),
+#: and the most releases listed for one plugin, the latest included.
+RELEASES_SEEN = 30
+RELEASES_KEPT = 5
+
+
+def version_tuple(version: str) -> tuple[int, ...]:
+    return tuple(int(part) for part in version.split("."))
+
+
+def _copies(gh: GitHub, full: str, commit: str, manifest: dict) -> tuple[bytes | None, bytes | None, bytes | None]:
+    """The README, icon and (for a plugin with code) source archive at that commit."""
+    try:
+        readme = gh.get(f"/repos/{full}/readme?ref={commit}", accept="application/vnd.github.raw")
+    except (urllib.error.HTTPError, Invalid):
+        readme = None
+    icon = _github_icon(gh, full, commit)
+    archive = None
+    if "runtime" in manifest:
+        archive = gh.get(f"https://codeload.github.com/{full}/tar.gz/{commit}", accept="application/gzip",
+                         limit=MAX_ARCHIVE_BYTES)
+    return readme, icon, archive
+
+
+def _earlier_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest: dict, commit: str,
+                      hidden: tuple[frozenset[str], tuple[str, ...]]) -> list[tuple]:
+    """Earlier releases an older Securo still needs, newest first, each with its copies.
+
+    Candidates are the repository's other published releases, read by tag from
+    raw.githubusercontent.com (no API quota) and ordered by version, not by date. Going
+    down from the latest, one is kept only when it needs an older Securo than the last
+    release kept: anywhere a newer one runs, it would be picked instead. Only a kept one
+    is resolved to its commit. One that can't be listed is left out on its own: the plugin
+    and its latest release stay.
+    """
+    try:
+        releases = gh.json(f"/repos/{full}/releases?per_page={RELEASES_SEEN}")
+    except (urllib.error.URLError, ValueError) as exc:
+        print(f"! {full}: earlier releases left out ({exc})", file=sys.stderr)
+        return []
+    candidates = []
+    for release in releases if isinstance(releases, list) else []:
+        tag = release.get("tag_name") if isinstance(release, dict) else None
+        if not isinstance(tag, str) or release.get("draft") or release.get("prerelease") or tag == latest["tag_name"]:
+            continue
+        try:
+            candidate = _manifest_at(gh, full, repo, urllib.parse.quote(tag, safe=""))[1]
+        except (Invalid, urllib.error.URLError, ValueError) as exc:
+            print(f"! {full} {tag}: left out ({exc})", file=sys.stderr)
+            continue
+        if version_tuple(candidate["version"]) < version_tuple(manifest["version"]) and not is_hidden(hidden, candidate, repo):
+            candidates.append((release, candidate))
+    candidates.sort(key=lambda item: version_tuple(item[1]["version"]), reverse=True)
+
+    kept: list[tuple] = []
+    floor, commits = version_tuple(manifest["min_securo_version"]), {commit}
+    for release, candidate in candidates:
+        if len(kept) + 1 >= RELEASES_KEPT:
+            break
+        if version_tuple(candidate["min_securo_version"]) >= floor:
+            continue
+        try:
+            pinned = gh.json(f"/repos/{full}/commits/{urllib.parse.quote(release['tag_name'], safe='')}")["sha"]
+            # The copy is what that commit holds, even if the tag moved since it was read.
+            body, pinned_manifest = _manifest_at(gh, full, repo, pinned)
+            if pinned in commits or pinned_manifest != candidate:
+                continue
+            copies = _copies(gh, full, pinned, candidate)
+        except (Invalid, urllib.error.URLError, KeyError, ValueError, TypeError) as exc:
+            print(f"! {full} {release['tag_name']}: left out ({exc})", file=sys.stderr)
+            continue
+        kept.append((release, pinned, body, candidate, *copies))
+        floor = version_tuple(candidate["min_securo_version"])
+        commits.add(pinned)
+    return kept
+
+
+def _manifest_at(gh: GitHub, full: str, repo: dict, ref: str) -> tuple[bytes, dict]:
+    body = gh.get(f"https://raw.githubusercontent.com/{full}/{ref}/{MANIFEST_FILE}", limit=MAX_MANIFEST_BYTES)
+    return body, check_manifest(body, plugin_id=full.lower(), repository=repo["html_url"])
+
+
 def build_github(gh: GitHub, out: Output, state: dict,
                  hidden: tuple[frozenset[str], tuple[str, ...]] = (frozenset(), ())) -> tuple[int, int, dict]:
     """Lists every tagged repository at the commit of its latest release, but the hidden ones.
+
+    Earlier releases an older Securo still needs are listed after it, each its own entry,
+    so an instance that can't run the latest is offered the newest release it can.
 
     A hidden plugin leaves no trace in what is published: nothing of it is copied, the log doesn't
     name it and the state forgets it. Only the count is printed."""
@@ -427,23 +514,15 @@ def build_github(gh: GitHub, out: Output, state: dict,
             if is_hidden(hidden, manifest, repo):
                 skipped += 1
                 continue
-            try:
-                readme = gh.get(f"/repos/{full}/readme?ref={commit}", accept="application/vnd.github.raw")
-            except (urllib.error.HTTPError, Invalid):
-                readme = None
-            icon = _github_icon(gh, full, commit)
-            archive = None
-            if "runtime" in manifest:
-                archive = gh.get(f"https://codeload.github.com/{full}/tar.gz/{commit}", accept="application/gzip",
-                                 limit=MAX_ARCHIVE_BYTES)
+            readme, icon, archive = _copies(gh, full, commit, manifest)
             known = state.get(manifest["id"], {})
             added_at = _parse_time(known.get("added_at")) or today
             history = [h for h in known.get("stars", []) if _parse_time(h[0]) > today - timedelta(days=30)]
             stars = repo["stargazers_count"]
-            out.add(manifest, body, readme, commit=commit, release=tag, archive=archive, icon=icon, stars=stars,
-                    stars_7d=stars_gained(history, stars, today),
-                    topics=sorted(t for t in repo.get("topics", []) if t != TOPIC),
-                    added_at=added_at, updated_at=_parse_time(release.get("published_at")) or today)
+            listing = dict(stars=stars, stars_7d=stars_gained(history, stars, today),
+                           topics=sorted(t for t in repo.get("topics", []) if t != TOPIC), added_at=added_at)
+            out.add(manifest, body, readme, commit=commit, release=tag, archive=archive, icon=icon,
+                    updated_at=_parse_time(release.get("published_at")) or today, **listing)
             # One count a day is enough for a weekly trend, and keeps the file from changing every run.
             history = [h for h in history if h[0][:10] != iso(today)[:10]] + [[iso(today), stars]]
             seen[manifest["id"]] = {"added_at": iso(added_at), "stars": history}
@@ -451,6 +530,16 @@ def build_github(gh: GitHub, out: Output, state: dict,
         except (Invalid, urllib.error.URLError, KeyError, ValueError) as exc:
             print(f"✗ {full}: {exc}", file=sys.stderr)
             failed += 1
+            continue
+        for earlier, pinned, body, candidate, readme, icon, archive in _earlier_releases(
+                gh, full, repo, release, manifest, commit, hidden):
+            try:
+                out.add(candidate, body, readme, commit=pinned, release=earlier["tag_name"], archive=archive, icon=icon,
+                        updated_at=_parse_time(earlier.get("published_at")) or today, **listing)
+            except Invalid as exc:
+                print(f"! {full} {earlier['tag_name']}: left out ({exc})", file=sys.stderr)
+                continue
+            print(f"✓ {candidate['id']} {candidate['version']} ({earlier['tag_name']}, for Securo {candidate['min_securo_version']})")
     return failed, skipped, seen
 
 
@@ -489,7 +578,8 @@ def main() -> int:
                                                    load_hidden(os.environ.get(HIDDEN_ENV)))
         (out.v1 / "state.json").write_text(json.dumps(state, indent=1) + "\n")
         index = out.write(load_revoked(args.revoked))
-    print(f"{len(out.entries)} plugin(s) in {index}, {failed} skipped, {hidden_count} hidden")
+    plugins = len({entry["id"] for entry in out.entries})
+    print(f"{plugins} plugin(s), {len(out.entries)} release(s) in {index}, {failed} skipped, {hidden_count} hidden")
     return 1 if args.mode == "local" and failed else 0
 
 

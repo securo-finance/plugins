@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 import urllib.error
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -226,7 +227,12 @@ class Revoked(unittest.TestCase):
 
 
 class FakeIndexGitHub(FakeGitHub):
-    """Repositories with the topic, each with a release and the example manifest under its own id."""
+    """Repositories with the topic, each with releases and the example manifest under its own id.
+
+    A repository's `releases` lists them as GitHub does, by date: `{"tag": "v1.1.0", "manifest":
+    {...}}`, plus `draft`, `prerelease` or `latest` (the author's choice of Latest; otherwise the
+    first published one). One release, v1.0.0, when left out. `broken` lists URLs that fail.
+    """
 
     def __init__(self, repos: dict[str, dict]) -> None:
         super().__init__({})
@@ -237,19 +243,48 @@ class FakeIndexGitHub(FakeGitHub):
                  "topics": ["securo-plugin", *info.get("topics", [])], "description": info.get("about")}
                 for full, info in self.repos.items()]
 
+    def releases(self, full: str) -> list[dict]:
+        return self.repos[full].get("releases", [{"tag": "v1.0.0"}])
+
+    @staticmethod
+    def commit(full: str, tag: str) -> str:
+        return hashlib.sha1(f"{full}@{tag}".encode()).hexdigest()
+
+    def _repo(self, url: str) -> str:
+        return next(full for full in self.repos if f"/{full}/" in url)
+
+    @staticmethod
+    def _release(r: dict) -> dict:
+        return {"tag_name": r["tag"], "published_at": r.get("published_at"), "draft": r.get("draft", False),
+                "prerelease": r.get("prerelease", False)}
+
     def json(self, url: str):
         self.asked.append(url)
+        full = self._repo(url)
+        published = [r for r in self.releases(full) if not r.get("draft") and not r.get("prerelease")]
         if url.endswith("/releases/latest"):
-            return {"tag_name": "v1.0.0", "published_at": None}
-        return {"sha": "1" * 40}
+            latest = next((r for r in published if r.get("latest")), published[0] if published else None)
+            if latest is None:
+                raise urllib.error.HTTPError(url, 404, "error", None, None)  # type: ignore[arg-type]
+            return self._release(latest)
+        if "/releases?" in url:
+            return [self._release(r) for r in self.releases(full)]
+        tag = urllib.parse.unquote(url.rsplit("/", 1)[1])
+        return {"sha": self.commit(full, tag)}
 
     def get(self, url: str, *, accept: str = "", limit: int | None = None) -> bytes:
         self.asked.append(url)
         for full, info in self.repos.items():
+            if url in info.get("broken", []):
+                raise urllib.error.HTTPError(url, 403, "error", None, None)  # type: ignore[arg-type]
             if url.startswith(f"https://raw.githubusercontent.com/{full}/") and url.endswith("/securo-plugin.json"):
+                ref = urllib.parse.unquote(url.split("/")[-2])
+                release = next(r for r in self.releases(full) if ref in (r["tag"], self.commit(full, r["tag"])))
                 data = json.loads((EXAMPLE / "securo-plugin.json").read_text())
-                data |= {"id": full.lower(), "repository": f"https://github.com/{full}"} | info.get("manifest", {})
-                return json.dumps(data).encode()
+                data |= {"id": full.lower(), "repository": f"https://github.com/{full}", "version": release["tag"][1:]}
+                return json.dumps(data | info.get("manifest", {}) | release.get("manifest", {})).encode()
+            if url.startswith(f"https://codeload.github.com/{full}/"):
+                return b"source"
         raise urllib.error.HTTPError(url, 404, "error", None, None)  # type: ignore[arg-type]
 
 
@@ -292,6 +327,144 @@ class Hidden(unittest.TestCase):
     def test_rules_split_on_commas_and_lines(self):
         self.assertEqual(build_index.load_hidden(" Acme , rival/sync\n\nÔmega "),
                          (frozenset({"rival/sync"}), ("acme", "omega")))
+
+
+def _release(tag: str, min_securo: str, **extra) -> dict:
+    return {"tag": tag, "manifest": {"min_securo_version": min_securo}, **extra}
+
+
+class EarlierReleases(unittest.TestCase):
+    """The latest release, and the earlier ones an older Securo still needs (securo#2383)."""
+
+    def run_index(self, releases: list[dict], rules: str = "", **repo) -> tuple[list[dict], str]:
+        self.gh, out, log = FakeIndexGitHub({"maria/casa": {"releases": releases, **repo}}), \
+            build_index.Output(Path(tempfile.mkdtemp())), io.StringIO()
+        with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            failed, _, self.state = build_index.build_github(  # type: ignore[arg-type]
+                self.gh, out, {}, build_index.load_hidden(rules))
+        self.assertEqual(failed, 0, log.getvalue())
+        return out.entries, log.getvalue()
+
+    def listed(self, entries: list[dict]) -> list[tuple[str, str]]:
+        return [(e["version"], e["min_securo_version"]) for e in entries]
+
+    def test_an_earlier_release_for_an_older_securo_is_listed_beside_the_latest(self):
+        entries, _ = self.run_index([_release("v6.0.0", "0.21.0"), _release("v5.0.0", "0.20.0")])
+        self.assertEqual(self.listed(entries), [("6.0.0", "0.21.0"), ("5.0.0", "0.20.0")])
+        self.assertEqual(entries[1]["commit"], FakeIndexGitHub.commit("maria/casa", "v5.0.0"))
+        self.assertEqual(entries[1]["release"], "v5.0.0")
+
+    def test_only_the_newest_release_for_each_older_securo_is_kept(self):
+        entries, _ = self.run_index([
+            _release("v7.0.0", "0.22.0"), _release("v6.1.0", "0.21.0"), _release("v6.0.0", "0.21.0"),
+            _release("v5.0.0", "0.22.0"), _release("v4.0.0", "0.20.0"),
+        ])
+        self.assertEqual(self.listed(entries), [("7.0.0", "0.22.0"), ("6.1.0", "0.21.0"), ("4.0.0", "0.20.0")])
+
+    def test_one_release_lists_one_entry(self):
+        entries, _ = self.run_index([_release("v1.0.0", "0.18.0")])
+        self.assertEqual(self.listed(entries), [("1.0.0", "0.18.0")])
+
+    def test_drafts_and_pre_releases_are_never_listed(self):
+        entries, _ = self.run_index([
+            _release("v3.0.0", "0.19.0", prerelease=True), _release("v2.1.0", "0.19.0", draft=True),
+            _release("v2.0.0", "0.20.0"), _release("v1.0.0", "0.19.0"),
+        ])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.20.0"), ("1.0.0", "0.19.0")])
+
+    def test_only_drafts_and_pre_releases_is_no_release_yet(self):
+        gh, out, log = FakeIndexGitHub({"maria/casa": {"releases": [_release("v1.0.0", "0.19.0", prerelease=True)]}}), \
+            build_index.Output(Path(tempfile.mkdtemp())), io.StringIO()
+        with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            failed, *_ = build_index.build_github(gh, out, {})  # type: ignore[arg-type]
+        self.assertEqual((failed, out.entries), (1, []))
+        self.assertIn("no release yet", log.getvalue())
+
+    def test_an_earlier_release_that_cant_be_listed_is_left_out_alone(self):
+        entries, log = self.run_index([
+            _release("v3.0.0", "0.21.0"),
+            {"tag": "v2.0.0", "manifest": {"min_securo_version": "0.20.0", "license": ""}},
+            _release("v1.0.0", "0.19.0"),
+        ])
+        self.assertEqual(self.listed(entries), [("3.0.0", "0.21.0"), ("1.0.0", "0.19.0")])
+        self.assertIn("v2.0.0: left out", log)
+
+    def test_an_earlier_release_with_a_higher_version_is_not_listed(self):
+        """A backport published after the author's Latest is no older release."""
+        entries, _ = self.run_index([_release("v2.5.0", "0.20.0"), _release("v2.0.0", "0.21.0", latest=True)])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0")])
+
+    def test_the_latest_is_the_one_the_author_marked_latest(self):
+        entries, _ = self.run_index([_release("v1.9.1", "0.19.0"), _release("v2.0.0", "0.21.0", latest=True)])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0"), ("1.9.1", "0.19.0")])
+
+    def test_pre_releases_after_the_latest_never_hide_it(self):
+        betas = [_release(f"v3.0.{n}", "0.22.0", prerelease=True) for n in range(12)]
+        entries, _ = self.run_index([*betas, _release("v2.0.0", "0.21.0"), _release("v1.0.0", "0.20.0")])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0"), ("1.0.0", "0.20.0")])
+
+    def test_releases_are_ordered_by_version_not_date(self):
+        """v6 runs wherever v4 does and is newer: v4 is never needed."""
+        entries, _ = self.run_index([_release("v7.0.0", "0.22.0"), _release("v4.0.0", "0.21.0"),
+                                     _release("v6.0.0", "0.20.0")])
+        self.assertEqual(self.listed(entries), [("7.0.0", "0.22.0"), ("6.0.0", "0.20.0")])
+
+    def test_two_releases_with_one_version_are_listed_once(self):
+        entries, _ = self.run_index([
+            _release("v2.0.1", "0.20.0") | {"manifest": {"min_securo_version": "0.20.0", "version": "2.0.0"}},
+            _release("v2.0.0", "0.19.0"),
+        ])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.20.0")])
+
+    def test_an_earlier_release_whose_code_cant_be_copied_is_left_out_alone(self):
+        runtime = {"runtime": {"entrypoint": "plugin.main"}}
+        broken = f"https://codeload.github.com/maria/casa/tar.gz/{FakeIndexGitHub.commit('maria/casa', 'v1.0.0')}"
+        entries, log = self.run_index([
+            {"tag": "v2.0.0", "manifest": {"min_securo_version": "0.21.0", **runtime}},
+            {"tag": "v1.0.0", "manifest": {"min_securo_version": "0.20.0", **runtime}},
+        ], broken=[broken])
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0")])
+        self.assertIn("v1.0.0: left out", log)
+        self.assertEqual(list(self.state), ["maria/casa"])  # still known: its first-seen date and stars stay
+
+    def test_an_earlier_release_costs_api_calls_only_when_listed(self):
+        releases = [_release("v10.0.0", "0.22.0")] + [_release(f"v{n}.0.0", "0.22.0") for n in range(9, 0, -1)]
+        self.run_index(releases)
+        api = [url for url in self.gh.asked if not url.startswith("https://raw.githubusercontent.com/")]
+        self.assertEqual(len(api), 4, api)  # latest, its commit, its README, the list of releases
+
+    def test_at_most_a_few_releases_are_listed(self):
+        releases = [_release(f"v{n}.0.0", f"0.{n}.0") for n in range(20, 10, -1)]
+        entries, _ = self.run_index(releases)
+        self.assertEqual(len(entries), build_index.RELEASES_KEPT)
+        self.assertEqual(entries[0]["version"], "20.0.0")
+
+    def test_the_latest_release_comes_first_for_a_securo_that_reads_only_one(self):
+        gh, out = FakeIndexGitHub({
+            "zeca/b": {"releases": [_release("v2.0.0", "0.21.0"), _release("v1.0.0", "0.20.0")]},
+            "ana/a": {"releases": [_release("v9.0.0", "0.22.0"), _release("v8.0.0", "0.19.0")]},
+        }), build_index.Output(Path(tempfile.mkdtemp()))
+        with contextlib.redirect_stdout(io.StringIO()):
+            build_index.build_github(gh, out, {})  # type: ignore[arg-type]
+        index = json.loads(out.write({}).read_text())
+        self.assertEqual([(e["id"], e["version"]) for e in index["plugins"]],
+                         [("ana/a", "9.0.0"), ("ana/a", "8.0.0"), ("zeca/b", "2.0.0"), ("zeca/b", "1.0.0")])
+
+    def test_revoking_a_plugin_revokes_every_release(self):
+        gh, out = FakeIndexGitHub({"maria/casa": {"releases": [_release("v2.0.0", "0.21.0"), _release("v1.0.0", "0.20.0")]}}), \
+            build_index.Output(Path(tempfile.mkdtemp()))
+        with contextlib.redirect_stdout(io.StringIO()):
+            build_index.build_github(gh, out, {})  # type: ignore[arg-type]
+        index = json.loads(out.write({"maria/casa": "Matches far too much"}).read_text())
+        self.assertEqual([e.get("revoked") for e in index["plugins"]], [True, True])
+
+    def test_an_earlier_release_matching_the_hidden_list_is_left_out_without_a_trace(self):
+        entries, log = self.run_index([
+            _release("v2.0.0", "0.21.0"),
+            {"tag": "v1.0.0", "manifest": {"min_securo_version": "0.20.0", "description": "Made by ACME"}},
+        ], rules="acme")
+        self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0")])
+        self.assertNotIn("v1.0.0", log)
 
 
 if __name__ == "__main__":

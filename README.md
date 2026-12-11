@@ -12,9 +12,11 @@ There's no review step: any repository with the `securo-plugin` topic, a release
 2. Add the `securo-plugin` topic to the repository.
 3. Publish a GitHub release. The index pins your plugin to the commit of the latest release, never to a branch, so pushing to `main` changes nothing until you release.
 
-The index is rebuilt every 3 hours. A new release appears as an update for workspaces that have the plugin installed.
+### Releases for an older Securo
 
-To show your own icon in the catalog, add `icon.png` or `icon.webp` at the root of the repository: a PNG or WebP of at most 64 KB (a square image of 128 to 512 px looks best). The index copies it under its sha256 and Securo serves that copy itself, so showing it never sends anyone's browser to GitHub. Without one, or with one that is too large or isn't a PNG or WebP, the plugin is listed with a generated badge. Use a company's logo only if you have the right to: a plugin that misuses a mark can be revoked.
+When a release needs a newer Securo (`min_securo_version`), instances that haven't upgraded keep getting an earlier release that runs on theirs. Besides your latest release (the one GitHub marks Latest), the index lists, from your last 30 releases, the newest release for each older `min_securo_version`, by version number, up to 5 releases in all. Securo offers each instance the newest of them it can run. Drafts and pre-releases are never listed.
+
+So you can raise `min_securo_version` to use a new Securo feature without dropping people on older versions.
 
 ## The manifest
 
@@ -129,7 +131,7 @@ When Securo runs in Docker, use `http://host.docker.internal:8787/v1/index.json`
 
 ## The index format
 
-`v1/index.json` lists every plugin with its pinned commit, the sha256 of the copied manifest, README and, for plugins with code, source archive, its icon's copy if it has one (named by the icon's own sha256), and what the catalog shows (name, description, counts per kind, locales, stars, dates). Securo fetches the index only when someone opens the catalog, reads manifests, READMEs and icons only from the index's own host and refuses any copy whose sha256 doesn't match. No instance talks to GitHub, and nothing is counted: popularity is GitHub stars.
+`v1/index.json` has one entry per listed release (a plugin's latest first, then the earlier ones for an older Securo), each with its pinned commit, the sha256 of the copied manifest, README and, for plugins with code, source archive, its icon's copy if it has one (named by the icon's own sha256), and what the catalog shows (name, description, counts per kind, locales, stars, dates). Securo fetches the index only when someone opens the catalog, reads manifests, READMEs and icons only from the index's own host and refuses any copy whose sha256 doesn't match. No instance talks to GitHub, and nothing is counted: popularity is GitHub stars.
 
 You can host a mirror or your own index anywhere that serves static files and point `PLUGINS_INDEX_URL` at it.
 
