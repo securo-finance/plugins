@@ -294,6 +294,49 @@
       "archive_sha256": "1c848b81b474f7faec7342dc9487447fa83eea335e0fef84bb9a28492f261f33"
     },
     {
+      "id": "fredson-sumi/securo-ibkr",
+      "repository": "https://github.com/fredson-sumi/securo-ibkr",
+      "release": "v0.1.0",
+      "commit": "fbe203c3753da95697d28aabb52e0d3b8d6000c7",
+      "manifest": "manifests/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.json",
+      "manifest_sha256": "3aa37018c564e037b447519a3dbab14e4d205d282ae85fb2442b27065cbc4f12",
+      "name": {
+        "en": "Interactive Brokers",
+        "pt-BR": "Interactive Brokers"
+      },
+      "description": {
+        "en": "Imports cash balances, cash activity, open positions and trades from Interactive Brokers through an Activity Flex Query.",
+        "pt-BR": "Importa saldos em caixa, movimentações, posições abertas e operações da Interactive Brokers por meio de uma Activity Flex Query."
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "min_securo_version": "0.19.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "ibkr",
+        "interactive-brokers",
+        "securo"
+      ],
+      "stars": 4,
+      "stars_7d": 0,
+      "added_at": "2026-11-16T22:17:36Z",
+      "updated_at": "2026-11-16T21:15:54Z",
+      "readme": "readmes/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.md",
+      "readme_sha256": "d76efe72b3ae51e50650522843f166ee351be5b5fa0bc8d4db99e17264e9db2d",
+      "archive": "archives/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.tar.gz",
+      "archive_sha256": "7bcf0d6ae244ff8d4f37b4253ab223c3dd2dc377bd1ca1efc8398291093b2e40"
+    },
+    {
       "id": "fredson-sumi/securo-wise",
       "repository": "https://github.com/fredson-sumi/securo-wise",
       "release": "v0.2.0",
@@ -371,6 +414,39 @@
       "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
       "archive": "archives/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.tar.gz",
       "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3"
+    },
+    {
+      "id": "jschaufuss/securo-fixed-costs-report",
+      "repository": "https://github.com/jschaufuss/securo-fixed-costs-report",
+      "release": "v1.0.2",
+      "commit": "fd05403f75c574406211a686a3e0f087d425300b",
+      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.json",
+      "manifest_sha256": "98bf350157d829206ce06f1ed6c320dff5a4fce39f6372b7acbcf6e7101630b0",
+      "name": "Fixed Costs and Subscriptions",
+      "description": "Finds potentially recurring expenses and shows their monthly cost.",
+      "version": "1.0.2",
+      "license": "MIT",
+      "min_securo_version": "0.21.0",
+      "contributes": {
+        "reports": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en"
+      ],
+      "topics": [],
+      "stars": 2,
+      "stars_7d": 0,
+      "added_at": "2026-11-24T00:02:05Z",
+      "updated_at": "2026-11-23T19:22:07Z",
+      "readme": "readmes/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.md",
+      "readme_sha256": "e8f36dac1939311df0693891e65521d895b4286bd38e49fac234a6fae01ecc39",
+      "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
+      "archive": "archives/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.tar.gz",
+      "archive_sha256": "37ebc481ca0488200e9a8a8a879dc4f73aaf024dc341e06edeadaea95ed7593b"
     },
     {
       "id": "jschaufuss/securo-ing-fints",
@@ -510,6 +586,47 @@
       "archive_sha256": "b5b235529e635185d7bcea518faae50fe88d53d1a049eadb2ead44a4479c7118"
     },
     {
+      "id": "marceltov/securo-ing-fints",
+      "repository": "https://github.com/marceltov/securo-ing-fints",
+      "release": "v0.2.0",
+      "commit": "82874fba0206b9f8f3afa12a5887e4ada297b1f9",
+      "manifest": "manifests/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.json",
+      "manifest_sha256": "440b8f7df642e14391afdde4cbbe15fdb0c04b24357f62d384db70baf3578040",
+      "name": {
+        "en": "ING Germany (FinTS)",
+        "de": "ING Deutschland (FinTS)"
+      },
+      "description": {
+        "en": "Read-only ING Germany sync over FinTS: Girokonto with pending entries, Extra-Konten and Direkt-Depot positions with their buy-in, with readable payees and descriptions.",
+        "de": "Lesender ING-Abruf über FinTS: Girokonto mit vorgemerkten Umsätzen, Extra-Konten und Direkt-Depot-Positionen mit Einstandskurs, mit lesbaren Empfängern und Verwendungszwecken."
+      },
+      "version": "0.2.0",
+      "license": "MIT",
+      "min_securo_version": "0.20.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal"
+      ],
+      "locales": [
+        "de",
+        "en"
+      ],
+      "topics": [
+        "fints",
+        "securo"
+      ],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-11-23T07:52:24Z",
+      "updated_at": "2026-11-24T08:42:34Z",
+      "readme": "readmes/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.md",
+      "readme_sha256": "3c4b0d92bb8c48fcfacad7687941767474096c108e33c13a4cdc3277317b8b77",
+      "archive": "archives/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.tar.gz",
+      "archive_sha256": "341f2fe9ecb2d28b2eaa3f16ee9ddf3ec04e0565c7679d3a2b7fb763decfcdc4"
+    },
+    {
       "id": "marceltov/securo-trade-republic",
       "repository": "https://github.com/marceltov/securo-trade-republic",
       "release": "v0.3.3",
@@ -548,6 +665,46 @@
       "readme_sha256": "780312fb612c31dffac72a55df849704457796be63a35dce4381cc7a6dd98c43",
       "archive": "archives/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.tar.gz",
       "archive_sha256": "e1f692c8a9eb7b13a9328a9704aa85d6447fa4c0e953b8ef380ac7507cdc76b4"
+    },
+    {
+      "id": "marceltov/securo-trade-republic",
+      "repository": "https://github.com/marceltov/securo-trade-republic",
+      "release": "v0.2.3",
+      "commit": "f256929e0aa7f7e541ca3bad9b73246b12fb6c12",
+      "manifest": "manifests/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.json",
+      "manifest_sha256": "30d120b4d5ef908f550f1262f9f0303cfc9f168db1a76b0a018b1e6920c4e3a3",
+      "name": {
+        "en": "Trade Republic",
+        "de": "Trade Republic"
+      },
+      "description": {
+        "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
+        "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
+      },
+      "version": "0.2.3",
+      "license": "MIT",
+      "min_securo_version": "0.20.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal"
+      ],
+      "locales": [
+        "de",
+        "en"
+      ],
+      "topics": [
+        "trade-republic"
+      ],
+      "stars": 1,
+      "stars_7d": 1,
+      "added_at": "2026-11-20T20:30:31Z",
+      "updated_at": "2026-11-24T07:26:21Z",
+      "readme": "readmes/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.md",
+      "readme_sha256": "3e3b39e82e85bcde7bb7ac1b27def2a0d7acec17ea85ff0f15f4ecfe3b517bc6",
+      "archive": "archives/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.tar.gz",
+      "archive_sha256": "2ffa96bbad1b1d2e7a1db903002591e052cb2135d3e0a57b14d5cdb1d12fe9d6"
     },
     {
       "id": "matheushrc/securo-spending-by-weekday",
