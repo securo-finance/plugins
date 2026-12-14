@@ -252,6 +252,50 @@
     {
       "id": "fredson-sumi/securo-ibkr",
       "repository": "https://github.com/fredson-sumi/securo-ibkr",
+      "release": "v0.4.0",
+      "commit": "221064a48b81f1baae33033735ed9bb497eafeb6",
+      "manifest": "manifests/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.json",
+      "manifest_sha256": "4f98a2ccaf6349fe728b5f1d588d5f2d2a00ae693d04e65f01d1df1a5abf91b0",
+      "name": {
+        "en": "Interactive Brokers",
+        "pt-BR": "Interactive Brokers"
+      },
+      "description": {
+        "en": "Syncs Interactive Brokers as a connected bank through an Activity Flex Query: cash balances, cash activity, positions and trades.",
+        "pt-BR": "Sincroniza a Interactive Brokers como um banco conectado por meio de uma Activity Flex Query: saldos em caixa, movimentações, posições e operações."
+      },
+      "version": "0.4.0",
+      "license": "MIT",
+      "min_securo_version": "0.26.0",
+      "contributes": {
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "ibkr",
+        "interactive-brokers",
+        "securo"
+      ],
+      "stars": 4,
+      "stars_7d": 0,
+      "added_at": "2026-11-16T22:17:36Z",
+      "updated_at": "2026-12-14T00:05:08Z",
+      "readme": "readmes/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.md",
+      "readme_sha256": "7e39e8b2ca24419aa9ec12ae94bb788e7b96f4e281a2bcf7d7f0b2cb4bab4bd1",
+      "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
+      "archive": "archives/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.tar.gz",
+      "archive_sha256": "4deee50e9a6d0440a0b9bdbff18831fcbae8072c0935025ddfaa41dc191251ec"
+    },
+    {
+      "id": "fredson-sumi/securo-ibkr",
+      "repository": "https://github.com/fredson-sumi/securo-ibkr",
       "release": "v0.3.2",
       "commit": "6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2",
       "manifest": "manifests/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.json",
@@ -339,6 +383,51 @@
     {
       "id": "fredson-sumi/securo-wise",
       "repository": "https://github.com/fredson-sumi/securo-wise",
+      "release": "v0.3.0",
+      "commit": "95a09d05be807eafd364c27726aef5296266c299",
+      "manifest": "manifests/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.json",
+      "manifest_sha256": "773fca048091268dcf89bef16fd69b7523e3d5509f63007ab58fa2cd8ab744c6",
+      "name": {
+        "en": "Wise",
+        "pt-BR": "Wise"
+      },
+      "description": {
+        "en": "Syncs Wise as a connected bank with a read-only API token: every currency balance of your personal and business profiles, and their activity.",
+        "pt-BR": "Sincroniza a Wise como um banco conectado com um token de API somente leitura: cada saldo em moeda dos seus perfis pessoal e empresarial, e suas movimentações."
+      },
+      "version": "0.3.0",
+      "license": "MIT",
+      "min_securo_version": "0.26.0",
+      "contributes": {
+        "integrations": 1,
+        "rules": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "securo",
+        "transferwise",
+        "wise"
+      ],
+      "stars": 4,
+      "stars_7d": 1,
+      "added_at": "2026-11-19T07:37:43Z",
+      "updated_at": "2026-12-13T23:25:23Z",
+      "readme": "readmes/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.md",
+      "readme_sha256": "4b916148aefaf660f5d81e5fb9cf57b6762129ceac988a7bb8e44c9f5475db0f",
+      "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
+      "archive": "archives/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.tar.gz",
+      "archive_sha256": "9f87a2a8aad22cd6e0c465cfbca9d961642d4f510b245adaea4aeb8bf19eafae"
+    },
+    {
+      "id": "fredson-sumi/securo-wise",
+      "repository": "https://github.com/fredson-sumi/securo-wise",
       "release": "v0.2.0",
       "commit": "10fa6a36bcff6bed00f031cb5aad3de9e130701b",
       "manifest": "manifests/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.json",
@@ -371,8 +460,8 @@
         "transferwise",
         "wise"
       ],
-      "stars": 3,
-      "stars_7d": 0,
+      "stars": 4,
+      "stars_7d": 1,
       "added_at": "2026-11-19T07:37:43Z",
       "updated_at": "2026-12-09T00:12:04Z",
       "readme": "readmes/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.md",
@@ -629,10 +718,10 @@
     {
       "id": "marceltov/securo-trade-republic",
       "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.3.3",
-      "commit": "47d89160442cb22c21043e2e7ef91492c3e37c6f",
-      "manifest": "manifests/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.json",
-      "manifest_sha256": "cd9f4bede297eade1c0b112633934bba091b708f11b19323e56c33d1340af360",
+      "release": "v0.3.4",
+      "commit": "44ff601444168ca0696a0d9cfebbebb3c17b8e7b",
+      "manifest": "manifests/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.json",
+      "manifest_sha256": "0084ad0179ccd233600bcfaf143eefa428f963b8cf053cd1068b8a9243b58968",
       "name": {
         "en": "Trade Republic",
         "de": "Trade Republic"
@@ -641,7 +730,7 @@
         "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
         "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
       },
-      "version": "0.3.3",
+      "version": "0.3.4",
       "license": "MIT",
       "min_securo_version": "0.23.0",
       "contributes": {
@@ -660,11 +749,11 @@
       "stars": 1,
       "stars_7d": 1,
       "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-12-06T09:03:31Z",
-      "readme": "readmes/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.md",
-      "readme_sha256": "780312fb612c31dffac72a55df849704457796be63a35dce4381cc7a6dd98c43",
-      "archive": "archives/marceltov--securo-trade-republic--47d89160442cb22c21043e2e7ef91492c3e37c6f.tar.gz",
-      "archive_sha256": "e1f692c8a9eb7b13a9328a9704aa85d6447fa4c0e953b8ef380ac7507cdc76b4"
+      "updated_at": "2026-12-14T08:18:20Z",
+      "readme": "readmes/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.md",
+      "readme_sha256": "cea430655bec00b41402dd04edfc8a3f2bb5f52e7b1ed6d621be75743791f432",
+      "archive": "archives/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.tar.gz",
+      "archive_sha256": "87bc41f2b105babee44bca6f1dcf0686e467705a91749e63ce3b59b204c1c50c"
     },
     {
       "id": "marceltov/securo-trade-republic",
