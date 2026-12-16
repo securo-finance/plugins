@@ -383,10 +383,10 @@
     {
       "id": "fredson-sumi/securo-wise",
       "repository": "https://github.com/fredson-sumi/securo-wise",
-      "release": "v0.3.0",
-      "commit": "95a09d05be807eafd364c27726aef5296266c299",
-      "manifest": "manifests/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.json",
-      "manifest_sha256": "773fca048091268dcf89bef16fd69b7523e3d5509f63007ab58fa2cd8ab744c6",
+      "release": "v0.4.0",
+      "commit": "314b07f27a1ce277c8604eb0684c616dec7251b3",
+      "manifest": "manifests/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.json",
+      "manifest_sha256": "c6b335bdb86ed84982b8a010dbdf2652bf32df6c7d6ba531435d61bef4ffc15c",
       "name": {
         "en": "Wise",
         "pt-BR": "Wise"
@@ -395,12 +395,13 @@
         "en": "Syncs Wise as a connected bank with a read-only API token: every currency balance of your personal and business profiles, and their activity.",
         "pt-BR": "Sincroniza a Wise como um banco conectado com um token de API somente leitura: cada saldo em moeda dos seus perfis pessoal e empresarial, e suas movimentações."
       },
-      "version": "0.3.0",
+      "version": "0.4.0",
       "license": "MIT",
       "min_securo_version": "0.26.0",
       "contributes": {
         "integrations": 1,
-        "rules": 1
+        "rules": 2,
+        "categories": 1
       },
       "workspaces": [
         "personal",
@@ -418,12 +419,12 @@
       "stars": 4,
       "stars_7d": 1,
       "added_at": "2026-11-19T07:37:43Z",
-      "updated_at": "2026-12-13T23:25:23Z",
-      "readme": "readmes/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.md",
-      "readme_sha256": "4b916148aefaf660f5d81e5fb9cf57b6762129ceac988a7bb8e44c9f5475db0f",
+      "updated_at": "2026-12-16T00:53:51Z",
+      "readme": "readmes/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.md",
+      "readme_sha256": "4e116f00781e78963100088c3cd6b3768faf8fb285694894a58d230991b18e8d",
       "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
-      "archive": "archives/fredson-sumi--securo-wise--95a09d05be807eafd364c27726aef5296266c299.tar.gz",
-      "archive_sha256": "9f87a2a8aad22cd6e0c465cfbca9d961642d4f510b245adaea4aeb8bf19eafae"
+      "archive": "archives/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.tar.gz",
+      "archive_sha256": "533961b1cf24cd7c2347d9de4e046009e77c88619ec7bc6c23422aa8a115a6c6"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -563,8 +564,8 @@
         "en"
       ],
       "topics": [],
-      "stars": 2,
-      "stars_7d": 0,
+      "stars": 3,
+      "stars_7d": 1,
       "added_at": "2026-11-18T20:40:34Z",
       "updated_at": "2026-11-27T07:03:58Z",
       "readme": "readmes/jschaufuss--securo-ing-fints--a17408c5cabe51434e65b66702806016ae570ddd.md",
@@ -747,7 +748,7 @@
         "trade-republic"
       ],
       "stars": 1,
-      "stars_7d": 1,
+      "stars_7d": 0,
       "added_at": "2026-11-20T20:30:31Z",
       "updated_at": "2026-12-14T08:18:20Z",
       "readme": "readmes/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.md",
@@ -787,7 +788,7 @@
         "trade-republic"
       ],
       "stars": 1,
-      "stars_7d": 1,
+      "stars_7d": 0,
       "added_at": "2026-11-20T20:30:31Z",
       "updated_at": "2026-11-24T07:26:21Z",
       "readme": "readmes/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.md",
