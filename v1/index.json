@@ -201,7 +201,7 @@
         "personal-finance",
         "plaid"
       ],
-      "stars": 1,
+      "stars": 2,
       "stars_7d": 0,
       "added_at": "2026-12-09T05:44:55Z",
       "updated_at": "2026-12-08T22:48:17Z",
@@ -213,10 +213,10 @@
     {
       "id": "finder42lab/securo-tbank-sync",
       "repository": "https://github.com/Finder42Lab/securo-tbank-sync",
-      "release": "v0.1.9",
-      "commit": "db476564b845453ccc417626927a473a9cd53a56",
-      "manifest": "manifests/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.json",
-      "manifest_sha256": "2e88fbbc6f49126a6f331a14e2a3963f59f9be0e5b24c97e68a9661e416e3b02",
+      "release": "v0.2.0",
+      "commit": "fee2c5f995f12f788bb59e3ef0078d10a5d2b7de",
+      "manifest": "manifests/finder42lab--securo-tbank-sync--fee2c5f995f12f788bb59e3ef0078d10a5d2b7de.json",
+      "manifest_sha256": "a73b4481ea08b1bdcb628d692511e4c06c26bc5afd4b526d603ea9844633b1fb",
       "name": {
         "en": "T-Bank Investments",
         "ru": "Т-Банк Инвестиции"
@@ -225,7 +225,7 @@
         "en": "Imports brokerage cash, operations, positions and trades from T-Bank Invest API.",
         "ru": "Импортирует брокерские счета, операции, позиции и сделки из API Т-Банк Инвестиций."
       },
-      "version": "0.1.9",
+      "version": "0.2.0",
       "license": "MIT",
       "min_securo_version": "0.19.0",
       "contributes": {
@@ -243,11 +243,11 @@
       "stars": 1,
       "stars_7d": 0,
       "added_at": "2026-11-21T19:27:13Z",
-      "updated_at": "2026-12-02T18:50:28Z",
-      "readme": "readmes/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.md",
-      "readme_sha256": "97ac79fb86ea4c7082bf05cbc7680105633d19fe1719cab1bdd2135e1ba5649a",
-      "archive": "archives/finder42lab--securo-tbank-sync--db476564b845453ccc417626927a473a9cd53a56.tar.gz",
-      "archive_sha256": "a99d9c9528186133eb9341226cf61523d724a83f88453333dc51e25525b9adac"
+      "updated_at": "2026-12-16T09:14:33Z",
+      "readme": "readmes/finder42lab--securo-tbank-sync--fee2c5f995f12f788bb59e3ef0078d10a5d2b7de.md",
+      "readme_sha256": "97d68ef6c9b7554ab4c3d2f6a35a6921ea4500a637f7ec077b3426436a319746",
+      "archive": "archives/finder42lab--securo-tbank-sync--fee2c5f995f12f788bb59e3ef0078d10a5d2b7de.tar.gz",
+      "archive_sha256": "f226c5d67e408c89a5b9b3f0e9170c01195c0079489a23d3549733ae85e55116"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
