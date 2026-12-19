@@ -605,6 +605,47 @@
       "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf"
     },
     {
+      "id": "lpetflo/securo-transaction-suggestions",
+      "repository": "https://github.com/lpetflo/securo-transaction-suggestions",
+      "release": "v0.1.0",
+      "commit": "eaab59b8e5c111fd486a2b61443c9f282adb31c7",
+      "manifest": "manifests/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.json",
+      "manifest_sha256": "61a585c2cb3137d1e4c6b271dd035d59192b4c8811b939b2381193e8525f9606",
+      "name": {
+        "en": "AI Transaction Suggestions",
+        "de": "KI-Verbesserungen für Transaktionen"
+      },
+      "description": {
+        "en": "Reviews your transactions with your workspace's own AI agent and suggests better categories, payees, descriptions and notes. You accept, correct or decline each suggestion with feedback, and the plugin stores your decisions so the next review learns from them.",
+        "de": "Prüft deine Transaktionen mit dem KI-Agenten deines Workspace und schlägt bessere Kategorien, Empfänger, Beschreibungen und Notizen vor. Du bestätigst, korrigierst oder lehnst jeden Vorschlag mit Feedback ab – das Plugin speichert deine Entscheidungen und lernt für die nächste Prüfung daraus."
+      },
+      "version": "0.1.0",
+      "license": "MIT",
+      "min_securo_version": "0.27.0",
+      "contributes": {
+        "pages": 1,
+        "actions": 3,
+        "integrations": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "de",
+        "en"
+      ],
+      "topics": [],
+      "stars": 0,
+      "stars_7d": 0,
+      "added_at": "2026-12-19T12:05:00Z",
+      "updated_at": "2026-12-19T11:18:46Z",
+      "readme": "readmes/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.md",
+      "readme_sha256": "f7d1bf858b951c307fd100cca2cb8ab5f2df2f21b7c1c4ec1f200fdbeccc185e",
+      "archive": "archives/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.tar.gz",
+      "archive_sha256": "9f92b09988d88f4ed9f4ad8b35a2af4a90f93141125c2866cdbbda6a694cb7fe"
+    },
+    {
       "id": "luchdom/securo-coinstats",
       "repository": "https://github.com/luchdom/securo-coinstats",
       "release": "v0.1.3",
