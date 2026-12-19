@@ -383,10 +383,10 @@
     {
       "id": "fredson-sumi/securo-wise",
       "repository": "https://github.com/fredson-sumi/securo-wise",
-      "release": "v0.4.0",
-      "commit": "314b07f27a1ce277c8604eb0684c616dec7251b3",
-      "manifest": "manifests/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.json",
-      "manifest_sha256": "c6b335bdb86ed84982b8a010dbdf2652bf32df6c7d6ba531435d61bef4ffc15c",
+      "release": "v0.5.0",
+      "commit": "024124b6057cf8521ff195f6a9b88b74de1c2683",
+      "manifest": "manifests/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.json",
+      "manifest_sha256": "33b8b3e2a382c9c092fed95a13596d73fa2bed6708d5295cf70f6ec881798890",
       "name": {
         "en": "Wise",
         "pt-BR": "Wise"
@@ -395,7 +395,7 @@
         "en": "Syncs Wise as a connected bank with a read-only API token: every currency balance of your personal and business profiles, and their activity.",
         "pt-BR": "Sincroniza a Wise como um banco conectado com um token de API somente leitura: cada saldo em moeda dos seus perfis pessoal e empresarial, e suas movimentações."
       },
-      "version": "0.4.0",
+      "version": "0.5.0",
       "license": "MIT",
       "min_securo_version": "0.26.0",
       "contributes": {
@@ -419,12 +419,12 @@
       "stars": 4,
       "stars_7d": 1,
       "added_at": "2026-11-19T07:37:43Z",
-      "updated_at": "2026-12-16T00:53:51Z",
-      "readme": "readmes/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.md",
-      "readme_sha256": "4e116f00781e78963100088c3cd6b3768faf8fb285694894a58d230991b18e8d",
+      "updated_at": "2026-12-19T15:33:16Z",
+      "readme": "readmes/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.md",
+      "readme_sha256": "b6c51ef4aa7ee2536613bed0ac3ad93d59ac88d0140c0e8c7a25f719537c9961",
       "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
-      "archive": "archives/fredson-sumi--securo-wise--314b07f27a1ce277c8604eb0684c616dec7251b3.tar.gz",
-      "archive_sha256": "533961b1cf24cd7c2347d9de4e046009e77c88619ec7bc6c23422aa8a115a6c6"
+      "archive": "archives/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.tar.gz",
+      "archive_sha256": "0c20a5658e6401e1a5389d2b380a28a7e3f0b0f869aea76fc7c42515decd5682"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -607,10 +607,10 @@
     {
       "id": "lpetflo/securo-transaction-suggestions",
       "repository": "https://github.com/lpetflo/securo-transaction-suggestions",
-      "release": "v0.1.0",
-      "commit": "eaab59b8e5c111fd486a2b61443c9f282adb31c7",
-      "manifest": "manifests/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.json",
-      "manifest_sha256": "61a585c2cb3137d1e4c6b271dd035d59192b4c8811b939b2381193e8525f9606",
+      "release": "v0.2.0",
+      "commit": "830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393",
+      "manifest": "manifests/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.json",
+      "manifest_sha256": "55bc9990d326f016031e166987d1c4a1fcef8bdd5d33a17ef0bb06e116a93820",
       "name": {
         "en": "AI Transaction Suggestions",
         "de": "KI-Verbesserungen für Transaktionen"
@@ -619,8 +619,8 @@
         "en": "Reviews your transactions with your workspace's own AI agent and suggests better categories, payees, descriptions and notes. You accept, correct or decline each suggestion with feedback, and the plugin stores your decisions so the next review learns from them.",
         "de": "Prüft deine Transaktionen mit dem KI-Agenten deines Workspace und schlägt bessere Kategorien, Empfänger, Beschreibungen und Notizen vor. Du bestätigst, korrigierst oder lehnst jeden Vorschlag mit Feedback ab – das Plugin speichert deine Entscheidungen und lernt für die nächste Prüfung daraus."
       },
-      "version": "0.1.0",
-      "license": "MIT",
+      "version": "0.2.0",
+      "license": "AGPL-3.0-only",
       "min_securo_version": "0.27.0",
       "contributes": {
         "pages": 1,
@@ -639,11 +639,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-19T12:05:00Z",
-      "updated_at": "2026-12-19T11:18:46Z",
-      "readme": "readmes/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.md",
-      "readme_sha256": "f7d1bf858b951c307fd100cca2cb8ab5f2df2f21b7c1c4ec1f200fdbeccc185e",
-      "archive": "archives/lpetflo--securo-transaction-suggestions--eaab59b8e5c111fd486a2b61443c9f282adb31c7.tar.gz",
-      "archive_sha256": "9f92b09988d88f4ed9f4ad8b35a2af4a90f93141125c2866cdbbda6a694cb7fe"
+      "updated_at": "2026-12-19T15:46:38Z",
+      "readme": "readmes/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.md",
+      "readme_sha256": "9daff5907d178b99dcbbdd6bac8a82b0876cee9c6dfb47c6fc325a87d05f42bc",
+      "archive": "archives/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.tar.gz",
+      "archive_sha256": "968a67c5ed2ea1c1f5317da483eda31b9d251e87f2d642219c4904736ef1aaf0"
     },
     {
       "id": "luchdom/securo-coinstats",
