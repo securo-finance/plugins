@@ -607,10 +607,10 @@
     {
       "id": "lpetflo/securo-transaction-suggestions",
       "repository": "https://github.com/lpetflo/securo-transaction-suggestions",
-      "release": "v0.2.0",
-      "commit": "830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393",
-      "manifest": "manifests/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.json",
-      "manifest_sha256": "55bc9990d326f016031e166987d1c4a1fcef8bdd5d33a17ef0bb06e116a93820",
+      "release": "v0.3.1",
+      "commit": "9fcc0cc4b09c488730419db959d5bd521790b566",
+      "manifest": "manifests/lpetflo--securo-transaction-suggestions--9fcc0cc4b09c488730419db959d5bd521790b566.json",
+      "manifest_sha256": "3eef3af16b67f6e7ee9c2cf0c38ebb0e7890cfffa6d8bb742f6598c9b6d68e63",
       "name": {
         "en": "AI Transaction Suggestions",
         "de": "KI-Verbesserungen für Transaktionen"
@@ -619,12 +619,12 @@
         "en": "Reviews your transactions with your workspace's own AI agent and suggests better categories, payees, descriptions and notes. You accept, correct or decline each suggestion with feedback, and the plugin stores your decisions so the next review learns from them.",
         "de": "Prüft deine Transaktionen mit dem KI-Agenten deines Workspace und schlägt bessere Kategorien, Empfänger, Beschreibungen und Notizen vor. Du bestätigst, korrigierst oder lehnst jeden Vorschlag mit Feedback ab – das Plugin speichert deine Entscheidungen und lernt für die nächste Prüfung daraus."
       },
-      "version": "0.2.0",
+      "version": "0.3.1",
       "license": "AGPL-3.0-only",
       "min_securo_version": "0.27.0",
       "contributes": {
         "pages": 1,
-        "actions": 3,
+        "actions": 4,
         "integrations": 1
       },
       "workspaces": [
@@ -639,11 +639,11 @@
       "stars": 0,
       "stars_7d": 0,
       "added_at": "2026-12-19T12:05:00Z",
-      "updated_at": "2026-12-19T15:46:38Z",
-      "readme": "readmes/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.md",
-      "readme_sha256": "9daff5907d178b99dcbbdd6bac8a82b0876cee9c6dfb47c6fc325a87d05f42bc",
-      "archive": "archives/lpetflo--securo-transaction-suggestions--830f3d78e1cad7aaefd65ff537a6ca3dfc3bd393.tar.gz",
-      "archive_sha256": "968a67c5ed2ea1c1f5317da483eda31b9d251e87f2d642219c4904736ef1aaf0"
+      "updated_at": "2026-12-20T09:13:46Z",
+      "readme": "readmes/lpetflo--securo-transaction-suggestions--9fcc0cc4b09c488730419db959d5bd521790b566.md",
+      "readme_sha256": "305169820072dd6f709faeb92fe9b147512eb3a1bbb6fa8e9887476a8205ac95",
+      "archive": "archives/lpetflo--securo-transaction-suggestions--9fcc0cc4b09c488730419db959d5bd521790b566.tar.gz",
+      "archive_sha256": "c7ded5c9f8c19a8b44bba2b698e65d1029ad8b3ce0dd1a2ae4fde5bc4e75a685"
     },
     {
       "id": "luchdom/securo-coinstats",
