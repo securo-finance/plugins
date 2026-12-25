@@ -1,0 +1,72 @@
+{
+  "id": "wagnermontanini/securo-meu-pluggy",
+  "name": {
+    "en": "Meu Pluggy: second person",
+    "pt-BR": "Meu Pluggy: segunda pessoa"
+  },
+  "description": {
+    "en": "Brings the accounts of another person in the household into this workspace, each with their own free Meu Pluggy access. Read-only.",
+    "pt-BR": "Traz para este workspace as contas de outra pessoa da casa, cada uma com o próprio acesso gratuito do Meu Pluggy. Só leitura."
+  },
+  "version": "0.1.1",
+  "repository": "https://github.com/wagnermontanini/securo-meu-pluggy",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.28.0",
+  "workspaces": [
+    "personal"
+  ],
+  "runtime": {
+    "entrypoint": "meu_pluggy:plugin"
+  },
+  "network": [
+    {
+      "host": "api.pluggy.ai",
+      "purpose": {
+        "en": "Read accounts, cards, bills and transactions",
+        "pt-BR": "Ler contas, cartões, faturas e lançamentos"
+      }
+    }
+  ],
+  "contributes": {
+    "integrations": [
+      {
+        "key": "meu-pluggy",
+        "name": {
+          "en": "Meu Pluggy (second person)",
+          "pt-BR": "Meu Pluggy (segunda pessoa)"
+        },
+        "description": {
+          "en": "In Meu Pluggy, signed in as the person who owns the accounts, open API access to get the keys and the ID of each connection.",
+          "pt-BR": "No Meu Pluggy, com o login da pessoa dona das contas, abra Acesso via API para pegar as chaves e o ID de cada conexão."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "client_id",
+            "label": "Client ID",
+            "secret": true
+          },
+          {
+            "key": "client_secret",
+            "label": "Client Secret",
+            "secret": true
+          },
+          {
+            "key": "item_ids",
+            "label": {
+              "en": "Connection IDs, separated by commas",
+              "pt-BR": "IDs das conexões, separados por vírgula"
+            }
+          }
+        ],
+        "sync_minutes": 360,
+        "provides": [
+          "accounts",
+          "transactions",
+          "bills"
+        ],
+        "complete_feed": true
+      }
+    ]
+  }
+}

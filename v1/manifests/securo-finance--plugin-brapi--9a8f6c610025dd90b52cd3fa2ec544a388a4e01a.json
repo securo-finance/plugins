@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-brapi",
+  "name": {
+    "en": "brapi Brazilian stocks",
+    "pt-BR": "Ações da B3 brapi",
+    "pt-PT": "Ações brasileiras brapi",
+    "es": "Acciones brasileñas brapi",
+    "fr": "Actions brésiliennes brapi",
+    "de": "Brasilianische Aktien brapi",
+    "it": "Azioni brasiliane brapi"
+  },
+  "description": {
+    "en": "Lets your agents look up Brazilian stocks, real estate funds (FIIs), dividends and economic indicators with brapi: quotes, price history and what your holdings paid. Needs a brapi token (free plan available).",
+    "pt-BR": "Deixa seus agentes consultarem ações da B3, FIIs, dividendos e indicadores econômicos com a brapi: cotações, histórico de preços e quanto seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes consultar ações brasileiras, fundos imobiliários (FII), dividendos e indicadores económicos com a brapi: cotações, histórico de preços e quanto os seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
+    "es": "Permite que tus agentes consulten acciones brasileñas, fondos inmobiliarios (FII), dividendos e indicadores económicos con brapi: cotizaciones, historial de precios y lo que pagaron tus activos. Necesita un token de brapi (hay plan gratuito).",
+    "fr": "Permet à vos agents de consulter les actions brésiliennes, les fonds immobiliers (FII), les dividendes et les indicateurs économiques avec brapi : cours, historique des prix et ce que vos titres ont versé. Nécessite un jeton brapi (offre gratuite disponible).",
+    "de": "Lässt deine Agenten mit brapi brasilianische Aktien, Immobilienfonds (FII), Dividenden und Wirtschaftsindikatoren abfragen: Kurse, Kursverlauf und was deine Anlagen ausgeschüttet haben. Benötigt ein brapi-Token (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di consultare azioni brasiliane, fondi immobiliari (FII), dividendi e indicatori economici con brapi: quotazioni, storico dei prezzi e quanto hanno pagato i tuoi titoli. Richiede un token brapi (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-brapi",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "brapi.dev",
+      "purpose": "The brapi MCP server, for Brazilian market data"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "brapi",
+        "name": {
+          "en": "brapi",
+          "pt-BR": "brapi",
+          "pt-PT": "brapi",
+          "es": "brapi",
+          "fr": "brapi",
+          "de": "brapi",
+          "it": "brapi"
+        },
+        "description": {
+          "en": "B3 stocks, FIIs, dividends and indicators",
+          "pt-BR": "Ações da B3, FIIs, dividendos e indicadores",
+          "pt-PT": "Ações da B3, FII, dividendos e indicadores",
+          "es": "Acciones de B3, FII, dividendos e indicadores",
+          "fr": "Actions B3, FII, dividendes et indicateurs",
+          "de": "B3-Aktien, FII, Dividenden und Indikatoren",
+          "it": "Azioni B3, FII, dividendi e indicatori"
+        },
+        "url": "https://brapi.dev/api/mcp/mcp",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "Token",
+              "pt-BR": "Token",
+              "pt-PT": "Token",
+              "es": "Token",
+              "fr": "Jeton",
+              "de": "Token",
+              "it": "Token"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

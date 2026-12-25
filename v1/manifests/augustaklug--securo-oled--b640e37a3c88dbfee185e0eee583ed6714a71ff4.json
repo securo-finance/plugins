@@ -1,0 +1,247 @@
+{
+  "id": "augustaklug/securo-oled",
+  "name": {
+    "en": "OLED black",
+    "pt-BR": "Preto OLED"
+  },
+  "description": {
+    "en": "True-black dark themes for OLED and AMOLED screens: page, cards and menu at #000000, in six accent colors.",
+    "pt-BR": "Temas escuros de preto verdadeiro para telas OLED e AMOLED: página, cartões e menu em #000000, em seis cores de acento."
+  },
+  "version": "0.1.0",
+  "repository": "https://github.com/augustaklug/securo-oled",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.24.0",
+  "contributes": {
+    "themes": [
+      {
+        "key": "oled-mono",
+        "name": {
+          "en": "OLED Mono",
+          "pt-BR": "OLED Mono"
+        },
+        "light": {
+          "primary": "#222222",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#222222"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#E8E8E8",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#B7B7B7",
+          "chart-2": "#F29676",
+          "chart-3": "#35C9C2",
+          "chart-4": "#E492C9",
+          "chart-5": "#98C06D",
+          "chart-6": "#A2A8FC",
+          "chart-7": "#E2A355",
+          "chart-8": "#42C2E6",
+          "chart-9": "#F290A0",
+          "chart-10": "#64C897",
+          "chart-11": "#C89BEA",
+          "chart-12": "#C3B351",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      },
+      {
+        "key": "oled-azul",
+        "name": {
+          "en": "OLED Blue",
+          "pt-BR": "OLED Azul"
+        },
+        "light": {
+          "primary": "#005FA8",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#005FA8"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#7AC3FF",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#7AC3FF",
+          "chart-2": "#F29676",
+          "chart-3": "#35C9C2",
+          "chart-4": "#E492C9",
+          "chart-5": "#98C06D",
+          "chart-6": "#A2A8FC",
+          "chart-7": "#E2A355",
+          "chart-8": "#42C2E6",
+          "chart-9": "#F290A0",
+          "chart-10": "#64C897",
+          "chart-11": "#C89BEA",
+          "chart-12": "#C3B351",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      },
+      {
+        "key": "oled-esmeralda",
+        "name": {
+          "en": "OLED Emerald",
+          "pt-BR": "OLED Esmeralda"
+        },
+        "light": {
+          "primary": "#007441",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#007441"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#68D7A1",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#68D7A1",
+          "chart-2": "#C89BEA",
+          "chart-3": "#C3B351",
+          "chart-4": "#73B6FA",
+          "chart-5": "#F29676",
+          "chart-6": "#35C9C2",
+          "chart-7": "#E492C9",
+          "chart-8": "#98C06D",
+          "chart-9": "#A2A8FC",
+          "chart-10": "#E2A355",
+          "chart-11": "#42C2E6",
+          "chart-12": "#F290A0",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      },
+      {
+        "key": "oled-ambar",
+        "name": {
+          "en": "OLED Amber",
+          "pt-BR": "OLED Âmbar"
+        },
+        "light": {
+          "primary": "#8A4E00",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#8A4E00"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#EEB154",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#EEB154",
+          "chart-2": "#49C1EA",
+          "chart-3": "#F39098",
+          "chart-4": "#5BC99E",
+          "chart-5": "#CE99E5",
+          "chart-6": "#BCB554",
+          "chart-7": "#7CB4FC",
+          "chart-8": "#F0986F",
+          "chart-9": "#31C8C9",
+          "chart-10": "#E791C2",
+          "chart-11": "#90C273",
+          "chart-12": "#A9A6FA",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      },
+      {
+        "key": "oled-violeta",
+        "name": {
+          "en": "OLED Violet",
+          "pt-BR": "OLED Violeta"
+        },
+        "light": {
+          "primary": "#6B46A0",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#6B46A0"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#CBAAFF",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#CBAAFF",
+          "chart-2": "#CFAD4E",
+          "chart-3": "#62BBF5",
+          "chart-4": "#F49383",
+          "chart-5": "#42CAB4",
+          "chart-6": "#DC95D5",
+          "chart-7": "#A7BC61",
+          "chart-8": "#93ADFE",
+          "chart-9": "#E99E5E",
+          "chart-10": "#35C5DB",
+          "chart-11": "#EF90AE",
+          "chart-12": "#76C788",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      },
+      {
+        "key": "oled-rosa",
+        "name": {
+          "en": "OLED Pink",
+          "pt-BR": "OLED Rosa"
+        },
+        "light": {
+          "primary": "#99335A",
+          "primary-foreground": "#FFFFFF",
+          "chart-1": "#99335A"
+        },
+        "dark": {
+          "background": "#000000",
+          "foreground": "#E8E8E8",
+          "card": "#000000",
+          "primary": "#FF99BA",
+          "primary-foreground": "#000000",
+          "muted": "#161616",
+          "muted-foreground": "#A4A4A4",
+          "border": "#2E2E2E",
+          "chart-1": "#FF99BA",
+          "chart-2": "#76C788",
+          "chart-3": "#BD9FF2",
+          "chart-4": "#CFAD4E",
+          "chart-5": "#62BBF5",
+          "chart-6": "#F49383",
+          "chart-7": "#42CAB4",
+          "chart-8": "#DC95D5",
+          "chart-9": "#A7BC61",
+          "chart-10": "#93ADFE",
+          "chart-11": "#E99E5E",
+          "chart-12": "#35C5DB",
+          "chart-muted": "#636363",
+          "chart-income": "#68E099",
+          "chart-expense": "#E8605B"
+        },
+        "radius": 0.5
+      }
+    ]
+  }
+}
