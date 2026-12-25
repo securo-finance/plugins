@@ -81,134 +81,7 @@
       "added_at": "2026-12-03T17:18:46Z",
       "updated_at": "2026-12-03T16:57:06Z",
       "readme": "readmes/augustaklug--securo-editor-themes--028ba246d98b4e588630bb743bada41fd90cf88d.md",
-      "readme_sha256": "e200024791a2a180da94f0b28a0d9d7b386d83e436a7a1a1c7abf6871b4d73dc",
-      "icon": "icons/6044b7cba42c662262707515a83f27982b57fe5305aad5cd2f5b3f9b92f1d94a.png"
-    },
-    {
-      "id": "augustaklug/securo-foco",
-      "repository": "https://github.com/augustaklug/securo-foco",
-      "release": "v0.1.0",
-      "commit": "259b6312aae6e4e3e0084df881db18d05a007653",
-      "manifest": "manifests/augustaklug--securo-foco--259b6312aae6e4e3e0084df881db18d05a007653.json",
-      "manifest_sha256": "f44637e9de18b337b464610639843c94c1698f769e270c387e6c1c5c3f5832c7",
-      "name": "Foco",
-      "description": {
-        "en": "Calm themes with one accent, soft contrast and quiet charts, in light and dark.",
-        "pt-BR": "Temas calmos, com um só acento, contraste suave e gráficos discretos, em claro e escuro."
-      },
-      "version": "0.1.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.24.0",
-      "contributes": {
-        "themes": 5
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "accessibility",
-        "focus",
-        "personal-finance",
-        "securo",
-        "theme"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-03T17:18:46Z",
-      "updated_at": "2026-12-03T16:57:26Z",
-      "readme": "readmes/augustaklug--securo-foco--259b6312aae6e4e3e0084df881db18d05a007653.md",
-      "readme_sha256": "193eece4db40cfc2f455b2f89cce34531e1cca0c1a3c1f32eb02b0846f4cca6a",
-      "icon": "icons/99156ae243a971e1cdf3dca1507186e3c774616a9d9beee190bb845dbe8249a7.png"
-    },
-    {
-      "id": "augustaklug/securo-oled",
-      "repository": "https://github.com/augustaklug/securo-oled",
-      "release": "v0.1.0",
-      "commit": "b640e37a3c88dbfee185e0eee583ed6714a71ff4",
-      "manifest": "manifests/augustaklug--securo-oled--b640e37a3c88dbfee185e0eee583ed6714a71ff4.json",
-      "manifest_sha256": "93ab9377524d7bcf6d115fedefc2f957e77860f78826b9108ee58f806b087a78",
-      "name": {
-        "en": "OLED black",
-        "pt-BR": "Preto OLED"
-      },
-      "description": {
-        "en": "True-black dark themes for OLED and AMOLED screens: page, cards and menu at #000000, in six accent colors.",
-        "pt-BR": "Temas escuros de preto verdadeiro para telas OLED e AMOLED: página, cartões e menu em #000000, em seis cores de acento."
-      },
-      "version": "0.1.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.24.0",
-      "contributes": {
-        "themes": 6
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "amoled",
-        "dark-theme",
-        "oled",
-        "personal-finance",
-        "securo",
-        "theme"
-      ],
-      "stars": 1,
-      "stars_7d": 0,
-      "added_at": "2026-12-03T17:18:46Z",
-      "updated_at": "2026-12-03T16:57:30Z",
-      "readme": "readmes/augustaklug--securo-oled--b640e37a3c88dbfee185e0eee583ed6714a71ff4.md",
-      "readme_sha256": "29959e5f20acbcd74820475432d7a8e72b83cecb7ff7a36158d8e0ebfa7801e0",
-      "icon": "icons/ef01d46a8bc03d446c13ca3e9735e72d91013b397f1700861b1a23e2e5cf2eea.png"
-    },
-    {
-      "id": "ch-johnson/securo-plaid",
-      "repository": "https://github.com/ch-johnson/securo-plaid",
-      "release": "v1.0.1",
-      "commit": "ab47d24cf9d84a721a56ea481bdd1ece5b683397",
-      "manifest": "manifests/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.json",
-      "manifest_sha256": "a356235113d1485175b336b16926ca5c9c24116fa63b1544c675cdc29c4fdc0e",
-      "name": "Plaid",
-      "description": {
-        "en": "Sync US, Canadian, and UK bank accounts, credit cards, student loans, mortgages, and investment holdings through the Plaid API using Hosted Link.",
-        "pt-BR": "Sincronize contas bancárias, cartões de crédito, financiamentos e investimentos via API do Plaid usando Hosted Link."
-      },
-      "version": "1.0.1",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.26.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "bank-sync",
-        "personal-finance",
-        "plaid"
-      ],
-      "stars": 2,
-      "stars_7d": 0,
-      "added_at": "2026-12-09T05:44:55Z",
-      "updated_at": "2026-12-08T22:48:17Z",
-      "readme": "readmes/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.md",
-      "readme_sha256": "b3bc00612393a6c12ae32e888e0123ac8f62ed34d4284dc866dc393a1e25696d",
-      "archive": "archives/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.tar.gz",
-      "archive_sha256": "3eb7e0646ff96175226522f7b354f668fc3de98a721fd3c5c1cea90e2add4fe5"
+      "readme_sha256": "e200024791a2a180da94f0b28a0d9d7b386d83e436a7a1a1c7abf6871b4d73dc"
     },
     {
       "id": "finder42lab/securo-tbank-sync",
@@ -248,137 +121,6 @@
       "readme_sha256": "97d68ef6c9b7554ab4c3d2f6a35a6921ea4500a637f7ec077b3426436a319746",
       "archive": "archives/finder42lab--securo-tbank-sync--fee2c5f995f12f788bb59e3ef0078d10a5d2b7de.tar.gz",
       "archive_sha256": "f226c5d67e408c89a5b9b3f0e9170c01195c0079489a23d3549733ae85e55116"
-    },
-    {
-      "id": "fredson-sumi/securo-ibkr",
-      "repository": "https://github.com/fredson-sumi/securo-ibkr",
-      "release": "v0.4.0",
-      "commit": "221064a48b81f1baae33033735ed9bb497eafeb6",
-      "manifest": "manifests/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.json",
-      "manifest_sha256": "4f98a2ccaf6349fe728b5f1d588d5f2d2a00ae693d04e65f01d1df1a5abf91b0",
-      "name": {
-        "en": "Interactive Brokers",
-        "pt-BR": "Interactive Brokers"
-      },
-      "description": {
-        "en": "Syncs Interactive Brokers as a connected bank through an Activity Flex Query: cash balances, cash activity, positions and trades.",
-        "pt-BR": "Sincroniza a Interactive Brokers como um banco conectado por meio de uma Activity Flex Query: saldos em caixa, movimentações, posições e operações."
-      },
-      "version": "0.4.0",
-      "license": "MIT",
-      "min_securo_version": "0.26.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "ibkr",
-        "interactive-brokers",
-        "securo"
-      ],
-      "stars": 4,
-      "stars_7d": 0,
-      "added_at": "2026-11-16T22:17:36Z",
-      "updated_at": "2026-12-14T00:05:08Z",
-      "readme": "readmes/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.md",
-      "readme_sha256": "7e39e8b2ca24419aa9ec12ae94bb788e7b96f4e281a2bcf7d7f0b2cb4bab4bd1",
-      "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
-      "archive": "archives/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.tar.gz",
-      "archive_sha256": "4deee50e9a6d0440a0b9bdbff18831fcbae8072c0935025ddfaa41dc191251ec"
-    },
-    {
-      "id": "fredson-sumi/securo-ibkr",
-      "repository": "https://github.com/fredson-sumi/securo-ibkr",
-      "release": "v0.3.2",
-      "commit": "6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2",
-      "manifest": "manifests/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.json",
-      "manifest_sha256": "b72939f2d2e23c507ca05855b019051d0b6141caef0b6e9b426673519e33ceae",
-      "name": {
-        "en": "Interactive Brokers",
-        "pt-BR": "Interactive Brokers"
-      },
-      "description": {
-        "en": "Syncs Interactive Brokers as a connected bank through an Activity Flex Query: cash balances, cash activity, positions and trades.",
-        "pt-BR": "Sincroniza a Interactive Brokers como um banco conectado por meio de uma Activity Flex Query: saldos em caixa, movimentações, posições e operações."
-      },
-      "version": "0.3.2",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "ibkr",
-        "interactive-brokers",
-        "securo"
-      ],
-      "stars": 4,
-      "stars_7d": 0,
-      "added_at": "2026-11-16T22:17:36Z",
-      "updated_at": "2026-12-06T00:55:15Z",
-      "readme": "readmes/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.md",
-      "readme_sha256": "787d46101aec670e353948bfb394f6bfdb48f1d55b41444a25ef2428be5d85ef",
-      "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
-      "archive": "archives/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.tar.gz",
-      "archive_sha256": "1c848b81b474f7faec7342dc9487447fa83eea335e0fef84bb9a28492f261f33"
-    },
-    {
-      "id": "fredson-sumi/securo-ibkr",
-      "repository": "https://github.com/fredson-sumi/securo-ibkr",
-      "release": "v0.1.0",
-      "commit": "fbe203c3753da95697d28aabb52e0d3b8d6000c7",
-      "manifest": "manifests/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.json",
-      "manifest_sha256": "3aa37018c564e037b447519a3dbab14e4d205d282ae85fb2442b27065cbc4f12",
-      "name": {
-        "en": "Interactive Brokers",
-        "pt-BR": "Interactive Brokers"
-      },
-      "description": {
-        "en": "Imports cash balances, cash activity, open positions and trades from Interactive Brokers through an Activity Flex Query.",
-        "pt-BR": "Importa saldos em caixa, movimentações, posições abertas e operações da Interactive Brokers por meio de uma Activity Flex Query."
-      },
-      "version": "0.1.0",
-      "license": "MIT",
-      "min_securo_version": "0.19.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt-BR"
-      ],
-      "topics": [
-        "ibkr",
-        "interactive-brokers",
-        "securo"
-      ],
-      "stars": 4,
-      "stars_7d": 0,
-      "added_at": "2026-11-16T22:17:36Z",
-      "updated_at": "2026-11-16T21:15:54Z",
-      "readme": "readmes/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.md",
-      "readme_sha256": "d76efe72b3ae51e50650522843f166ee351be5b5fa0bc8d4db99e17264e9db2d",
-      "archive": "archives/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.tar.gz",
-      "archive_sha256": "7bcf0d6ae244ff8d4f37b4253ab223c3dd2dc377bd1ca1efc8398291093b2e40"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -422,7 +164,6 @@
       "updated_at": "2026-12-19T15:33:16Z",
       "readme": "readmes/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.md",
       "readme_sha256": "b6c51ef4aa7ee2536613bed0ac3ad93d59ac88d0140c0e8c7a25f719537c9961",
-      "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
       "archive": "archives/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.tar.gz",
       "archive_sha256": "0c20a5658e6401e1a5389d2b380a28a7e3f0b0f869aea76fc7c42515decd5682"
     },
@@ -467,7 +208,6 @@
       "updated_at": "2026-12-09T00:12:04Z",
       "readme": "readmes/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.md",
       "readme_sha256": "edde348f9ef29e882a7ef28a30e44a974677eaa7d8f4561a3ed4a4eb9bcba141",
-      "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
       "archive": "archives/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.tar.gz",
       "archive_sha256": "30ded030532e20280cb546b03fd3243e5b04b3e307ad0ded079165656ad3abd1"
     },
@@ -501,42 +241,8 @@
       "updated_at": "2026-12-01T21:38:30Z",
       "readme": "readmes/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.md",
       "readme_sha256": "75fd6521f9dd3b5cdf704db270b53e7b53c143193f19dc64959bad1d952898a8",
-      "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
       "archive": "archives/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.tar.gz",
       "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3"
-    },
-    {
-      "id": "jschaufuss/securo-fixed-costs-report",
-      "repository": "https://github.com/jschaufuss/securo-fixed-costs-report",
-      "release": "v1.0.2",
-      "commit": "fd05403f75c574406211a686a3e0f087d425300b",
-      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.json",
-      "manifest_sha256": "98bf350157d829206ce06f1ed6c320dff5a4fce39f6372b7acbcf6e7101630b0",
-      "name": "Fixed Costs and Subscriptions",
-      "description": "Finds potentially recurring expenses and shows their monthly cost.",
-      "version": "1.0.2",
-      "license": "MIT",
-      "min_securo_version": "0.21.0",
-      "contributes": {
-        "reports": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en"
-      ],
-      "topics": [],
-      "stars": 2,
-      "stars_7d": 0,
-      "added_at": "2026-11-24T00:02:05Z",
-      "updated_at": "2026-11-23T19:22:07Z",
-      "readme": "readmes/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.md",
-      "readme_sha256": "e8f36dac1939311df0693891e65521d895b4286bd38e49fac234a6fae01ecc39",
-      "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
-      "archive": "archives/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.tar.gz",
-      "archive_sha256": "37ebc481ca0488200e9a8a8a879dc4f73aaf024dc341e06edeadaea95ed7593b"
     },
     {
       "id": "jschaufuss/securo-ing-fints",
@@ -573,36 +279,6 @@
       "icon": "icons/6438b812c29504095d81aa72ee48003f7d97721ee7b710130e01dee761d4f4a7.png",
       "archive": "archives/jschaufuss--securo-ing-fints--a17408c5cabe51434e65b66702806016ae570ddd.tar.gz",
       "archive_sha256": "567af69b9838e50ae1b6adb6aadc997161b83b19cf803d3962999b433ff2fd7c"
-    },
-    {
-      "id": "kenny00111/securo-rule-actions",
-      "repository": "https://github.com/kenny00111/securo-rule-actions",
-      "release": "v0.5.1",
-      "commit": "1b1dba32552c6bef14606d3ebe023e496c826c1f",
-      "manifest": "manifests/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.json",
-      "manifest_sha256": "c3e1003ea801070d10e679ce216d4e4eb3ca683033142477d57f0b796bd561d9",
-      "name": "Rule Actions: Transfers & Group Expenses",
-      "description": "Apply rule markers to transfers and Group expenses, including GUI-only named transfer destinations and named Group markers backed by a configured Group ID, as well as advanced routes and dry-run.",
-      "version": "0.5.1",
-      "license": "MIT",
-      "min_securo_version": "0.23.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [],
-      "topics": [],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-11-30T22:34:21Z",
-      "updated_at": "2026-12-01T22:08:13Z",
-      "readme": "readmes/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.md",
-      "readme_sha256": "4bd5fb9d56ae7f62fc3b7fee50d1b05b8e84b56ea7e11acd8490ca1e9879b40c",
-      "archive": "archives/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.tar.gz",
-      "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf"
     },
     {
       "id": "lpetflo/securo-transaction-suggestions",
@@ -646,36 +322,6 @@
       "archive_sha256": "c7ded5c9f8c19a8b44bba2b698e65d1029ad8b3ce0dd1a2ae4fde5bc4e75a685"
     },
     {
-      "id": "luchdom/securo-coinstats",
-      "repository": "https://github.com/luchdom/securo-coinstats",
-      "release": "v0.1.3",
-      "commit": "c7867d50503d46aa82186644690d264e9e3e6fb7",
-      "manifest": "manifests/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.json",
-      "manifest_sha256": "d09f9f5c9821a68547c545fea15cf6815100e57bdcf45a81271dcba225a1ad7e",
-      "name": "CoinStats",
-      "description": "Sync the USD value of a CoinStats portfolio as one asset.",
-      "version": "0.1.3",
-      "license": "UNLICENSED",
-      "min_securo_version": "0.23.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [],
-      "topics": [],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-03T17:18:46Z",
-      "updated_at": "2026-12-03T15:16:07Z",
-      "readme": "readmes/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.md",
-      "readme_sha256": "39c0f26ed993b4881afe17666497515d0c924a2d06e4f0e07df8ee0d21058cdf",
-      "archive": "archives/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.tar.gz",
-      "archive_sha256": "72104d8edfa1018542b45d04dcbabcff5efba9ba0ac400d363df358bad75d74a"
-    },
-    {
       "id": "marceltov/securo-ing-fints",
       "repository": "https://github.com/marceltov/securo-ing-fints",
       "release": "v0.3.0",
@@ -717,127 +363,6 @@
       "archive_sha256": "b5b235529e635185d7bcea518faae50fe88d53d1a049eadb2ead44a4479c7118"
     },
     {
-      "id": "marceltov/securo-ing-fints",
-      "repository": "https://github.com/marceltov/securo-ing-fints",
-      "release": "v0.2.0",
-      "commit": "82874fba0206b9f8f3afa12a5887e4ada297b1f9",
-      "manifest": "manifests/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.json",
-      "manifest_sha256": "440b8f7df642e14391afdde4cbbe15fdb0c04b24357f62d384db70baf3578040",
-      "name": {
-        "en": "ING Germany (FinTS)",
-        "de": "ING Deutschland (FinTS)"
-      },
-      "description": {
-        "en": "Read-only ING Germany sync over FinTS: Girokonto with pending entries, Extra-Konten and Direkt-Depot positions with their buy-in, with readable payees and descriptions.",
-        "de": "Lesender ING-Abruf über FinTS: Girokonto mit vorgemerkten Umsätzen, Extra-Konten und Direkt-Depot-Positionen mit Einstandskurs, mit lesbaren Empfängern und Verwendungszwecken."
-      },
-      "version": "0.2.0",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal"
-      ],
-      "locales": [
-        "de",
-        "en"
-      ],
-      "topics": [
-        "fints",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-11-23T07:52:24Z",
-      "updated_at": "2026-11-24T08:42:34Z",
-      "readme": "readmes/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.md",
-      "readme_sha256": "3c4b0d92bb8c48fcfacad7687941767474096c108e33c13a4cdc3277317b8b77",
-      "archive": "archives/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.tar.gz",
-      "archive_sha256": "341f2fe9ecb2d28b2eaa3f16ee9ddf3ec04e0565c7679d3a2b7fb763decfcdc4"
-    },
-    {
-      "id": "marceltov/securo-trade-republic",
-      "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.3.4",
-      "commit": "44ff601444168ca0696a0d9cfebbebb3c17b8e7b",
-      "manifest": "manifests/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.json",
-      "manifest_sha256": "0084ad0179ccd233600bcfaf143eefa428f963b8cf053cd1068b8a9243b58968",
-      "name": {
-        "en": "Trade Republic",
-        "de": "Trade Republic"
-      },
-      "description": {
-        "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
-        "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
-      },
-      "version": "0.3.4",
-      "license": "MIT",
-      "min_securo_version": "0.23.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal"
-      ],
-      "locales": [
-        "de",
-        "en"
-      ],
-      "topics": [
-        "trade-republic"
-      ],
-      "stars": 1,
-      "stars_7d": 0,
-      "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-12-14T08:18:20Z",
-      "readme": "readmes/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.md",
-      "readme_sha256": "cea430655bec00b41402dd04edfc8a3f2bb5f52e7b1ed6d621be75743791f432",
-      "archive": "archives/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.tar.gz",
-      "archive_sha256": "87bc41f2b105babee44bca6f1dcf0686e467705a91749e63ce3b59b204c1c50c"
-    },
-    {
-      "id": "marceltov/securo-trade-republic",
-      "repository": "https://github.com/marceltov/securo-trade-republic",
-      "release": "v0.2.3",
-      "commit": "f256929e0aa7f7e541ca3bad9b73246b12fb6c12",
-      "manifest": "manifests/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.json",
-      "manifest_sha256": "30d120b4d5ef908f550f1262f9f0303cfc9f168db1a76b0a018b1e6920c4e3a3",
-      "name": {
-        "en": "Trade Republic",
-        "de": "Trade Republic"
-      },
-      "description": {
-        "en": "Read-only Trade Republic sync: cash account with readable transactions (booked and pending) and depot positions. Syncs only when you press Sync.",
-        "de": "Lesender Trade-Republic-Abruf: Verrechnungskonto mit lesbaren Umsätzen (gebucht und vorgemerkt) und Depotpositionen. Ruft nur ab, wenn du auf Synchronisieren drückst."
-      },
-      "version": "0.2.3",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal"
-      ],
-      "locales": [
-        "de",
-        "en"
-      ],
-      "topics": [
-        "trade-republic"
-      ],
-      "stars": 1,
-      "stars_7d": 0,
-      "added_at": "2026-11-20T20:30:31Z",
-      "updated_at": "2026-11-24T07:26:21Z",
-      "readme": "readmes/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.md",
-      "readme_sha256": "3e3b39e82e85bcde7bb7ac1b27def2a0d7acec17ea85ff0f15f4ecfe3b517bc6",
-      "archive": "archives/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.tar.gz",
-      "archive_sha256": "2ffa96bbad1b1d2e7a1db903002591e052cb2135d3e0a57b14d5cdb1d12fe9d6"
-    },
-    {
       "id": "matheushrc/securo-spending-by-weekday",
       "repository": "https://github.com/matheushrc/securo-spending-by-weekday",
       "release": "v0.1.0",
@@ -875,139 +400,6 @@
       "readme_sha256": "638e75cb3e16fd3cbf0645d75882d45c35e92970afc62281d78e2a4e8a6d5542",
       "archive": "archives/matheushrc--securo-spending-by-weekday--5dfe7081b9192f36a9cf03003ea39bae0f7ae0fa.tar.gz",
       "archive_sha256": "258a80e3fbcf9a180671ffe25c2d465e4b0fbebb4cdb2ad43435a4c5554dd338"
-    },
-    {
-      "id": "nunomluz/securo-kraken",
-      "repository": "https://github.com/nunomluz/securo-kraken",
-      "release": "v0.1.1",
-      "commit": "d61bdf3e0955167a404326d5b8d36a44b7e71704",
-      "manifest": "manifests/nunomluz--securo-kraken--d61bdf3e0955167a404326d5b8d36a44b7e71704.json",
-      "manifest_sha256": "9536e8a3fa2100982356d99e087a55ffa727dc29dc3b09e2d938b0fbc6449846",
-      "name": {
-        "en": "Kraken",
-        "pt": "Kraken"
-      },
-      "description": {
-        "en": "Syncs a Kraken spot account as a connected bank, read-only: fiat cash and cash activity, one asset per coin (Earn included) and the trades behind them.",
-        "pt": "Sincroniza uma conta spot da Kraken como banco ligado, só de leitura: saldos em moeda fiat e movimentos, um ativo por moeda (Earn incluído) e as transações que os explicam."
-      },
-      "version": "0.1.1",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en",
-        "pt"
-      ],
-      "topics": [],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-11-24T00:02:05Z",
-      "updated_at": "2026-11-23T15:14:47Z",
-      "readme": "readmes/nunomluz--securo-kraken--d61bdf3e0955167a404326d5b8d36a44b7e71704.md",
-      "readme_sha256": "008588b7b59cc2f22a22473935deabeb165568f5271edea2f736c6caf8c24d96",
-      "icon": "icons/eb7b1cc9f37c507361cc10f262123490a6d839fd59befb694c02cf88b8ddaa9f.png",
-      "archive": "archives/nunomluz--securo-kraken--d61bdf3e0955167a404326d5b8d36a44b7e71704.tar.gz",
-      "archive_sha256": "bfdb45c8aa40e4b6952c64bf4ae103e7e1773db338a038dd7b4ceef7387d94bd"
-    },
-    {
-      "id": "nunomluz/securo-trading212",
-      "repository": "https://github.com/nunomluz/securo-trading212",
-      "release": "v0.1.0",
-      "commit": "ced2ad855ce023001799d36f00db747313993a56",
-      "manifest": "manifests/nunomluz--securo-trading212--ced2ad855ce023001799d36f00db747313993a56.json",
-      "manifest_sha256": "b037838bdcf0d6b3790489503c9ae2b78a90a7a7480019068d402b5f7de7d979",
-      "name": {
-        "en": "Trading 212"
-      },
-      "description": {
-        "en": "Syncs a Trading 212 Invest or Stocks ISA account as a connected bank, read-only: cash, cash activity, dividends, positions and trades."
-      },
-      "version": "0.1.0",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
-      "contributes": {
-        "integrations": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "en"
-      ],
-      "topics": [],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-11-21T19:27:13Z",
-      "updated_at": "2026-11-21T18:27:09Z",
-      "readme": "readmes/nunomluz--securo-trading212--ced2ad855ce023001799d36f00db747313993a56.md",
-      "readme_sha256": "2c19460f70463f3bc919af2e300084c1e96b1f219806165a40433af80fe16c65",
-      "icon": "icons/7c7c9c2f140d9e87e4ee02a1bd355a9d43706e713cadf2f189337d2ce6bfc13f.png",
-      "archive": "archives/nunomluz--securo-trading212--ced2ad855ce023001799d36f00db747313993a56.tar.gz",
-      "archive_sha256": "6f9f17dd37dfeb17ed0dc7543ef8ac693d42cb5adfe1c0746e5de302ed1facba"
-    },
-    {
-      "id": "securo-finance/plugin-alphavantage",
-      "repository": "https://github.com/securo-finance/plugin-alphavantage",
-      "release": "v1.0.0",
-      "commit": "6d0f6827a7a030c8929d918f88350c4dc26714ff",
-      "manifest": "manifests/securo-finance--plugin-alphavantage--6d0f6827a7a030c8929d918f88350c4dc26714ff.json",
-      "manifest_sha256": "c8dd6e27b9c563339a60e2f0aa36bfeb28f1cd142cc5723221e50197eed0712c",
-      "name": {
-        "en": "Alpha Vantage markets and economy",
-        "pt-BR": "Mercado e economia Alpha Vantage",
-        "pt-PT": "Mercados e economia Alpha Vantage",
-        "es": "Mercados y economía Alpha Vantage",
-        "fr": "Marchés et économie Alpha Vantage",
-        "de": "Märkte und Konjunktur Alpha Vantage",
-        "it": "Mercati ed economia Alpha Vantage"
-      },
-      "description": {
-        "en": "Lets your agents look up stocks, fundamentals and economic indicators such as inflation, interest rates and GDP with Alpha Vantage: put your returns next to inflation. Needs a free Alpha Vantage API key (the free plan allows a few dozen requests a day).",
-        "pt-BR": "Deixa seus agentes consultarem ações, fundamentos e indicadores econômicos como inflação, juros e PIB com a Alpha Vantage: comparar seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de consultas por dia).",
-        "pt-PT": "Permite aos seus agentes consultar ações, fundamentais e indicadores económicos como inflação, juros e PIB com a Alpha Vantage: comparar o seu rendimento com a inflação. Precisa de uma chave de API gratuita da Alpha Vantage (o plano gratuito permite algumas dezenas de pedidos por dia).",
-        "es": "Permite que tus agentes consulten acciones, fundamentales e indicadores económicos como inflación, tipos de interés y PIB con Alpha Vantage: comparar tu rentabilidad con la inflación. Necesita una clave de API gratuita de Alpha Vantage (el plan gratuito permite unas decenas de consultas al día).",
-        "fr": "Permet à vos agents de consulter les actions, les fondamentaux et les indicateurs économiques comme l'inflation, les taux d'intérêt et le PIB avec Alpha Vantage : comparer votre rendement à l'inflation. Nécessite une clé API Alpha Vantage gratuite (l'offre gratuite permet quelques dizaines de requêtes par jour).",
-        "de": "Lässt deine Agenten mit Alpha Vantage Aktien, Fundamentaldaten und Wirtschaftsindikatoren wie Inflation, Zinsen und BIP abfragen: deine Rendite neben die Inflation stellen. Benötigt einen kostenlosen Alpha-Vantage-API-Schlüssel (der kostenlose Tarif erlaubt einige Dutzend Abfragen am Tag).",
-        "it": "Permette ai tuoi agenti di consultare azioni, fondamentali e indicatori economici come inflazione, tassi d'interesse e PIL con Alpha Vantage: confrontare il tuo rendimento con l'inflazione. Richiede una chiave API Alpha Vantage gratuita (il piano gratuito consente alcune decine di richieste al giorno)."
-      },
-      "version": "1.0.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T16:06:04Z",
-      "updated_at": "2026-12-05T16:05:30Z",
-      "readme": "readmes/securo-finance--plugin-alphavantage--6d0f6827a7a030c8929d918f88350c4dc26714ff.md",
-      "readme_sha256": "1e9f448c4e5b1e068ad5085065a760f803ac2e31c910e50f0acacdfe48a3b485",
-      "icon": "icons/3d3322fe7278649df606966359b36267032d780ecf76906895dc17c329cbb1a2.png"
     },
     {
       "id": "securo-finance/plugin-apify",
@@ -1062,64 +454,7 @@
       "added_at": "2026-12-05T16:23:44Z",
       "updated_at": "2026-12-05T16:23:24Z",
       "readme": "readmes/securo-finance--plugin-apify--08a98749ba51e98ede3582f0e198fff33d20aae4.md",
-      "readme_sha256": "1d431e1c39996b6c1fb15382231715c94b815511c02ad22185b34973638e8c83",
-      "icon": "icons/bd364b7e13e0f030c3db9840dbf8e4cb46bcff8771da4652dac96431246e0bc9.png"
-    },
-    {
-      "id": "securo-finance/plugin-brapi",
-      "repository": "https://github.com/securo-finance/plugin-brapi",
-      "release": "v1.0.0",
-      "commit": "9a8f6c610025dd90b52cd3fa2ec544a388a4e01a",
-      "manifest": "manifests/securo-finance--plugin-brapi--9a8f6c610025dd90b52cd3fa2ec544a388a4e01a.json",
-      "manifest_sha256": "723a617306a10a488a14d87b00301149d15f0aaaf34cf4f2d41edc257fb6ab77",
-      "name": {
-        "en": "brapi Brazilian stocks",
-        "pt-BR": "Ações da B3 brapi",
-        "pt-PT": "Ações brasileiras brapi",
-        "es": "Acciones brasileñas brapi",
-        "fr": "Actions brésiliennes brapi",
-        "de": "Brasilianische Aktien brapi",
-        "it": "Azioni brasiliane brapi"
-      },
-      "description": {
-        "en": "Lets your agents look up Brazilian stocks, real estate funds (FIIs), dividends and economic indicators with brapi: quotes, price history and what your holdings paid. Needs a brapi token (free plan available).",
-        "pt-BR": "Deixa seus agentes consultarem ações da B3, FIIs, dividendos e indicadores econômicos com a brapi: cotações, histórico de preços e quanto seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
-        "pt-PT": "Permite aos seus agentes consultar ações brasileiras, fundos imobiliários (FII), dividendos e indicadores económicos com a brapi: cotações, histórico de preços e quanto os seus ativos pagaram. Precisa de um token da brapi (há plano gratuito).",
-        "es": "Permite que tus agentes consulten acciones brasileñas, fondos inmobiliarios (FII), dividendos e indicadores económicos con brapi: cotizaciones, historial de precios y lo que pagaron tus activos. Necesita un token de brapi (hay plan gratuito).",
-        "fr": "Permet à vos agents de consulter les actions brésiliennes, les fonds immobiliers (FII), les dividendes et les indicateurs économiques avec brapi : cours, historique des prix et ce que vos titres ont versé. Nécessite un jeton brapi (offre gratuite disponible).",
-        "de": "Lässt deine Agenten mit brapi brasilianische Aktien, Immobilienfonds (FII), Dividenden und Wirtschaftsindikatoren abfragen: Kurse, Kursverlauf und was deine Anlagen ausgeschüttet haben. Benötigt ein brapi-Token (kostenloser Tarif verfügbar).",
-        "it": "Permette ai tuoi agenti di consultare azioni brasiliane, fondi immobiliari (FII), dividendi e indicatori economici con brapi: quotazioni, storico dei prezzi e quanto hanno pagato i tuoi titoli. Richiede un token brapi (piano gratuito disponibile)."
-      },
-      "version": "1.0.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T16:06:04Z",
-      "updated_at": "2026-12-05T16:04:54Z",
-      "readme": "readmes/securo-finance--plugin-brapi--9a8f6c610025dd90b52cd3fa2ec544a388a4e01a.md",
-      "readme_sha256": "9d4e29084da5191331f7371dd3ee1cf1dce99578c5168e9551362ae6be93afea",
-      "icon": "icons/c58fecfdcf8d552100832204efc14fd5cde6e23fab9d5e5f141116fc7250da75.png"
+      "readme_sha256": "1d431e1c39996b6c1fb15382231715c94b815511c02ad22185b34973638e8c83"
     },
     {
       "id": "securo-finance/plugin-coingecko",
@@ -1174,64 +509,7 @@
       "added_at": "2026-12-05T16:06:04Z",
       "updated_at": "2026-12-05T16:05:04Z",
       "readme": "readmes/securo-finance--plugin-coingecko--dbb2d6b275bbd6a6e82a852cf6f9029315115085.md",
-      "readme_sha256": "93503d7c85cce1cbf62745101646e922da9e163a9ecb540485e16d06c65d78bb",
-      "icon": "icons/71abf416d6bd3e0fa9614e1890dc32d40140a2e3ffde76c2cd2657a872d0620d.png"
-    },
-    {
-      "id": "securo-finance/plugin-composio",
-      "repository": "https://github.com/securo-finance/plugin-composio",
-      "release": "v1.0.0",
-      "commit": "caa06ded3c1315a155631b337d91de798127bcfd",
-      "manifest": "manifests/securo-finance--plugin-composio--caa06ded3c1315a155631b337d91de798127bcfd.json",
-      "manifest_sha256": "ab05e928bf92dfa4bfbf8632f94958b7abb87e9f9c73f1a2eb0f13d9c9bcdb53",
-      "name": {
-        "en": "Composio app connections",
-        "pt-BR": "Conexões de apps Composio",
-        "pt-PT": "Ligações de apps Composio",
-        "es": "Conexiones de apps Composio",
-        "fr": "Connexions d'apps Composio",
-        "de": "App-Verbindungen Composio",
-        "it": "Connessioni app Composio"
-      },
-      "description": {
-        "en": "Connects your agents to Gmail, Google Drive, Google Sheets, Calendar and many other apps through Composio: find bills and receipts in your email, log expenses to a spreadsheet, keep statements in Drive. You connect each app once on Composio. Needs a Composio API key (free plan available).",
-        "pt-BR": "Conecta seus agentes ao Gmail, Google Drive, Google Sheets, Agenda e muitos outros apps pelo Composio: achar faturas e recibos no seu e-mail, registrar gastos numa planilha, guardar extratos no Drive. Você conecta cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
-        "pt-PT": "Liga os seus agentes ao Gmail, Google Drive, Google Sheets, Calendário e muitas outras apps através do Composio: encontrar faturas e recibos no seu e-mail, registar despesas numa folha de cálculo, guardar extratos no Drive. Liga cada app uma vez no Composio. Precisa de uma chave de API do Composio (há plano gratuito).",
-        "es": "Conecta tus agentes a Gmail, Google Drive, Google Sheets, Calendar y muchas otras apps mediante Composio: encontrar facturas y recibos en tu correo, anotar gastos en una hoja de cálculo, guardar extractos en Drive. Conectas cada app una vez en Composio. Necesita una clave de API de Composio (hay plan gratuito).",
-        "fr": "Relie vos agents à Gmail, Google Drive, Google Sheets, Agenda et bien d'autres apps via Composio : retrouver factures et reçus dans vos e-mails, noter des dépenses dans un tableur, ranger vos relevés dans Drive. Vous connectez chaque app une fois sur Composio. Nécessite une clé API Composio (offre gratuite disponible).",
-        "de": "Verbindet deine Agenten über Composio mit Gmail, Google Drive, Google Sheets, Kalender und vielen anderen Apps: Rechnungen und Belege in deinen E-Mails finden, Ausgaben in eine Tabelle eintragen, Kontoauszüge in Drive ablegen. Du verbindest jede App einmal bei Composio. Benötigt einen Composio-API-Schlüssel (kostenloser Tarif verfügbar).",
-        "it": "Collega i tuoi agenti a Gmail, Google Drive, Google Sheets, Calendar e molte altre app tramite Composio: trovare fatture e ricevute nella tua email, annotare spese in un foglio di calcolo, archiviare estratti conto su Drive. Colleghi ogni app una volta su Composio. Richiede una chiave API Composio (piano gratuito disponibile)."
-      },
-      "version": "1.0.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T16:23:44Z",
-      "updated_at": "2026-12-05T16:22:56Z",
-      "readme": "readmes/securo-finance--plugin-composio--caa06ded3c1315a155631b337d91de798127bcfd.md",
-      "readme_sha256": "26d551e88010b76553cc287651b35f4a9e4e6c95afa1205357feceb3185e4772",
-      "icon": "icons/aeb745bb54377db6caf9ccca97b86af5ea70b7e9660e1883b337cca4187ac7e0.png"
+      "readme_sha256": "93503d7c85cce1cbf62745101646e922da9e163a9ecb540485e16d06c65d78bb"
     },
     {
       "id": "securo-finance/plugin-exchangerate",
@@ -1286,64 +564,7 @@
       "added_at": "2026-12-05T16:06:04Z",
       "updated_at": "2026-12-05T16:05:12Z",
       "readme": "readmes/securo-finance--plugin-exchangerate--a5de94c6e5020c5fb16fdcbfb86213958a18d98a.md",
-      "readme_sha256": "8b9df1976fcdbfd42d0b71114aaf3752280bb08e877dcb3cfaaab5648f302806",
-      "icon": "icons/c52802ad4b59e5714148d186686b6f64a9a2ab7665777b4038b9644224cd8d97.png"
-    },
-    {
-      "id": "securo-finance/plugin-firecrawl",
-      "repository": "https://github.com/securo-finance/plugin-firecrawl",
-      "release": "v1.0.1",
-      "commit": "ce21897cb7e184aa43ae89ee68d0c815a5ba3dad",
-      "manifest": "manifests/securo-finance--plugin-firecrawl--ce21897cb7e184aa43ae89ee68d0c815a5ba3dad.json",
-      "manifest_sha256": "a616ebf5f931245419ef37e5c2913867f2ba473fd71ea7c3ff8c8af74506d1ba",
-      "name": {
-        "en": "Firecrawl web reader",
-        "pt-BR": "Leitor de páginas Firecrawl",
-        "pt-PT": "Leitor de páginas Firecrawl",
-        "es": "Lector web Firecrawl",
-        "fr": "Lecteur web Firecrawl",
-        "de": "Firecrawl-Webleser",
-        "it": "Lettore web Firecrawl"
-      },
-      "description": {
-        "en": "Lets your agents search the web and read any page with Firecrawl: price pages, plan terms, offers. Needs a Firecrawl API key (free plan available).",
-        "pt-BR": "Deixa seus agentes buscarem na web e lerem qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
-        "pt-PT": "Permite aos seus agentes pesquisar na web e ler qualquer página com o Firecrawl: páginas de preços, condições de planos, ofertas. Precisa de uma chave de API do Firecrawl (há plano gratuito).",
-        "es": "Permite que tus agentes busquen en la web y lean cualquier página con Firecrawl: páginas de precios, condiciones de planes, ofertas. Necesita una clave de API de Firecrawl (hay plan gratuito).",
-        "fr": "Permet à vos agents de chercher sur le web et de lire n'importe quelle page avec Firecrawl : pages de prix, conditions d'offres, promotions. Nécessite une clé API Firecrawl (offre gratuite disponible).",
-        "de": "Lässt deine Agenten mit Firecrawl im Web suchen und jede Seite lesen: Preisseiten, Tarifbedingungen, Angebote. Benötigt einen Firecrawl-API-Schlüssel (kostenloser Tarif verfügbar).",
-        "it": "Permette ai tuoi agenti di cercare sul web e leggere qualsiasi pagina con Firecrawl: pagine di prezzi, condizioni dei piani, offerte. Richiede una chiave API Firecrawl (piano gratuito disponibile)."
-      },
-      "version": "1.0.1",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T15:34:26Z",
-      "updated_at": "2026-12-05T15:37:25Z",
-      "readme": "readmes/securo-finance--plugin-firecrawl--ce21897cb7e184aa43ae89ee68d0c815a5ba3dad.md",
-      "readme_sha256": "199cbda2ac549890dc57d4d948bc409d3879da2f1828d3bd4a286411b4676813",
-      "icon": "icons/50725ced1421a8209ebe34343924c7fb7a80478d7f75320570177509e735ce07.png"
+      "readme_sha256": "8b9df1976fcdbfd42d0b71114aaf3752280bb08e877dcb3cfaaab5648f302806"
     },
     {
       "id": "securo-finance/plugin-linkup",
@@ -1398,64 +619,7 @@
       "added_at": "2026-12-05T15:34:26Z",
       "updated_at": "2026-12-05T15:37:21Z",
       "readme": "readmes/securo-finance--plugin-linkup--29da40c1aa3da98e795dd94364ba6db416335f79.md",
-      "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d",
-      "icon": "icons/629a92ed914de512d3afd358c1d166e827565bdb974f01d0d7a35bddc6ec0df4.png"
-    },
-    {
-      "id": "securo-finance/plugin-neon-themes",
-      "repository": "https://github.com/securo-finance/plugin-neon-themes",
-      "release": "v1.0.1",
-      "commit": "a5bedea2181c908f17052e0773f86a994c6f765f",
-      "manifest": "manifests/securo-finance--plugin-neon-themes--a5bedea2181c908f17052e0773f86a994c6f765f.json",
-      "manifest_sha256": "d377a5483037339b539622fdafc56ed6f3cfe62d65b0807fb37617e7fe04a565",
-      "name": {
-        "en": "Neon themes",
-        "pt-BR": "Temas neon",
-        "pt-PT": "Temas néon",
-        "es": "Temas neón",
-        "fr": "Thèmes néon",
-        "de": "Neon-Themes",
-        "it": "Temi neon"
-      },
-      "description": {
-        "en": "Four bold looks for Securo: Synthwave, Matrix, Amber CRT and Cyberpunk, with neon colors, monospace text and sharp corners.",
-        "pt-BR": "Quatro visuais ousados para o Securo: Synthwave, Matrix, CRT âmbar e Cyberpunk, com cores neon, texto monoespaçado e cantos retos.",
-        "pt-PT": "Quatro visuais ousados para o Securo: Synthwave, Matrix, CRT âmbar e Cyberpunk, com cores néon, texto monoespaçado e cantos retos.",
-        "es": "Cuatro estilos atrevidos para Securo: Synthwave, Matrix, CRT ámbar y Cyberpunk, con colores neón, texto monoespaciado y esquinas rectas.",
-        "fr": "Quatre styles audacieux pour Securo : Synthwave, Matrix, CRT ambre et Cyberpunk, avec des couleurs néon, du texte à chasse fixe et des angles droits.",
-        "de": "Vier kräftige Looks für Securo: Synthwave, Matrix, Bernstein-CRT und Cyberpunk, mit Neonfarben, Monospace-Schrift und eckigen Kanten.",
-        "it": "Quattro stili audaci per Securo: Synthwave, Matrix, CRT ambra e Cyberpunk, con colori neon, testo monospaziato e angoli netti."
-      },
-      "version": "1.0.1",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.19.0",
-      "contributes": {
-        "themes": 4
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "securo",
-        "theme"
-      ],
-      "stars": 4,
-      "stars_7d": 0,
-      "added_at": "2026-11-14T15:35:57Z",
-      "updated_at": "2026-11-19T21:01:48Z",
-      "readme": "readmes/securo-finance--plugin-neon-themes--a5bedea2181c908f17052e0773f86a994c6f765f.md",
-      "readme_sha256": "2bc23ae7ce69834143f0614c5e6fe9ea0b55f42b572da0ab2e88291888ca5609",
-      "icon": "icons/e89ff503b0cd041cc3fc2a2b9f11c124e3b164a3351330b092c0932192b88d5e.png"
+      "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d"
     },
     {
       "id": "securo-finance/plugin-pets",
@@ -1511,8 +675,7 @@
       "added_at": "2026-11-14T14:42:57Z",
       "updated_at": "2026-11-19T21:01:32Z",
       "readme": "readmes/securo-finance--plugin-pets--a4c9fe72776851c3bad3a410fcef7be79d51bcdd.md",
-      "readme_sha256": "1907f953b8dc91920e42fdb0f1a4b8fcb6e0bd02d71589c7be1c053d1f448c65",
-      "icon": "icons/dac09c39419cb0d36503fc6fea3c9a045cad348a1bb568eb63fe14725c7c4a81.png"
+      "readme_sha256": "1907f953b8dc91920e42fdb0f1a4b8fcb6e0bd02d71589c7be1c053d1f448c65"
     },
     {
       "id": "securo-finance/plugin-resend",
@@ -1567,8 +730,7 @@
       "added_at": "2026-12-05T16:23:44Z",
       "updated_at": "2026-12-05T16:23:14Z",
       "readme": "readmes/securo-finance--plugin-resend--416a3f356a4bc0e1d3ea1620d3241f4664d1d660.md",
-      "readme_sha256": "3969c4c47c3406fefc7bf96fa1d44492e60b0f2ba705a7ff5a4602f76d07ee16",
-      "icon": "icons/96b65bbc1f209d47dcb7d9578b238cbadc9bca4051796c016e7e20a18c0f0652.png"
+      "readme_sha256": "3969c4c47c3406fefc7bf96fa1d44492e60b0f2ba705a7ff5a4602f76d07ee16"
     },
     {
       "id": "securo-finance/plugin-streaming",
@@ -1627,118 +789,6 @@
       "icon": "icons/8c4c56048b01302c647f1e7512a559f864ab1ba6ceca935f2a85092060de02a1.png"
     },
     {
-      "id": "securo-finance/plugin-tavily",
-      "repository": "https://github.com/securo-finance/plugin-tavily",
-      "release": "v1.0.1",
-      "commit": "4f0b0f8167ce716dc325c7eddfded7e188122673",
-      "manifest": "manifests/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.json",
-      "manifest_sha256": "16d30e040d75f0eda60a468b26b8ba5a0691fcd38c605edc94177a1bb302eabb",
-      "name": {
-        "en": "Tavily web search",
-        "pt-BR": "Busca na web Tavily",
-        "pt-PT": "Pesquisa na web Tavily",
-        "es": "Búsqueda web Tavily",
-        "fr": "Recherche web Tavily",
-        "de": "Tavily-Websuche",
-        "it": "Ricerca web Tavily"
-      },
-      "description": {
-        "en": "Lets your agents search the web and extract pages with Tavily: compare prices, find cheaper plans, check news about your investments. Needs a Tavily API key (free plan available).",
-        "pt-BR": "Deixa seus agentes buscarem na web e extraírem páginas com o Tavily: comparar preços, achar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
-        "pt-PT": "Permite aos seus agentes pesquisar na web e extrair páginas com o Tavily: comparar preços, encontrar planos mais baratos, ver notícias dos seus investimentos. Precisa de uma chave de API do Tavily (há plano gratuito).",
-        "es": "Permite que tus agentes busquen en la web y extraigan páginas con Tavily: comparar precios, encontrar planes más baratos, ver noticias de tus inversiones. Necesita una clave de API de Tavily (hay plan gratuito).",
-        "fr": "Permet à vos agents de chercher sur le web et d'extraire des pages avec Tavily : comparer des prix, trouver des offres moins chères, suivre l'actualité de vos placements. Nécessite une clé API Tavily (offre gratuite disponible).",
-        "de": "Lässt deine Agenten mit Tavily im Web suchen und Seiten auslesen: Preise vergleichen, günstigere Tarife finden, Nachrichten zu deinen Anlagen verfolgen. Benötigt einen Tavily-API-Schlüssel (kostenloser Tarif verfügbar).",
-        "it": "Permette ai tuoi agenti di cercare sul web ed estrarre pagine con Tavily: confrontare prezzi, trovare piani più economici, seguire le notizie sui tuoi investimenti. Richiede una chiave API Tavily (piano gratuito disponibile)."
-      },
-      "version": "1.0.1",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T15:34:26Z",
-      "updated_at": "2026-12-05T15:37:28Z",
-      "readme": "readmes/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.md",
-      "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4",
-      "icon": "icons/05a8237214f847ae785dcdf39f739bc4bcf5d7eeba91800f93d688432619e2d0.webp"
-    },
-    {
-      "id": "securo-finance/plugin-tickerlayer",
-      "repository": "https://github.com/securo-finance/plugin-tickerlayer",
-      "release": "v1.0.0",
-      "commit": "e0df9e69643b74136c4f1baa0cd38587811a3ddf",
-      "manifest": "manifests/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.json",
-      "manifest_sha256": "c9dffe0b2539c4cc38e5d932706f1b76eb33de7bb245dbced11a4c30abbeb4ad",
-      "name": {
-        "en": "TickerLayer market quotes",
-        "pt-BR": "Cotações TickerLayer",
-        "pt-PT": "Cotações TickerLayer",
-        "es": "Cotizaciones TickerLayer",
-        "fr": "Cotations TickerLayer",
-        "de": "Marktkurse TickerLayer",
-        "it": "Quotazioni TickerLayer"
-      },
-      "description": {
-        "en": "Lets your agents check quotes and history for US and global stocks, ETFs, indices, commodities, bond yields and currencies with TickerLayer: how your foreign holdings are doing. Needs a TickerLayer API key (free plan available).",
-        "pt-BR": "Deixa seus agentes consultarem cotações e histórico de ações dos EUA e do mundo, ETFs, índices, commodities, juros de títulos e moedas com o TickerLayer: como vão seus investimentos no exterior. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
-        "pt-PT": "Permite aos seus agentes consultar cotações e histórico de ações dos EUA e do mundo, ETF, índices, matérias-primas, taxas de obrigações e moedas com o TickerLayer: como vão os seus investimentos no estrangeiro. Precisa de uma chave de API do TickerLayer (há plano gratuito).",
-        "es": "Permite que tus agentes consulten cotizaciones e historial de acciones de EE. UU. y del mundo, ETF, índices, materias primas, rendimientos de bonos y monedas con TickerLayer: cómo van tus inversiones en el exterior. Necesita una clave de API de TickerLayer (hay plan gratuito).",
-        "fr": "Permet à vos agents de consulter les cours et l'historique des actions américaines et mondiales, ETF, indices, matières premières, taux obligataires et devises avec TickerLayer : où en sont vos placements à l'étranger. Nécessite une clé API TickerLayer (offre gratuite disponible).",
-        "de": "Lässt deine Agenten mit TickerLayer Kurse und Verläufe von US- und internationalen Aktien, ETFs, Indizes, Rohstoffen, Anleiherenditen und Währungen abfragen: wie es deinen Auslandsanlagen geht. Benötigt einen TickerLayer-API-Schlüssel (kostenloser Tarif verfügbar).",
-        "it": "Permette ai tuoi agenti di consultare quotazioni e storico di azioni USA e mondiali, ETF, indici, materie prime, rendimenti obbligazionari e valute con TickerLayer: come vanno i tuoi investimenti all'estero. Richiede una chiave API TickerLayer (piano gratuito disponibile)."
-      },
-      "version": "1.0.0",
-      "license": "AGPL-3.0-only",
-      "min_securo_version": "0.25.0",
-      "contributes": {
-        "mcp_servers": 1
-      },
-      "workspaces": [
-        "personal",
-        "business"
-      ],
-      "locales": [
-        "de",
-        "en",
-        "es",
-        "fr",
-        "it",
-        "pt-BR",
-        "pt-PT"
-      ],
-      "topics": [
-        "mcp",
-        "securo"
-      ],
-      "stars": 0,
-      "stars_7d": 0,
-      "added_at": "2026-12-05T16:06:04Z",
-      "updated_at": "2026-12-05T16:05:21Z",
-      "readme": "readmes/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.md",
-      "readme_sha256": "bf7766d5b4dd4c7f00a95d493193dedef7b755958084ea81c31256c90bad9765",
-      "icon": "icons/f64bf3d826d37e558d61bedd405bb936517714a79d6196c0dce15750333b95ac.png"
-    },
-    {
       "id": "securo-finance/plugin-zapier",
       "repository": "https://github.com/securo-finance/plugin-zapier",
       "release": "v1.0.0",
@@ -1795,21 +845,23 @@
       "icon": "icons/7aaf46aa3725d01d0aae0c90c804f3737509f46dfe6822310829dd09031600b5.png"
     },
     {
-      "id": "waterlilith0/securo-generic-fints",
-      "repository": "https://github.com/waterlilith0/securo-generic-fints",
-      "release": "1.0.0",
-      "commit": "a85a648c93f757652567ac9af977e262f2dd287b",
-      "manifest": "manifests/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.json",
-      "manifest_sha256": "c302a076b737fcdfe14cf051b543edd96de150c14f3b16e0fca4b398e07e754c",
+      "id": "wagnermontanini/securo-cartao-mais",
+      "repository": "https://github.com/wagnermontanini/securo-cartao-mais",
+      "release": "v0.2.0",
+      "commit": "78f36b24206276c4ebcb56a5504ec5320832d7e1",
+      "manifest": "manifests/wagnermontanini--securo-cartao-mais--78f36b24206276c4ebcb56a5504ec5320832d7e1.json",
+      "manifest_sha256": "8c7ac5f02a0bf496e84a89c6b14a2ca498454c3c0ae2cf914707887c2e456164",
       "name": {
-        "en": "German FinTS"
+        "en": "Cartão Mais (PDF statement)",
+        "pt-BR": "Cartão Mais (fatura em PDF)"
       },
       "description": {
-        "en": "Read-only sync of accounts and transactions from supported German FinTS banks."
+        "en": "Imports the PDF statement of the Brazilian Cartão Mais (Credsystem): purchases, installments, payments and bills. The file is read inside Securo.",
+        "pt-BR": "Importa a fatura em PDF do Cartão Mais (Credsystem): compras, parcelas, pagamentos e faturas. O arquivo é lido dentro do Securo."
       },
-      "version": "1.0.0",
-      "license": "MIT",
-      "min_securo_version": "0.20.0",
+      "version": "0.2.0",
+      "license": "AGPL-3.0-only",
+      "min_securo_version": "0.28.0",
       "contributes": {
         "integrations": 1
       },
@@ -1817,17 +869,18 @@
         "personal"
       ],
       "locales": [
-        "en"
+        "en",
+        "pt-BR"
       ],
       "topics": [],
-      "stars": 1,
+      "stars": 0,
       "stars_7d": 0,
-      "added_at": "2026-11-26T16:53:43Z",
-      "updated_at": "2026-11-26T10:52:36Z",
-      "readme": "readmes/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.md",
-      "readme_sha256": "f7977c756f6078013d051cef42b7f182057b1880303314471fa3f3e67e236e49",
-      "archive": "archives/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.tar.gz",
-      "archive_sha256": "a0ff17cf94e328d05e2d1ae2398d1278737ded16d74ec2f7a110c00b80d19f56"
+      "added_at": "2026-12-25T10:30:06Z",
+      "updated_at": "2026-12-25T04:55:18Z",
+      "readme": "readmes/wagnermontanini--securo-cartao-mais--78f36b24206276c4ebcb56a5504ec5320832d7e1.md",
+      "readme_sha256": "a0e0e03fefd4836afe116a80b023c81020e4410c076a8323fce54cc5e4042a51",
+      "archive": "archives/wagnermontanini--securo-cartao-mais--78f36b24206276c4ebcb56a5504ec5320832d7e1.tar.gz",
+      "archive_sha256": "0d40d7d6f74ddd5f6633a17483bb8d8a1b0cb3ba38f7f903e3ab08b97029424c"
     }
   ]
 }

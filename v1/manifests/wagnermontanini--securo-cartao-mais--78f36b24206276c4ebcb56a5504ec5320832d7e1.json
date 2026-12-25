@@ -1,0 +1,85 @@
+{
+  "id": "wagnermontanini/securo-cartao-mais",
+  "name": {
+    "en": "Cartão Mais (PDF statement)",
+    "pt-BR": "Cartão Mais (fatura em PDF)"
+  },
+  "description": {
+    "en": "Imports the PDF statement of the Brazilian Cartão Mais (Credsystem): purchases, installments, payments and bills. The file is read inside Securo.",
+    "pt-BR": "Importa a fatura em PDF do Cartão Mais (Credsystem): compras, parcelas, pagamentos e faturas. O arquivo é lido dentro do Securo."
+  },
+  "version": "0.2.0",
+  "repository": "https://github.com/wagnermontanini/securo-cartao-mais",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.28.0",
+  "workspaces": [
+    "personal"
+  ],
+  "runtime": {
+    "entrypoint": "cartao_mais:plugin",
+    "lockfile": "requirements.txt"
+  },
+  "contributes": {
+    "integrations": [
+      {
+        "key": "cartao-mais",
+        "name": {
+          "en": "Cartão Mais (PDF statement)",
+          "pt-BR": "Cartão Mais (fatura em PDF)"
+        },
+        "description": {
+          "en": "Send the original PDF from the e-mail, not a printed copy. For a new statement, edit this connection and choose the new file; earlier ones are kept.",
+          "pt-BR": "Envie o PDF original do e-mail, não uma cópia impressa. Para uma fatura nova, edite esta conexão e escolha o novo arquivo; as anteriores continuam."
+        },
+        "auth": "credentials",
+        "fields": [
+          {
+            "key": "fatura",
+            "label": {
+              "en": "Statement (PDF)",
+              "pt-BR": "Fatura (PDF)"
+            },
+            "type": "file",
+            "accept": [
+              ".pdf"
+            ],
+            "max_kb": 2048
+          },
+          {
+            "key": "senha",
+            "label": {
+              "en": "PDF password",
+              "pt-BR": "Senha do PDF"
+            },
+            "secret": true,
+            "required": false
+          },
+          {
+            "key": "disponivel",
+            "label": {
+              "en": "Available limit shown in the app today (optional)",
+              "pt-BR": "Limite disponível hoje no app (opcional)"
+            },
+            "required": false
+          }
+        ],
+        "sync_minutes": 360,
+        "provides": [
+          "accounts",
+          "transactions",
+          "bills"
+        ],
+        "complete_feed": true
+      }
+    ]
+  },
+  "api_scopes": [
+    {
+      "scope": "transactions:read",
+      "purpose": {
+        "en": "Find the payment of this card among the bank transactions",
+        "pt-BR": "Achar o pagamento deste cartão entre os lançamentos dos bancos"
+      }
+    }
+  ]
+}
