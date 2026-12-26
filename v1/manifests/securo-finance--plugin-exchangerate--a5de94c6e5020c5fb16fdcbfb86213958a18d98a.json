@@ -1,0 +1,57 @@
+{
+  "id": "securo-finance/plugin-exchangerate",
+  "name": {
+    "en": "ExchangeRate.dev currency rates",
+    "pt-BR": "Câmbio ExchangeRate.dev",
+    "pt-PT": "Câmbio ExchangeRate.dev",
+    "es": "Tipos de cambio ExchangeRate.dev",
+    "fr": "Taux de change ExchangeRate.dev",
+    "de": "Wechselkurse ExchangeRate.dev",
+    "it": "Tassi di cambio ExchangeRate.dev"
+  },
+  "description": {
+    "en": "Lets your agents convert between currencies and look up exchange rates, today's or past ones, with ExchangeRate.dev: what a trip abroad cost in your currency, or how a rate moved. Indicative rates. No account or key needed.",
+    "pt-BR": "Deixa seus agentes converterem moedas e consultarem cotações de câmbio, de hoje ou passadas, com o ExchangeRate.dev: quanto uma viagem custou na sua moeda ou como o câmbio variou. Cotações indicativas. Não precisa de conta nem de chave.",
+    "pt-PT": "Permite aos seus agentes converter moedas e consultar taxas de câmbio, de hoje ou passadas, com o ExchangeRate.dev: quanto uma viagem custou na sua moeda ou como o câmbio variou. Taxas indicativas. Não precisa de conta nem de chave.",
+    "es": "Permite que tus agentes conviertan monedas y consulten tipos de cambio, de hoy o pasados, con ExchangeRate.dev: cuánto costó un viaje en tu moneda o cómo varió el cambio. Tipos indicativos. No necesita cuenta ni clave.",
+    "fr": "Permet à vos agents de convertir des devises et de consulter les taux de change, du jour ou passés, avec ExchangeRate.dev : ce qu'un voyage a coûté dans votre devise ou l'évolution d'un taux. Taux indicatifs. Sans compte ni clé.",
+    "de": "Lässt deine Agenten mit ExchangeRate.dev Währungen umrechnen und aktuelle oder frühere Wechselkurse abfragen: was eine Reise in deiner Währung gekostet hat oder wie sich ein Kurs entwickelt hat. Indikative Kurse. Kein Konto und kein Schlüssel nötig.",
+    "it": "Permette ai tuoi agenti di convertire valute e consultare tassi di cambio, di oggi o passati, con ExchangeRate.dev: quanto è costato un viaggio nella tua valuta o come è variato un cambio. Tassi indicativi. Non servono account né chiave."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-exchangerate",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "api.exchangerate.dev",
+      "purpose": "The ExchangeRate.dev MCP server, for exchange rates"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "exchangerate",
+        "name": {
+          "en": "ExchangeRate.dev",
+          "pt-BR": "ExchangeRate.dev",
+          "pt-PT": "ExchangeRate.dev",
+          "es": "ExchangeRate.dev",
+          "fr": "ExchangeRate.dev",
+          "de": "ExchangeRate.dev",
+          "it": "ExchangeRate.dev"
+        },
+        "description": {
+          "en": "Currency conversion and exchange rates",
+          "pt-BR": "Conversão de moedas e câmbio",
+          "pt-PT": "Conversão de moedas e câmbio",
+          "es": "Conversión de monedas y tipos de cambio",
+          "fr": "Conversion de devises et taux de change",
+          "de": "Währungsumrechnung und Wechselkurse",
+          "it": "Conversione di valute e tassi di cambio"
+        },
+        "url": "https://api.exchangerate.dev/v1/mcp/"
+      }
+    ]
+  }
+}

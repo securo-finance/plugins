@@ -1,0 +1,75 @@
+{
+  "id": "securo-finance/plugin-zapier",
+  "name": {
+    "en": "Zapier app actions",
+    "pt-BR": "Ações em apps Zapier",
+    "pt-PT": "Ações em apps Zapier",
+    "es": "Acciones en apps Zapier",
+    "fr": "Actions d'apps Zapier",
+    "de": "App-Aktionen Zapier",
+    "it": "Azioni su app Zapier"
+  },
+  "description": {
+    "en": "Lets your agents act in the apps you pick on Zapier, such as Gmail, Google Sheets, Google Drive and Calendar: find bills in your email, add a row to your budget sheet, set a reminder for a due date. You choose the apps and actions on Zapier. Needs a Zapier connection token (free plan available).",
+    "pt-BR": "Deixa seus agentes agirem nos apps que você escolher no Zapier, como Gmail, Google Sheets, Google Drive e Agenda: achar faturas no seu e-mail, adicionar uma linha na planilha do orçamento, criar um lembrete de vencimento. Você escolhe os apps e as ações no Zapier. Precisa de um token de conexão do Zapier (há plano gratuito).",
+    "pt-PT": "Permite aos seus agentes agir nas apps que escolher no Zapier, como Gmail, Google Sheets, Google Drive e Calendário: encontrar faturas no seu e-mail, acrescentar uma linha à folha do orçamento, criar um lembrete de vencimento. Escolhe as apps e as ações no Zapier. Precisa de um token de ligação do Zapier (há plano gratuito).",
+    "es": "Permite que tus agentes actúen en las apps que elijas en Zapier, como Gmail, Google Sheets, Google Drive y Calendar: encontrar facturas en tu correo, añadir una fila a tu hoja de presupuesto, crear un recordatorio de vencimiento. Eliges las apps y las acciones en Zapier. Necesita un token de conexión de Zapier (hay plan gratuito).",
+    "fr": "Permet à vos agents d'agir dans les apps que vous choisissez sur Zapier, comme Gmail, Google Sheets, Google Drive et Agenda : retrouver des factures dans vos e-mails, ajouter une ligne à votre tableau de budget, créer un rappel d'échéance. Vous choisissez les apps et les actions sur Zapier. Nécessite un jeton de connexion Zapier (offre gratuite disponible).",
+    "de": "Lässt deine Agenten in den Apps handeln, die du bei Zapier auswählst, etwa Gmail, Google Sheets, Google Drive und Kalender: Rechnungen in deinen E-Mails finden, eine Zeile in deine Budgettabelle eintragen, eine Erinnerung für eine Fälligkeit anlegen. Apps und Aktionen wählst du bei Zapier. Benötigt ein Zapier-Verbindungstoken (kostenloser Tarif verfügbar).",
+    "it": "Permette ai tuoi agenti di agire nelle app che scegli su Zapier, come Gmail, Google Sheets, Google Drive e Calendar: trovare fatture nella tua email, aggiungere una riga al foglio del budget, creare un promemoria di scadenza. Scegli app e azioni su Zapier. Richiede un token di connessione Zapier (piano gratuito disponibile)."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-zapier",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.zapier.com",
+      "purpose": "The Zapier MCP server, for the apps and actions you set up there"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "zapier",
+        "name": {
+          "en": "Zapier",
+          "pt-BR": "Zapier",
+          "pt-PT": "Zapier",
+          "es": "Zapier",
+          "fr": "Zapier",
+          "de": "Zapier",
+          "it": "Zapier"
+        },
+        "description": {
+          "en": "Actions in Gmail, Sheets, Drive and other apps",
+          "pt-BR": "Ações no Gmail, Sheets, Drive e outros apps",
+          "pt-PT": "Ações no Gmail, Sheets, Drive e outras apps",
+          "es": "Acciones en Gmail, Sheets, Drive y otras apps",
+          "fr": "Actions dans Gmail, Sheets, Drive et autres apps",
+          "de": "Aktionen in Gmail, Sheets, Drive und weiteren Apps",
+          "it": "Azioni in Gmail, Sheets, Drive e altre app"
+        },
+        "url": "https://mcp.zapier.com/api/v1/connect",
+        "headers": {
+          "Authorization": "Bearer {{api_key}}"
+        },
+        "fields": [
+          {
+            "key": "api_key",
+            "label": {
+              "en": "Connection token",
+              "pt-BR": "Token de conexão",
+              "pt-PT": "Token de ligação",
+              "es": "Token de conexión",
+              "fr": "Jeton de connexion",
+              "de": "Verbindungstoken",
+              "it": "Token di connessione"
+            },
+            "secret": true
+          }
+        ]
+      }
+    ]
+  }
+}

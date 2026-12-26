@@ -1,0 +1,57 @@
+{
+  "id": "securo-finance/plugin-coingecko",
+  "name": {
+    "en": "CoinGecko crypto prices",
+    "pt-BR": "Preços de cripto CoinGecko",
+    "pt-PT": "Preços de cripto CoinGecko",
+    "es": "Precios cripto CoinGecko",
+    "fr": "Cours crypto CoinGecko",
+    "de": "Kryptokurse CoinGecko",
+    "it": "Prezzi cripto CoinGecko"
+  },
+  "description": {
+    "en": "Lets your agents check cryptocurrency prices, market data and history with CoinGecko, in any currency: what your coins are worth today, or how they moved this year. No account or key needed.",
+    "pt-BR": "Deixa seus agentes consultarem preços, dados de mercado e histórico de criptomoedas com a CoinGecko, em qualquer moeda: quanto valem suas moedas hoje ou como variaram no ano. Não precisa de conta nem de chave.",
+    "pt-PT": "Permite aos seus agentes consultar preços, dados de mercado e histórico de criptomoedas com a CoinGecko, em qualquer moeda: quanto valem as suas moedas hoje ou como variaram no ano. Não precisa de conta nem de chave.",
+    "es": "Permite que tus agentes consulten precios, datos de mercado e historial de criptomonedas con CoinGecko, en cualquier moneda: cuánto valen tus monedas hoy o cómo variaron este año. No necesita cuenta ni clave.",
+    "fr": "Permet à vos agents de consulter les cours, les données de marché et l'historique des cryptomonnaies avec CoinGecko, dans n'importe quelle devise : ce que valent vos jetons aujourd'hui ou leur évolution cette année. Sans compte ni clé.",
+    "de": "Lässt deine Agenten mit CoinGecko Kryptokurse, Marktdaten und Verläufe in jeder Währung abfragen: was deine Coins heute wert sind oder wie sie sich dieses Jahr entwickelt haben. Kein Konto und kein Schlüssel nötig.",
+    "it": "Permette ai tuoi agenti di consultare prezzi, dati di mercato e storico delle criptovalute con CoinGecko, in qualsiasi valuta: quanto valgono oggi le tue monete o come sono andate quest'anno. Non servono account né chiave."
+  },
+  "version": "1.0.0",
+  "repository": "https://github.com/securo-finance/plugin-coingecko",
+  "license": "AGPL-3.0-only",
+  "min_securo_version": "0.25.0",
+  "network": [
+    {
+      "host": "mcp.api.coingecko.com",
+      "purpose": "CoinGecko's public MCP server, for crypto prices"
+    }
+  ],
+  "contributes": {
+    "mcp_servers": [
+      {
+        "key": "coingecko",
+        "name": {
+          "en": "CoinGecko",
+          "pt-BR": "CoinGecko",
+          "pt-PT": "CoinGecko",
+          "es": "CoinGecko",
+          "fr": "CoinGecko",
+          "de": "CoinGecko",
+          "it": "CoinGecko"
+        },
+        "description": {
+          "en": "Crypto prices and market data",
+          "pt-BR": "Preços e dados de mercado de cripto",
+          "pt-PT": "Preços e dados de mercado de cripto",
+          "es": "Precios y datos de mercado cripto",
+          "fr": "Cours et données de marché crypto",
+          "de": "Kryptokurse und Marktdaten",
+          "it": "Prezzi e dati di mercato cripto"
+        },
+        "url": "https://mcp.api.coingecko.com/mcp"
+      }
+    ]
+  }
+}
