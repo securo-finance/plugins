@@ -494,13 +494,19 @@
     {
       "id": "jschaufuss/securo-fixed-costs-report",
       "repository": "https://github.com/jschaufuss/securo-fixed-costs-report",
-      "release": "v1.1.1",
-      "commit": "5fedabda9c5856369f4bd39e09bbebc6d58e5501",
-      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.json",
-      "manifest_sha256": "3f10e5726c6d82d6c51f1e9e9ff5569321193f74949af977083b879f3332ddc8",
-      "name": "Fixed Costs and Subscriptions",
-      "description": "Finds potentially recurring expenses and shows their monthly cost.",
-      "version": "1.1.1",
+      "release": "v1.2.0",
+      "commit": "33aa241a3a710235040537d1bfacec191e731de2",
+      "manifest": "manifests/jschaufuss--securo-fixed-costs-report--33aa241a3a710235040537d1bfacec191e731de2.json",
+      "manifest_sha256": "edf12b71119cc2b32d253232005464b47b6b28e6a4c9005875dd7a1099c58fdc",
+      "name": {
+        "en": "Fixed Costs and Subscriptions",
+        "de": "Fixkosten und Abos"
+      },
+      "description": {
+        "en": "Finds potentially recurring expenses and shows their monthly cost.",
+        "de": "Findet möglicherweise wiederkehrende Ausgaben und zeigt ihre monatlichen Kosten."
+      },
+      "version": "1.2.0",
       "license": "MIT",
       "min_securo_version": "0.22.0",
       "contributes": {
@@ -512,20 +518,21 @@
         "business"
       ],
       "locales": [
+        "de",
         "en"
       ],
       "topics": [],
       "stars": 2,
       "stars_7d": 0,
       "added_at": "2026-11-24T00:02:05Z",
-      "updated_at": "2026-12-01T21:38:30Z",
-      "readme": "readmes/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.md",
+      "updated_at": "2026-12-29T19:54:58Z",
+      "readme": "readmes/jschaufuss--securo-fixed-costs-report--33aa241a3a710235040537d1bfacec191e731de2.md",
       "readme_sha256": "75fd6521f9dd3b5cdf704db270b53e7b53c143193f19dc64959bad1d952898a8",
       "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
-      "archive": "archives/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.tar.gz",
-      "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3",
+      "archive": "archives/jschaufuss--securo-fixed-costs-report--33aa241a3a710235040537d1bfacec191e731de2.tar.gz",
+      "archive_sha256": "77c3c148ef51c42ea6c25a2c2e2060e010b66a1ddfe1297a5bdcb71a8bb78695",
       "release_notes": "release-notes/jschaufuss--securo-fixed-costs-report.json",
-      "release_notes_sha256": "3439a5d3db29d8003af3e777900633788efcedb3e7849ca49a200c4ece3b1bb0"
+      "release_notes_sha256": "0447cc35598958b418225d943e748e663defbe8bdfe78ddd6308080ed07a4c9c"
     },
     {
       "id": "jschaufuss/securo-fixed-costs-report",
@@ -560,7 +567,7 @@
       "archive": "archives/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.tar.gz",
       "archive_sha256": "37ebc481ca0488200e9a8a8a879dc4f73aaf024dc341e06edeadaea95ed7593b",
       "release_notes": "release-notes/jschaufuss--securo-fixed-costs-report.json",
-      "release_notes_sha256": "3439a5d3db29d8003af3e777900633788efcedb3e7849ca49a200c4ece3b1bb0"
+      "release_notes_sha256": "0447cc35598958b418225d943e748e663defbe8bdfe78ddd6308080ed07a4c9c"
     },
     {
       "id": "jschaufuss/securo-ing-fints",
@@ -824,7 +831,7 @@
       "topics": [
         "trade-republic"
       ],
-      "stars": 1,
+      "stars": 2,
       "stars_7d": 0,
       "added_at": "2026-12-25T18:43:09Z",
       "updated_at": "2026-12-14T08:18:20Z",
@@ -866,7 +873,7 @@
       "topics": [
         "trade-republic"
       ],
-      "stars": 1,
+      "stars": 2,
       "stars_7d": 0,
       "added_at": "2026-12-25T18:43:09Z",
       "updated_at": "2026-11-24T07:26:21Z",
