@@ -1,0 +1,8 @@
+[
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-12-05T16:23:14Z",
+  "notes": "First release: the resend MCP server for Securo's agents (Securo 0.25 or later)."
+ }
+]

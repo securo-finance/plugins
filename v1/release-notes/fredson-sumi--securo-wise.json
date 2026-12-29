@@ -1,0 +1,38 @@
+[
+ {
+  "version": "0.5.0",
+  "release": "v0.5.0",
+  "published_at": "2026-12-19T15:33:16Z",
+  "notes": "**Needs Securo 0.26.0 or later.**\n\n- **A deposit paid in another currency no longer stops the sync.** When you add money to a balance and pay in another currency from a bank outside Wise (say 100 EUR, paid with BRL), 0.4.0 stopped the whole sync. Now it comes in as one credit for what reached the balance. The amount you paid from outside is kept in the transaction's details and moves no balance (#5, #6).\n- **A send paid from outside Wise no longer comes out of your balance.** If you pay for a send by Pix or bank transfer from another bank, it still shows its full cost and recipient. A credit such as `Wise: added by pix`, filed under Transfers, puts back the part Wise didn't take from your balance, so the balance moves only by what it paid. If that bank is in Securo too, the credit can be paired with the money leaving it, and the spending counts once (#7, #8).\n- **Such a send no longer stops the sync when you have no balance in its currency.** When every payment came from outside Wise, it's left out, since it never touched a Wise balance.\n- **Sends that can't be checked are flagged.** If part of a send came from outside Wise and the payments Wise lists don't add up to it, it comes in as a 0 row under Needs review, tagged `#wise-needs-review`. Check it in Wise before adding anything by hand. A send paid only from your balance always keeps its full debit.\n- **The first sync makes more requests.** Checking how a send was paid takes one more request to Wise per send, so a long history may take a few more syncs to read in full. Answers are remembered. If Wise hides the details or doesn't answer, the send stays a normal debit, and later syncs check it again.\n\nThanks to @felipebsouza, who reported both problems, fixed them (#6, #8) and checked the fixes against a real account. 🙏"
+ },
+ {
+  "version": "0.4.0",
+  "release": "v0.4.0",
+  "published_at": "2026-12-16T00:53:51Z",
+  "notes": "**Needs Securo 0.26.0 or later.**\n\n- **A card payment paid from several balances no longer stops the sync.** When Wise pays one card payment from two or more balances (say part USD, part NZD), it doesn't say how much came from each, and 0.3.0 stopped the whole sync on it. Now the rest of the activity syncs, and that payment comes in as a 0 row on one of those balances, with the merchant as its description (#3).\n- **That row tells you what to do.** Its notes say which balances Wise used and ask you to add each part by hand on its Wise balance. While the payment is pending they say to wait until Wise completes it, a refund says the money went back, and a cancelled payment says there's nothing to add. Your own transactions aren't touched by later syncs, so adding the parts doesn't create duplicates.\n- **A new Needs review category.** The notes carry the tag `#wise-needs-review`, and a new rule files rows with that tag under Needs review (Revisar in Portuguese), so they stand out. You can also find them by filtering on the tag."
+ },
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-12-13T23:25:23Z",
+  "notes": "**Needs Securo 0.26.0 or later.**\n\n- **Dates follow your workspace's timezone.** Securo 0.26.0 tells plugins the workspace's timezone, and each Wise activity is now dated by the day it happened there instead of the UTC day. A card payment at 22:30 in São Paulo (01:30 UTC the next day) now lands on the day it was made. Without a timezone from Securo, or with one the server doesn't know, dates stay in UTC.\n- **Already-synced transactions keep their dates.** Securo doesn't change the date of a transaction it already has, so activity synced by an earlier version keeps its UTC day. Only new activity gets your workspace's day, and the same goes for changing the workspace's timezone later."
+ },
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-12-09T00:12:04Z",
+  "notes": "**Needs Securo 0.20.0 or later.**\n\n- **Closed currencies sync again.** Closing a currency in Wise only hides its balance, and its old activity stays in the feed. The plugin now reads hidden balances too, so that activity no longer stops the sync with \"the profile has no ... balance\". A closed currency shows up as its own account at 0. ([#1](https://github.com/fredson-sumi/securo-wise/issues/1))\n- **Auto conversions record both sides.** An `AUTO_CONVERSION` now becomes a debit on the balance the money left and a credit on the one it reached, like any other conversion. Before, only the debit was recorded. Already-synced debits keep their ids, so nothing duplicates.\n- **A clearer message for card payments paid from several balances.** When a balance is short, Wise can fund a card payment from more than one balance, and the activity feed then gives only the currencies, not how much came from each. The sync still stops on such a payment, but now says which payment it is (date, amount and currencies) instead of reporting an unknown amount format."
+ },
+ {
+  "version": "0.1.1",
+  "release": "v0.1.1",
+  "published_at": "2026-12-06T01:42:01Z",
+  "notes": "**Needs Securo 0.20.0 or later.**\n\nA documentation release: the plugin's code is the same as 0.1.0.\n\n- **Setup screenshots.** The README shows each step of creating a read-only token on Wise.\n- **See how it looks.** A new **Sample** section shows a Wise sandbox account synced into Securo: the dashboard, the accounts under the Wise connection, and the transactions."
+ },
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-11-18T23:19:34Z",
+  "notes": "**Needs Securo 0.20.0 or later**, the first release with provider plugins.\n\nThe first release: Wise synced into Securo with a **read-only API token**. It can't send or move money.\n\n- **Connected like a bank.** Connect it from **+ Connect Bank**; it shows under **Bank Connections**, and its accounts and transactions carry the synced badge.\n- **Every profile, every balance.** One token reads your personal and business profiles. Each currency balance and each Jar becomes an account with Wise's balance.\n- **All your activity.** Card payments, transfers sent and received, money added and Wise's fees, each on the balance it moved, for the amount that left or reached it (fees included). On a real account, the transactions add up to Wise's balances exactly.\n- **Conversions and Jar moves are transfers.** Each is a debit on one balance and a credit on the other, filed under Securo's **Transfers** category by a rule the plugin ships, so they don't count as spending or income.\n- **Your whole history.** The first sync reads it all, continuing over a few syncs if it's long. Later syncs re-read the last 30 days, so pending payments are updated once Wise completes them, and drop to 0 if Wise cancels them.\n- **Logo and icon in the package.** Securo serves the Wise logo itself; nothing is loaded from another site.\n\n**Who can use it:** Wise lets you create an API token only from a business account, and that token also reads your personal profile. The README lists the routes into Securo for personal-only accounts.\n\n**Not available to a token:** balance statements outside the US, Canada, Australia, New Zealand, Singapore and Malaysia, and card details such as the merchant's category, location or the original foreign amount.\n\nSee the README for setup, and DESIGN.md for how Wise's activity maps onto Securo."
+ }
+]

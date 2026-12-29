@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-12-06T01:28:40Z",
+  "notes": "First release: a heatmap of spending by weekday and month, the day with the highest average spending, and the average for each day of the week. English, Portuguese and Spanish."
+ }
+]

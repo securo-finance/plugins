@@ -1,0 +1,26 @@
+[
+ {
+  "version": "1.1.1",
+  "release": "v1.1.1",
+  "published_at": "2026-12-01T21:38:30Z",
+  "notes": "Improves recurring-payment detection around account changes and month-end booking shifts.\r\n\r\n- Connects a recent payment history to a matching earlier account history when their dates do not overlap.\r\n- Recognizes consecutive monthly cycles that cross a calendar-month boundary.\r\n- Keeps overlapping account histories separate and avoids double-counting after an account switch.\r\n- Adds regression tests for these cases.\r\n\r\nDetection remains heuristic and results should be reviewed."
+ },
+ {
+  "version": "1.1.0",
+  "release": "v1.1.0",
+  "published_at": "2026-11-24T15:52:08Z",
+  "notes": "Adds dashboard widgets for Securo 0.22.0 and newer.\r\n\r\n- Combined overview with estimated monthly and annual costs, payment count, and a paginated list.\r\n- Three compact widgets for monthly costs, annualized costs, and recurring payments.\r\n- Adds dashboard screenshots and documents the 12-month history limit.\r\n\r\nAnnualized amounts are estimates. Detection may miss annual payments because widgets receive at most 12 months of history."
+ },
+ {
+  "version": "1.0.2",
+  "release": "v1.0.2",
+  "published_at": "2026-11-23T19:22:07Z",
+  "notes": "Adds the plugin icon for display in the Securo plugin catalog."
+ },
+ {
+  "version": "1.0.1",
+  "release": "v1.0.1",
+  "published_at": "2026-11-23T12:33:32Z",
+  "notes": "Updates the plugin identity and repository URL to match the renamed repository. Includes the README screenshots and AI disclosure.\r\n\r\nThe plugin ID changed; existing installations using the former ID may need to be installed again under the new ID."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "version": "0.3.1",
+  "release": "v0.3.1",
+  "published_at": "2026-12-20T09:13:46Z",
+  "notes": "Custom automatic analysis schedule: edit a cron expression and an optional processing window in the plugin's Settings tab; analyses loop batch after batch inside the window.\n\nFaster Accept/Decline: lighter plugin call startup and optimistic updates on the plugin page.\n\nNeeds Securo with routine next_run_at support (415d5cc5 or newer) and migration 173."
+ },
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-12-19T15:46:38Z",
+  "notes": "New setting: how long the AI may take per analysis (10-600 seconds), on the plugin page's Settings tab. Needs the Securo fork branch with the configurable plugin timeouts (securo 745ab8e9 or newer)."
+ },
+ {
+  "version": "0.1.1",
+  "release": "v0.1.1",
+  "published_at": "2026-12-19T13:50:24Z",
+  "notes": "License the plugin under AGPL-3.0-only, matching Securo and the vendored plugin SDK. Adds the LICENSE file and updates the manifest and README; no functional changes."
+ },
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-12-19T11:18:46Z",
+  "notes": "First release of AI Transaction Suggestions for Securo.\n\n- Sandboxed plugin page (Pending / History / Settings) built on Securo's plugin pages, store and actions\n- Suggests category (existing or new + group), payee (existing or new), description and notes using the workspace's own AI agent\n- Accept, correct or decline each suggestion with feedback that is stored and used in future analyses\n- Optional daily scheduled analysis routine"
+ }
+]

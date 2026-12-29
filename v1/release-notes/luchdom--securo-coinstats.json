@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.1.3",
+  "release": "v0.1.3",
+  "published_at": "2026-12-03T15:16:07Z",
+  "notes": "Connect a CoinStats portfolio to Securo and sync its total as one holding. Each connection has its own portfolio and wallet.\n\nRequires Securo 0.23.0 or later."
+ }
+]

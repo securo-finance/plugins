@@ -1,0 +1,38 @@
+[
+ {
+  "version": "0.4.0",
+  "release": "v0.4.0",
+  "published_at": "2026-12-14T00:05:08Z",
+  "notes": "**Needs Securo 0.26.0 or later.** An older Securo keeps running [v0.3.2](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.3.2).\n\n## ⚠️ Action needed: add Date/Time to your Flex Query\n\n1. In the IBKR Portal, go to **Performance & Reports → Flex Queries** and edit your Activity Flex Query.\n2. In the **Trades** section, tick **Date/Time**.\n3. Save. The Query ID stays the same; nothing to change in Securo.\n\nWithout it, trades keep IBKR's Trade Date, which can be a day off for trades made late in the evening.\n\n## What's new\n\n- **Trades dated where you are**: each trade gets the day it was made in your workspace's timezone, as Securo has it set.\n- **IBKR Japan or IBKR Australia account?** Fill in the new **Statement timezone** field on the connection with `Asia/Tokyo` or `Australia/Sydney` (**Reconnect** under Bank Connections). Everyone else leaves it blank.\n- Date/times separated by a comma, or by nothing, are read too.\n\nTrades already in Securo keep their dates; only what syncs afterwards is dated the new way. Cash activity keeps IBKR's date."
+ },
+ {
+  "version": "0.3.2",
+  "release": "v0.3.2",
+  "published_at": "2026-12-06T00:55:15Z",
+  "notes": "**Needs Securo 0.20.0 or later.**\n\nThe README now has screenshots: connecting IBKR from **+ Connect Bank**, the synced accounts and assets, and an expired connection that needs **Reconnect**. Every name, id and amount in them is made up.\n\nNothing changes in the plugin itself or in what a sync imports."
+ },
+ {
+  "version": "0.3.1",
+  "release": "v0.3.1",
+  "published_at": "2026-11-20T22:09:45Z",
+  "notes": "**Needs Securo 0.20.0 or later.**\n\nThe README and the plugin's error messages now name every field the way IBKR's Flex Query editor shows it, so each one can be found and ticked.\n\n- **Quantity, not Position.** An Open Positions query without the holding amount said it was missing \"Position\", a field IBKR's editor doesn't have. It now says **Quantity**.\n- **Other names fixed:** Open Date Time, TradePrice, Realized P/L, Name (in Account Information), IB Commission and Trade Commission.\n- **Statement of Funds option.** The README's setup table now names **Base Currency Summary**.\n\nNothing changes in what a sync imports. See the README for the Flex Query setup."
+ },
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-11-18T19:28:48Z",
+  "notes": "**Needs Securo 0.20.0 or later**, the first release with provider plugins. Securo 0.19.0 can't install it and keeps running [v0.1.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.1.0).\n\nThe plugin's code is the same as in [v0.2.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.2.0); only the version number changed. Since 0.1 it became a provider: it hands Securo the statement's records and Securo writes them, the way it does for the banks it connects to itself.\n\n- **Connected like a bank.** Connect it from **+ Connect Bank**; it shows under **Bank Connections**, and its accounts, transactions and assets carry the synced badge.\n- **Trades with their cost.** Each position's buys and sells are in the asset's history. What you held before the first statement becomes one opening buy, priced at IBKR's cost basis.\n- **Closed positions stay.** An instrument you sold out keeps its trades and realized gain and stays listed as sold.\n- **Holding types.** Stocks, ETFs, funds and crypto get their own type and icon.\n- **No failed syncs after midnight.** IBKR publishes a day some hours after it ends, so the plugin asks for yesterday only from 06:00 UTC. If IBKR still has no statement, the sync imports the days before it and tries that day again later, without reporting a failure.\n- **Logo in the package.** The IBKR logo ships with the plugin and Securo serves it; nothing is loaded from another site.\n- **An icon for the catalog.** The repository ships an `icon.png` for the plugin catalog to show in place of the generated badge.\n\n**Coming from 0.1:** 0.1 wrote ordinary records through Securo's API. After the update, the connection syncs into new, synced records, starting again with the last 365 days. The 0.1 records stay as they were, so delete them once you're happy with the synced ones.\n\nSee the README for the Flex Query setup, and DESIGN.md for how the statement maps onto Securo."
+ },
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-11-18T19:14:37Z",
+  "notes": "**Needs Securo 0.20.0 or later**, the first release with provider plugins. Securo 0.19.0 can't install it and keeps running [v0.1.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.1.0).\n\n0.2 turns the plugin into a provider: it hands Securo the statement's records and Securo writes them, the way it does for the banks it connects to itself.\n\n- **Connected like a bank.** Connect it from **+ Connect Bank**; it shows under **Bank Connections**, and its accounts, transactions and assets carry the synced badge.\n- **Trades with their cost.** Each position's buys and sells are in the asset's history. What you held before the first statement becomes one opening buy, priced at IBKR's cost basis.\n- **Closed positions stay.** An instrument you sold out keeps its trades and realized gain and stays listed as sold.\n- **Holding types.** Stocks, ETFs, funds and crypto get their own type and icon.\n- **No failed syncs after midnight.** IBKR publishes a day some hours after it ends, so the plugin asks for yesterday only from 06:00 UTC. If IBKR still has no statement, the sync imports the days before it and tries that day again later, without reporting a failure.\n- **Logo in the package.** The IBKR logo ships with the plugin and Securo serves it; nothing is loaded from another site.\n- **An icon for the catalog.** The repository ships an `icon.png` for the plugin catalog to show in place of the generated badge.\n\n**Coming from 0.1:** 0.1 wrote ordinary records through Securo's API. After the update, the connection syncs into new, synced records, starting again with the last 365 days. The 0.1 records stay as they were, so delete them once you're happy with the synced ones.\n\nSee the README for the Flex Query setup, and DESIGN.md for how the statement maps onto Securo."
+ },
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-11-16T21:15:54Z",
+  "notes": "First release of the Interactive Brokers plugin for Securo (needs Securo 0.19.0 or later, with plugins turned on).\n\nIt imports an IBKR account through the Flex Web Service, read-only:\n\n- One investment account per currency, with IBKR's ending cash as the balance\n- Cash activity from the Statement of Funds: deposits, withdrawals, dividends, interest, fees and taxes\n- One asset per instrument, valued at IBKR's position value on the statement date\n- Trades in each asset's history, so units always equal IBKR's position. Sold positions keep their trades and are archived.\n\nThe first sync covers the last 365 days. A statement that IBKR is still generating is collected by the next sync.\n\nSee the README for the Flex Query setup, and DESIGN.md for how the statement maps onto Securo."
+ }
+]

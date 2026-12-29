@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.1.1",
+  "release": "v0.1.1",
+  "published_at": "2026-11-23T15:14:47Z",
+  "notes": "First beta release.\n\nSyncs one Kraken spot account per API key into Securo, read-only: each fiat currency as a cash account (deposits, withdrawals, fees, rewards) and each coin — stablecoins and Earn included — as an asset with its value, cost basis and the trades behind it.\n\n- Needs Securo 0.20.0 or later with plugins enabled.\n- Create a Kraken API key with only \"Query Funds\" and \"Query Ledger Entries\", used only by Securo.\n- Long histories take several hourly syncs to catch up; holdings appear once the ledger has caught up.\n- Beta: built without a live Kraken key. Please report quantities or gains that don't match Kraken; `tools/kraken_probe.py` prints only the shape of your ledger for a safe report."
+ }
+]

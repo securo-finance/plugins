@@ -1,0 +1,32 @@
+[
+ {
+  "version": "1.0.4",
+  "release": "v1.0.4",
+  "published_at": "2026-11-27T07:03:58Z",
+  "notes": "## Changes\r\n\r\n- Parse structured FinTS depot cost basis for supported same-currency unit holdings. Verify values with ING, especially after transfers or partial sales.\r\n- Use an indicative per-unit valuation when a matching-currency market price is unavailable.\r\n- Prevent reuse of a previous account’s pending balance and reject duplicate accounts and malformed depot statements.\r\n- Refactor the provider into focused modules and add regression tests.\r\n\r\nDepot support remains experimental. Unsupported or ambiguous cost-basis formats are not imported."
+ },
+ {
+  "version": "1.0.3",
+  "release": "v1.0.3",
+  "published_at": "2026-11-24T07:45:39Z",
+  "notes": "Adds the neutral bank icon to the Securo plugin catalog. No changes to bank synchronization."
+ },
+ {
+  "version": "1.0.2",
+  "release": "v1.0.2",
+  "published_at": "2026-11-23T18:58:04Z",
+  "notes": "Adds a neutral bank icon for ING accounts in Securo. The image is bundled with the plugin; no external logo host is needed.\r\n\r\nThis release keeps the experimental depot behavior and pending transaction limitations documented in v1.0.1. Existing connections can be updated without reconnecting."
+ },
+ {
+  "version": "1.0.1",
+  "release": "v1.0.1",
+  "published_at": "2026-11-23T18:24:24Z",
+  "notes": "Improves experimental Direct Depot synchronization.\r\n\r\n- Reads positions from multiple depots, including when one depot is empty; incomplete statement envelopes stop the sync.\r\n- Imports an ING-reported unit price when its supported format and currency match.\r\n- Does not infer a purchase price from unverified free text; enter and verify cost basis manually. Existing incorrect purchase prices are not automatically repaired.\r\n- Documents pending transaction limitations and includes depot regression tests.\r\n\r\nDepot support remains experimental: the multi-depot and empty-statement handling has only been tested with synthetic data. Compare positions, values and prices with ING."
+ },
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-11-18T19:38:47Z",
+  "notes": "Initial release of the read-only ING Germany FinTS bank provider for Securo.\r\n\r\n- Syncs checking and Extra accounts and supports pending transactions when supplied by ING.\r\n- Includes optional experimental Direct Depot support.\r\n- Requires Securo 0.20.0 or newer, the plugin runner, and a registered FinTS product ID.\r\n\r\nThis AI-generated community plugin is not affiliated with ING or Securo. Depot positions and the pending-to-posted transition have not yet been fully verified; compare results with ING before relying on them."
+ }
+]

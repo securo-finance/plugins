@@ -1,0 +1,14 @@
+[
+ {
+  "version": "1.0.1",
+  "release": "v1.0.1",
+  "published_at": "2026-12-08T22:48:17Z",
+  "notes": "Emit balance_published=false when Plaid omits both current and available balances on investment accounts so Securo preserves the exact stored balance without plugin-side caching."
+ },
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-12-08T21:29:09Z",
+  "notes": "Initial release of the Plaid bank sync provider plugin for Securo (requires Securo 0.26.0+ with plugins enabled). Supports Plaid Hosted Link, Update Mode re-authentication, cursor-based incremental transaction sync, credit card/loan liabilities, investment holdings and trades, and best-effort Item disconnect cleanup."
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "version": "1.0.1",
+  "release": "v1.0.1",
+  "published_at": "2026-12-05T15:37:21Z",
+  "notes": "Shows the service's logo in Securo's plugin catalog."
+ },
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-12-05T15:29:36Z",
+  "notes": "First release: the linkup MCP server for Securo's agents (Securo 0.25 or later)."
+ }
+]

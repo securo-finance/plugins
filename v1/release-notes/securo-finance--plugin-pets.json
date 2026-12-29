@@ -1,0 +1,20 @@
+[
+ {
+  "version": "1.1.1",
+  "release": "v1.1.1",
+  "published_at": "2026-11-19T21:01:32Z",
+  "notes": "Adds an icon for the Securo catalog."
+ },
+ {
+  "version": "1.1.0",
+  "release": "v1.1.0",
+  "published_at": "2026-11-14T15:52:44Z",
+  "notes": "More stores and services, two new categories, and fixed category icons."
+ },
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-11-14T14:42:32Z",
+  "notes": "First release."
+ }
+]

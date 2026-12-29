@@ -1,0 +1,26 @@
+[
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-11-28T22:29:38Z",
+  "notes": "## What's Changed\n* Require Securo 0.23.0: complete feed, notes always, ING's codes on a refused login (0.3.0) by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/12\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-ing-fints/compare/v0.2.0...v0.3.0"
+ },
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-11-24T08:42:34Z",
+  "notes": "## What's Changed\n* Entries as the ING app lists them, the purpose in the notes (0.2.0) by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/11\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-ing-fints/compare/v0.1.1...v0.2.0"
+ },
+ {
+  "version": "0.1.1",
+  "release": "v0.1.1",
+  "published_at": "2026-11-24T07:26:14Z",
+  "notes": "## What's Changed\n* Why the manifest is in English and German by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/6\n* Dependencies: Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/Marceltov/securo-ing-fints/pull/1\n* Dependencies: Bump actions/attest-build-provenance from 2 to 4 by @dependabot[bot] in https://github.com/Marceltov/securo-ing-fints/pull/2\n* Dependencies: Bump dependabot/fetch-metadata from 2 to 3 by @dependabot[bot] in https://github.com/Marceltov/securo-ing-fints/pull/4\n* Dependencies: Bump astral-sh/setup-uv from 6 to 7 by @dependabot[bot] in https://github.com/Marceltov/securo-ing-fints/pull/3\n* CodeQL through our own workflow, without the tests by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/7\n* CodeQL from the shared workflow by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/8\n* README current with Securo's releases; diagrams; Prettier (0.1.1) by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/9\n\n## New Contributors\n* @dependabot[bot] made their first contribution in https://github.com/Marceltov/securo-ing-fints/pull/1\n\n**Full Changelog**: https://github.com/Marceltov/securo-ing-fints/compare/v0.1.0...v0.1.1"
+ },
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-11-23T07:54:57Z",
+  "notes": "## What's Changed\n* Version 0.1.0; release title from the tag's headline by @Marceltov in https://github.com/Marceltov/securo-ing-fints/pull/5\n\n## New Contributors\n* @Marceltov made their first contribution in https://github.com/Marceltov/securo-ing-fints/pull/5\n\n**Full Changelog**: https://github.com/Marceltov/securo-ing-fints/commits/v0.1.0"
+ }
+]

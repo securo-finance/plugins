@@ -1,0 +1,8 @@
+[
+ {
+  "version": "1.0.0",
+  "release": "v1.0.0",
+  "published_at": "2026-12-05T16:05:30Z",
+  "notes": "First release: the alphavantage MCP server for Securo's agents (Securo 0.25 or later)."
+ }
+]

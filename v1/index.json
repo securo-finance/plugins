@@ -38,7 +38,9 @@
       "readme_sha256": "32409dbb154fee8e10502d903c00befc52349ba3657a160f7db95c1cc6a84db6",
       "icon": "icons/471513c81f8f85f2ded073674502e79f7112f2068d1b3f9e67092002a7afa0bb.png",
       "archive": "archives/augustaklug--securo-ai-categorizer--0adaa499cd4e2d1033f8b050e92842b231656875.tar.gz",
-      "archive_sha256": "429ca104baa18c076830a43b73b8df771f7b0f19aa50d429b593bfcec1b9e342"
+      "archive_sha256": "429ca104baa18c076830a43b73b8df771f7b0f19aa50d429b593bfcec1b9e342",
+      "release_notes": "release-notes/augustaklug--securo-ai-categorizer.json",
+      "release_notes_sha256": "ea66d9b0d9d271aff4d9d1858aa16c8247a45b87aa9faf9f1ddb1876eb2123ad"
     },
     {
       "id": "augustaklug/securo-editor-themes",
@@ -82,7 +84,9 @@
       "updated_at": "2026-12-03T16:57:06Z",
       "readme": "readmes/augustaklug--securo-editor-themes--028ba246d98b4e588630bb743bada41fd90cf88d.md",
       "readme_sha256": "e200024791a2a180da94f0b28a0d9d7b386d83e436a7a1a1c7abf6871b4d73dc",
-      "icon": "icons/6044b7cba42c662262707515a83f27982b57fe5305aad5cd2f5b3f9b92f1d94a.png"
+      "icon": "icons/6044b7cba42c662262707515a83f27982b57fe5305aad5cd2f5b3f9b92f1d94a.png",
+      "release_notes": "release-notes/augustaklug--securo-editor-themes.json",
+      "release_notes_sha256": "e39dd2513eb39e903eaf76d642ba391dd5a6c67f850cdf0a7f15c325c145cd93"
     },
     {
       "id": "augustaklug/securo-foco",
@@ -123,7 +127,9 @@
       "updated_at": "2026-12-03T16:57:26Z",
       "readme": "readmes/augustaklug--securo-foco--259b6312aae6e4e3e0084df881db18d05a007653.md",
       "readme_sha256": "193eece4db40cfc2f455b2f89cce34531e1cca0c1a3c1f32eb02b0846f4cca6a",
-      "icon": "icons/99156ae243a971e1cdf3dca1507186e3c774616a9d9beee190bb845dbe8249a7.png"
+      "icon": "icons/99156ae243a971e1cdf3dca1507186e3c774616a9d9beee190bb845dbe8249a7.png",
+      "release_notes": "release-notes/augustaklug--securo-foco.json",
+      "release_notes_sha256": "1b3bcac2098779bfb55faa13332bf3931213802c4d1c6ae6a31f8e03901c1e29"
     },
     {
       "id": "augustaklug/securo-oled",
@@ -168,7 +174,9 @@
       "updated_at": "2026-12-03T16:57:30Z",
       "readme": "readmes/augustaklug--securo-oled--b640e37a3c88dbfee185e0eee583ed6714a71ff4.md",
       "readme_sha256": "29959e5f20acbcd74820475432d7a8e72b83cecb7ff7a36158d8e0ebfa7801e0",
-      "icon": "icons/ef01d46a8bc03d446c13ca3e9735e72d91013b397f1700861b1a23e2e5cf2eea.png"
+      "icon": "icons/ef01d46a8bc03d446c13ca3e9735e72d91013b397f1700861b1a23e2e5cf2eea.png",
+      "release_notes": "release-notes/augustaklug--securo-oled.json",
+      "release_notes_sha256": "e42bacffc35d8f1a4807d15cd022ac709dfbf6f6da84c6503c4311416e3cb827"
     },
     {
       "id": "ch-johnson/securo-plaid",
@@ -208,7 +216,9 @@
       "readme": "readmes/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.md",
       "readme_sha256": "b3bc00612393a6c12ae32e888e0123ac8f62ed34d4284dc866dc393a1e25696d",
       "archive": "archives/ch-johnson--securo-plaid--ab47d24cf9d84a721a56ea481bdd1ece5b683397.tar.gz",
-      "archive_sha256": "3eb7e0646ff96175226522f7b354f668fc3de98a721fd3c5c1cea90e2add4fe5"
+      "archive_sha256": "3eb7e0646ff96175226522f7b354f668fc3de98a721fd3c5c1cea90e2add4fe5",
+      "release_notes": "release-notes/ch-johnson--securo-plaid.json",
+      "release_notes_sha256": "c9782dd7c1fa129617c466d71b42ec7839cbeccf054f55f13d6935725654b4f4"
     },
     {
       "id": "finder42lab/securo-tbank-sync",
@@ -291,7 +301,9 @@
       "readme_sha256": "7e39e8b2ca24419aa9ec12ae94bb788e7b96f4e281a2bcf7d7f0b2cb4bab4bd1",
       "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
       "archive": "archives/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.tar.gz",
-      "archive_sha256": "4deee50e9a6d0440a0b9bdbff18831fcbae8072c0935025ddfaa41dc191251ec"
+      "archive_sha256": "4deee50e9a6d0440a0b9bdbff18831fcbae8072c0935025ddfaa41dc191251ec",
+      "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
+      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
@@ -335,7 +347,9 @@
       "readme_sha256": "787d46101aec670e353948bfb394f6bfdb48f1d55b41444a25ef2428be5d85ef",
       "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
       "archive": "archives/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.tar.gz",
-      "archive_sha256": "1c848b81b474f7faec7342dc9487447fa83eea335e0fef84bb9a28492f261f33"
+      "archive_sha256": "1c848b81b474f7faec7342dc9487447fa83eea335e0fef84bb9a28492f261f33",
+      "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
+      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
@@ -378,7 +392,9 @@
       "readme": "readmes/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.md",
       "readme_sha256": "d76efe72b3ae51e50650522843f166ee351be5b5fa0bc8d4db99e17264e9db2d",
       "archive": "archives/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.tar.gz",
-      "archive_sha256": "7bcf0d6ae244ff8d4f37b4253ab223c3dd2dc377bd1ca1efc8398291093b2e40"
+      "archive_sha256": "7bcf0d6ae244ff8d4f37b4253ab223c3dd2dc377bd1ca1efc8398291093b2e40",
+      "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
+      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -424,7 +440,9 @@
       "readme_sha256": "b6c51ef4aa7ee2536613bed0ac3ad93d59ac88d0140c0e8c7a25f719537c9961",
       "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
       "archive": "archives/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.tar.gz",
-      "archive_sha256": "0c20a5658e6401e1a5389d2b380a28a7e3f0b0f869aea76fc7c42515decd5682"
+      "archive_sha256": "0c20a5658e6401e1a5389d2b380a28a7e3f0b0f869aea76fc7c42515decd5682",
+      "release_notes": "release-notes/fredson-sumi--securo-wise.json",
+      "release_notes_sha256": "d3e87b277192e10e632d115f04c07ab129eee064ab2d9d30287d764f512cd6ef"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -469,7 +487,9 @@
       "readme_sha256": "edde348f9ef29e882a7ef28a30e44a974677eaa7d8f4561a3ed4a4eb9bcba141",
       "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
       "archive": "archives/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.tar.gz",
-      "archive_sha256": "30ded030532e20280cb546b03fd3243e5b04b3e307ad0ded079165656ad3abd1"
+      "archive_sha256": "30ded030532e20280cb546b03fd3243e5b04b3e307ad0ded079165656ad3abd1",
+      "release_notes": "release-notes/fredson-sumi--securo-wise.json",
+      "release_notes_sha256": "d3e87b277192e10e632d115f04c07ab129eee064ab2d9d30287d764f512cd6ef"
     },
     {
       "id": "jschaufuss/securo-fixed-costs-report",
@@ -503,7 +523,9 @@
       "readme_sha256": "75fd6521f9dd3b5cdf704db270b53e7b53c143193f19dc64959bad1d952898a8",
       "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
       "archive": "archives/jschaufuss--securo-fixed-costs-report--5fedabda9c5856369f4bd39e09bbebc6d58e5501.tar.gz",
-      "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3"
+      "archive_sha256": "7a886117e5b367ceb983ebcddb67a449b186b2504bd2ade39b18ad5b59d8a5a3",
+      "release_notes": "release-notes/jschaufuss--securo-fixed-costs-report.json",
+      "release_notes_sha256": "3439a5d3db29d8003af3e777900633788efcedb3e7849ca49a200c4ece3b1bb0"
     },
     {
       "id": "jschaufuss/securo-fixed-costs-report",
@@ -536,7 +558,9 @@
       "readme_sha256": "e8f36dac1939311df0693891e65521d895b4286bd38e49fac234a6fae01ecc39",
       "icon": "icons/8f0499dc6303f784b0a9b458d4a9be22707c47aeb6ae83d4815168279a78a03e.webp",
       "archive": "archives/jschaufuss--securo-fixed-costs-report--fd05403f75c574406211a686a3e0f087d425300b.tar.gz",
-      "archive_sha256": "37ebc481ca0488200e9a8a8a879dc4f73aaf024dc341e06edeadaea95ed7593b"
+      "archive_sha256": "37ebc481ca0488200e9a8a8a879dc4f73aaf024dc341e06edeadaea95ed7593b",
+      "release_notes": "release-notes/jschaufuss--securo-fixed-costs-report.json",
+      "release_notes_sha256": "3439a5d3db29d8003af3e777900633788efcedb3e7849ca49a200c4ece3b1bb0"
     },
     {
       "id": "jschaufuss/securo-ing-fints",
@@ -572,7 +596,9 @@
       "readme_sha256": "6cff573dfa389967e8e91b74d27252d2ee899b28dd0303230b2ae8de82575fcf",
       "icon": "icons/6438b812c29504095d81aa72ee48003f7d97721ee7b710130e01dee761d4f4a7.png",
       "archive": "archives/jschaufuss--securo-ing-fints--a17408c5cabe51434e65b66702806016ae570ddd.tar.gz",
-      "archive_sha256": "567af69b9838e50ae1b6adb6aadc997161b83b19cf803d3962999b433ff2fd7c"
+      "archive_sha256": "567af69b9838e50ae1b6adb6aadc997161b83b19cf803d3962999b433ff2fd7c",
+      "release_notes": "release-notes/jschaufuss--securo-ing-fints.json",
+      "release_notes_sha256": "43874044e7c0397de05241e29761c1d1a01b00b13f599fc520d3e14990aef538"
     },
     {
       "id": "kenny00111/securo-rule-actions",
@@ -602,7 +628,9 @@
       "readme": "readmes/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.md",
       "readme_sha256": "4bd5fb9d56ae7f62fc3b7fee50d1b05b8e84b56ea7e11acd8490ca1e9879b40c",
       "archive": "archives/kenny00111--securo-rule-actions--1b1dba32552c6bef14606d3ebe023e496c826c1f.tar.gz",
-      "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf"
+      "archive_sha256": "0b91127e1ef2c1daba98e751eaf94bf44821948e55f7cc17fd459965580cfbdf",
+      "release_notes": "release-notes/kenny00111--securo-rule-actions.json",
+      "release_notes_sha256": "e0bb71e05de25313bd6ba6837b03da0aac0e2b8bbb2b022515451ee1e8fed59a"
     },
     {
       "id": "lpetflo/securo-transaction-suggestions",
@@ -643,7 +671,9 @@
       "readme": "readmes/lpetflo--securo-transaction-suggestions--9fcc0cc4b09c488730419db959d5bd521790b566.md",
       "readme_sha256": "305169820072dd6f709faeb92fe9b147512eb3a1bbb6fa8e9887476a8205ac95",
       "archive": "archives/lpetflo--securo-transaction-suggestions--9fcc0cc4b09c488730419db959d5bd521790b566.tar.gz",
-      "archive_sha256": "c7ded5c9f8c19a8b44bba2b698e65d1029ad8b3ce0dd1a2ae4fde5bc4e75a685"
+      "archive_sha256": "c7ded5c9f8c19a8b44bba2b698e65d1029ad8b3ce0dd1a2ae4fde5bc4e75a685",
+      "release_notes": "release-notes/lpetflo--securo-transaction-suggestions.json",
+      "release_notes_sha256": "0a6a48f33df75a867e4eb53b2a7fc664bdee79a789113b3a62d8061656a0f7ba"
     },
     {
       "id": "luchdom/securo-coinstats",
@@ -673,7 +703,9 @@
       "readme": "readmes/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.md",
       "readme_sha256": "39c0f26ed993b4881afe17666497515d0c924a2d06e4f0e07df8ee0d21058cdf",
       "archive": "archives/luchdom--securo-coinstats--c7867d50503d46aa82186644690d264e9e3e6fb7.tar.gz",
-      "archive_sha256": "72104d8edfa1018542b45d04dcbabcff5efba9ba0ac400d363df358bad75d74a"
+      "archive_sha256": "72104d8edfa1018542b45d04dcbabcff5efba9ba0ac400d363df358bad75d74a",
+      "release_notes": "release-notes/luchdom--securo-coinstats.json",
+      "release_notes_sha256": "06ab40288b4b741ccf1b757fea30e684d64163874c33bd622c4fc92a24e00894"
     },
     {
       "id": "marceltov/securo-ing-fints",
@@ -714,7 +746,9 @@
       "readme": "readmes/marceltov--securo-ing-fints--09d70e189d22ba9370372f40f6efa8b846015113.md",
       "readme_sha256": "4b412dd5d6a02a63132f3e61afa9a7d963e9fa18c17d1cf1a7047bbbbf575de5",
       "archive": "archives/marceltov--securo-ing-fints--09d70e189d22ba9370372f40f6efa8b846015113.tar.gz",
-      "archive_sha256": "b5b235529e635185d7bcea518faae50fe88d53d1a049eadb2ead44a4479c7118"
+      "archive_sha256": "b5b235529e635185d7bcea518faae50fe88d53d1a049eadb2ead44a4479c7118",
+      "release_notes": "release-notes/marceltov--securo-ing-fints.json",
+      "release_notes_sha256": "447380adcfa0e64d4141f3e8435bbfd45e1ca9af0423e7ed81b8aa90df793edf"
     },
     {
       "id": "marceltov/securo-ing-fints",
@@ -755,7 +789,9 @@
       "readme": "readmes/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.md",
       "readme_sha256": "3c4b0d92bb8c48fcfacad7687941767474096c108e33c13a4cdc3277317b8b77",
       "archive": "archives/marceltov--securo-ing-fints--82874fba0206b9f8f3afa12a5887e4ada297b1f9.tar.gz",
-      "archive_sha256": "341f2fe9ecb2d28b2eaa3f16ee9ddf3ec04e0565c7679d3a2b7fb763decfcdc4"
+      "archive_sha256": "341f2fe9ecb2d28b2eaa3f16ee9ddf3ec04e0565c7679d3a2b7fb763decfcdc4",
+      "release_notes": "release-notes/marceltov--securo-ing-fints.json",
+      "release_notes_sha256": "447380adcfa0e64d4141f3e8435bbfd45e1ca9af0423e7ed81b8aa90df793edf"
     },
     {
       "id": "marceltov/securo-trade-republic",
@@ -795,7 +831,9 @@
       "readme": "readmes/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.md",
       "readme_sha256": "cea430655bec00b41402dd04edfc8a3f2bb5f52e7b1ed6d621be75743791f432",
       "archive": "archives/marceltov--securo-trade-republic--44ff601444168ca0696a0d9cfebbebb3c17b8e7b.tar.gz",
-      "archive_sha256": "87bc41f2b105babee44bca6f1dcf0686e467705a91749e63ce3b59b204c1c50c"
+      "archive_sha256": "87bc41f2b105babee44bca6f1dcf0686e467705a91749e63ce3b59b204c1c50c",
+      "release_notes": "release-notes/marceltov--securo-trade-republic.json",
+      "release_notes_sha256": "d645f993279061b587c37768b07c551d52facb673c479b5ed055745ac930ab35"
     },
     {
       "id": "marceltov/securo-trade-republic",
@@ -835,7 +873,9 @@
       "readme": "readmes/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.md",
       "readme_sha256": "3e3b39e82e85bcde7bb7ac1b27def2a0d7acec17ea85ff0f15f4ecfe3b517bc6",
       "archive": "archives/marceltov--securo-trade-republic--f256929e0aa7f7e541ca3bad9b73246b12fb6c12.tar.gz",
-      "archive_sha256": "2ffa96bbad1b1d2e7a1db903002591e052cb2135d3e0a57b14d5cdb1d12fe9d6"
+      "archive_sha256": "2ffa96bbad1b1d2e7a1db903002591e052cb2135d3e0a57b14d5cdb1d12fe9d6",
+      "release_notes": "release-notes/marceltov--securo-trade-republic.json",
+      "release_notes_sha256": "d645f993279061b587c37768b07c551d52facb673c479b5ed055745ac930ab35"
     },
     {
       "id": "matheushrc/securo-spending-by-weekday",
@@ -874,7 +914,9 @@
       "readme": "readmes/matheushrc--securo-spending-by-weekday--5dfe7081b9192f36a9cf03003ea39bae0f7ae0fa.md",
       "readme_sha256": "638e75cb3e16fd3cbf0645d75882d45c35e92970afc62281d78e2a4e8a6d5542",
       "archive": "archives/matheushrc--securo-spending-by-weekday--5dfe7081b9192f36a9cf03003ea39bae0f7ae0fa.tar.gz",
-      "archive_sha256": "258a80e3fbcf9a180671ffe25c2d465e4b0fbebb4cdb2ad43435a4c5554dd338"
+      "archive_sha256": "258a80e3fbcf9a180671ffe25c2d465e4b0fbebb4cdb2ad43435a4c5554dd338",
+      "release_notes": "release-notes/matheushrc--securo-spending-by-weekday.json",
+      "release_notes_sha256": "2495b537ac2c6cd86381bd9e4ec1ed69d8a0fed8204f24443877a63f92f863f1"
     },
     {
       "id": "nunomluz/securo-kraken",
@@ -914,7 +956,9 @@
       "readme_sha256": "008588b7b59cc2f22a22473935deabeb165568f5271edea2f736c6caf8c24d96",
       "icon": "icons/eb7b1cc9f37c507361cc10f262123490a6d839fd59befb694c02cf88b8ddaa9f.png",
       "archive": "archives/nunomluz--securo-kraken--d61bdf3e0955167a404326d5b8d36a44b7e71704.tar.gz",
-      "archive_sha256": "bfdb45c8aa40e4b6952c64bf4ae103e7e1773db338a038dd7b4ceef7387d94bd"
+      "archive_sha256": "bfdb45c8aa40e4b6952c64bf4ae103e7e1773db338a038dd7b4ceef7387d94bd",
+      "release_notes": "release-notes/nunomluz--securo-kraken.json",
+      "release_notes_sha256": "9e27f455d38f91b7121d8c922a2a389fb2ebb3ce6aeb44726298aed260cb70e0"
     },
     {
       "id": "nunomluz/securo-trading212",
@@ -951,7 +995,9 @@
       "readme_sha256": "2c19460f70463f3bc919af2e300084c1e96b1f219806165a40433af80fe16c65",
       "icon": "icons/7c7c9c2f140d9e87e4ee02a1bd355a9d43706e713cadf2f189337d2ce6bfc13f.png",
       "archive": "archives/nunomluz--securo-trading212--ced2ad855ce023001799d36f00db747313993a56.tar.gz",
-      "archive_sha256": "6f9f17dd37dfeb17ed0dc7543ef8ac693d42cb5adfe1c0746e5de302ed1facba"
+      "archive_sha256": "6f9f17dd37dfeb17ed0dc7543ef8ac693d42cb5adfe1c0746e5de302ed1facba",
+      "release_notes": "release-notes/nunomluz--securo-trading212.json",
+      "release_notes_sha256": "4aadeda424bddfb99a5ae2d00c32fef117bec44800da17cd381c62cf668b84ed"
     },
     {
       "id": "securo-finance/plugin-alphavantage",
@@ -1007,7 +1053,9 @@
       "updated_at": "2026-12-05T16:05:30Z",
       "readme": "readmes/securo-finance--plugin-alphavantage--6d0f6827a7a030c8929d918f88350c4dc26714ff.md",
       "readme_sha256": "1e9f448c4e5b1e068ad5085065a760f803ac2e31c910e50f0acacdfe48a3b485",
-      "icon": "icons/3d3322fe7278649df606966359b36267032d780ecf76906895dc17c329cbb1a2.png"
+      "icon": "icons/3d3322fe7278649df606966359b36267032d780ecf76906895dc17c329cbb1a2.png",
+      "release_notes": "release-notes/securo-finance--plugin-alphavantage.json",
+      "release_notes_sha256": "de854506a1da99c8bd0ea6de3dcba6c2e134f233f57214e6b9b615c36a7def6e"
     },
     {
       "id": "securo-finance/plugin-apify",
@@ -1063,7 +1111,9 @@
       "updated_at": "2026-12-05T16:23:24Z",
       "readme": "readmes/securo-finance--plugin-apify--08a98749ba51e98ede3582f0e198fff33d20aae4.md",
       "readme_sha256": "1d431e1c39996b6c1fb15382231715c94b815511c02ad22185b34973638e8c83",
-      "icon": "icons/bd364b7e13e0f030c3db9840dbf8e4cb46bcff8771da4652dac96431246e0bc9.png"
+      "icon": "icons/bd364b7e13e0f030c3db9840dbf8e4cb46bcff8771da4652dac96431246e0bc9.png",
+      "release_notes": "release-notes/securo-finance--plugin-apify.json",
+      "release_notes_sha256": "7f2ff98214b9a581efcaf0a2581a59bb04498c7e2d60b47808e7b435fe141f43"
     },
     {
       "id": "securo-finance/plugin-brapi",
@@ -1119,7 +1169,9 @@
       "updated_at": "2026-12-05T16:04:54Z",
       "readme": "readmes/securo-finance--plugin-brapi--9a8f6c610025dd90b52cd3fa2ec544a388a4e01a.md",
       "readme_sha256": "9d4e29084da5191331f7371dd3ee1cf1dce99578c5168e9551362ae6be93afea",
-      "icon": "icons/c58fecfdcf8d552100832204efc14fd5cde6e23fab9d5e5f141116fc7250da75.png"
+      "icon": "icons/c58fecfdcf8d552100832204efc14fd5cde6e23fab9d5e5f141116fc7250da75.png",
+      "release_notes": "release-notes/securo-finance--plugin-brapi.json",
+      "release_notes_sha256": "4eac44e3ba284c1d04ce3d1b564ea9f7a5e7d9975730515e1f11ffbae3e381bb"
     },
     {
       "id": "securo-finance/plugin-coingecko",
@@ -1175,7 +1227,9 @@
       "updated_at": "2026-12-05T16:05:04Z",
       "readme": "readmes/securo-finance--plugin-coingecko--dbb2d6b275bbd6a6e82a852cf6f9029315115085.md",
       "readme_sha256": "93503d7c85cce1cbf62745101646e922da9e163a9ecb540485e16d06c65d78bb",
-      "icon": "icons/71abf416d6bd3e0fa9614e1890dc32d40140a2e3ffde76c2cd2657a872d0620d.png"
+      "icon": "icons/71abf416d6bd3e0fa9614e1890dc32d40140a2e3ffde76c2cd2657a872d0620d.png",
+      "release_notes": "release-notes/securo-finance--plugin-coingecko.json",
+      "release_notes_sha256": "c2ff35c633fab4585c3b184bc039bfc3b3d146ab8def745428720069d6f9cbe7"
     },
     {
       "id": "securo-finance/plugin-composio",
@@ -1231,7 +1285,9 @@
       "updated_at": "2026-12-05T16:22:56Z",
       "readme": "readmes/securo-finance--plugin-composio--caa06ded3c1315a155631b337d91de798127bcfd.md",
       "readme_sha256": "26d551e88010b76553cc287651b35f4a9e4e6c95afa1205357feceb3185e4772",
-      "icon": "icons/aeb745bb54377db6caf9ccca97b86af5ea70b7e9660e1883b337cca4187ac7e0.png"
+      "icon": "icons/aeb745bb54377db6caf9ccca97b86af5ea70b7e9660e1883b337cca4187ac7e0.png",
+      "release_notes": "release-notes/securo-finance--plugin-composio.json",
+      "release_notes_sha256": "7ec5ac187abb9772066dd08cde443e054aa9de7f914c06aaaea3a203652b14de"
     },
     {
       "id": "securo-finance/plugin-exchangerate",
@@ -1287,7 +1343,9 @@
       "updated_at": "2026-12-05T16:05:12Z",
       "readme": "readmes/securo-finance--plugin-exchangerate--a5de94c6e5020c5fb16fdcbfb86213958a18d98a.md",
       "readme_sha256": "8b9df1976fcdbfd42d0b71114aaf3752280bb08e877dcb3cfaaab5648f302806",
-      "icon": "icons/c52802ad4b59e5714148d186686b6f64a9a2ab7665777b4038b9644224cd8d97.png"
+      "icon": "icons/c52802ad4b59e5714148d186686b6f64a9a2ab7665777b4038b9644224cd8d97.png",
+      "release_notes": "release-notes/securo-finance--plugin-exchangerate.json",
+      "release_notes_sha256": "17acbbe5d52867b839305199d036baaee725d79ffbee4ad50208169e86d5c77d"
     },
     {
       "id": "securo-finance/plugin-firecrawl",
@@ -1343,7 +1401,9 @@
       "updated_at": "2026-12-05T15:37:25Z",
       "readme": "readmes/securo-finance--plugin-firecrawl--ce21897cb7e184aa43ae89ee68d0c815a5ba3dad.md",
       "readme_sha256": "199cbda2ac549890dc57d4d948bc409d3879da2f1828d3bd4a286411b4676813",
-      "icon": "icons/50725ced1421a8209ebe34343924c7fb7a80478d7f75320570177509e735ce07.png"
+      "icon": "icons/50725ced1421a8209ebe34343924c7fb7a80478d7f75320570177509e735ce07.png",
+      "release_notes": "release-notes/securo-finance--plugin-firecrawl.json",
+      "release_notes_sha256": "faf22cb0c8c2bcf1a3a69656dba9f8ff1ca364547c9669aea19aefd040c7b021"
     },
     {
       "id": "securo-finance/plugin-linkup",
@@ -1399,7 +1459,9 @@
       "updated_at": "2026-12-05T15:37:21Z",
       "readme": "readmes/securo-finance--plugin-linkup--29da40c1aa3da98e795dd94364ba6db416335f79.md",
       "readme_sha256": "dfd7e5af27b6909bc5f1db1e3db3b9c78b68ec2443557d15b1c075514252ef6d",
-      "icon": "icons/629a92ed914de512d3afd358c1d166e827565bdb974f01d0d7a35bddc6ec0df4.png"
+      "icon": "icons/629a92ed914de512d3afd358c1d166e827565bdb974f01d0d7a35bddc6ec0df4.png",
+      "release_notes": "release-notes/securo-finance--plugin-linkup.json",
+      "release_notes_sha256": "66f18bba42390174c2c6d88e3d065598f75e1ec89bac27f4e2df890ead66aace"
     },
     {
       "id": "securo-finance/plugin-neon-themes",
@@ -1455,7 +1517,9 @@
       "updated_at": "2026-11-19T21:01:48Z",
       "readme": "readmes/securo-finance--plugin-neon-themes--a5bedea2181c908f17052e0773f86a994c6f765f.md",
       "readme_sha256": "2bc23ae7ce69834143f0614c5e6fe9ea0b55f42b572da0ab2e88291888ca5609",
-      "icon": "icons/e89ff503b0cd041cc3fc2a2b9f11c124e3b164a3351330b092c0932192b88d5e.png"
+      "icon": "icons/e89ff503b0cd041cc3fc2a2b9f11c124e3b164a3351330b092c0932192b88d5e.png",
+      "release_notes": "release-notes/securo-finance--plugin-neon-themes.json",
+      "release_notes_sha256": "ee58178e98075907136de855e922266ac1c6965050aa4b1ad52e1a3b2a574b6a"
     },
     {
       "id": "securo-finance/plugin-pets",
@@ -1512,7 +1576,9 @@
       "updated_at": "2026-11-19T21:01:32Z",
       "readme": "readmes/securo-finance--plugin-pets--a4c9fe72776851c3bad3a410fcef7be79d51bcdd.md",
       "readme_sha256": "1907f953b8dc91920e42fdb0f1a4b8fcb6e0bd02d71589c7be1c053d1f448c65",
-      "icon": "icons/dac09c39419cb0d36503fc6fea3c9a045cad348a1bb568eb63fe14725c7c4a81.png"
+      "icon": "icons/dac09c39419cb0d36503fc6fea3c9a045cad348a1bb568eb63fe14725c7c4a81.png",
+      "release_notes": "release-notes/securo-finance--plugin-pets.json",
+      "release_notes_sha256": "17280f30cbe9c8142dc137165ce7feca66073a51784c2c05190a833a0cbb4c98"
     },
     {
       "id": "securo-finance/plugin-resend",
@@ -1568,7 +1634,9 @@
       "updated_at": "2026-12-05T16:23:14Z",
       "readme": "readmes/securo-finance--plugin-resend--416a3f356a4bc0e1d3ea1620d3241f4664d1d660.md",
       "readme_sha256": "3969c4c47c3406fefc7bf96fa1d44492e60b0f2ba705a7ff5a4602f76d07ee16",
-      "icon": "icons/96b65bbc1f209d47dcb7d9578b238cbadc9bca4051796c016e7e20a18c0f0652.png"
+      "icon": "icons/96b65bbc1f209d47dcb7d9578b238cbadc9bca4051796c016e7e20a18c0f0652.png",
+      "release_notes": "release-notes/securo-finance--plugin-resend.json",
+      "release_notes_sha256": "7d18d9d36db8a1262b3d815a52760102a2d18c0d3d7cede50ef4135de7eb213e"
     },
     {
       "id": "securo-finance/plugin-streaming",
@@ -1624,7 +1692,9 @@
       "updated_at": "2026-11-19T21:01:40Z",
       "readme": "readmes/securo-finance--plugin-streaming--cc7f15a3366512b4d2c984e377333496d7f7ff3f.md",
       "readme_sha256": "f49e4cf55097d2c270e406d7fe1630532e1b375b61e1cbfc52791c5db3ce7e09",
-      "icon": "icons/8c4c56048b01302c647f1e7512a559f864ab1ba6ceca935f2a85092060de02a1.png"
+      "icon": "icons/8c4c56048b01302c647f1e7512a559f864ab1ba6ceca935f2a85092060de02a1.png",
+      "release_notes": "release-notes/securo-finance--plugin-streaming.json",
+      "release_notes_sha256": "93b7efbf5614580eea5da99ba228109cb29811cb023e575db09fc15abc255e27"
     },
     {
       "id": "securo-finance/plugin-tavily",
@@ -1680,7 +1750,9 @@
       "updated_at": "2026-12-05T15:37:28Z",
       "readme": "readmes/securo-finance--plugin-tavily--4f0b0f8167ce716dc325c7eddfded7e188122673.md",
       "readme_sha256": "4bd142819fb02a493ea7171d72033a4c76488546353bc4f93ec8143456edb1f4",
-      "icon": "icons/05a8237214f847ae785dcdf39f739bc4bcf5d7eeba91800f93d688432619e2d0.webp"
+      "icon": "icons/05a8237214f847ae785dcdf39f739bc4bcf5d7eeba91800f93d688432619e2d0.webp",
+      "release_notes": "release-notes/securo-finance--plugin-tavily.json",
+      "release_notes_sha256": "451f8409a1f89cdde67951bdd7a73d6d09a7f19a36260bd520e0016728ef87ee"
     },
     {
       "id": "securo-finance/plugin-tickerlayer",
@@ -1736,7 +1808,9 @@
       "updated_at": "2026-12-05T16:05:21Z",
       "readme": "readmes/securo-finance--plugin-tickerlayer--e0df9e69643b74136c4f1baa0cd38587811a3ddf.md",
       "readme_sha256": "bf7766d5b4dd4c7f00a95d493193dedef7b755958084ea81c31256c90bad9765",
-      "icon": "icons/f64bf3d826d37e558d61bedd405bb936517714a79d6196c0dce15750333b95ac.png"
+      "icon": "icons/f64bf3d826d37e558d61bedd405bb936517714a79d6196c0dce15750333b95ac.png",
+      "release_notes": "release-notes/securo-finance--plugin-tickerlayer.json",
+      "release_notes_sha256": "b6e7975eb7971cc9771e85c06f7081c676de3c4f9aeadb5c3194bd2868a9fe14"
     },
     {
       "id": "securo-finance/plugin-zapier",
@@ -1792,7 +1866,9 @@
       "updated_at": "2026-12-05T16:23:05Z",
       "readme": "readmes/securo-finance--plugin-zapier--0426d1591ca57d4b9f50ffedcb54be9e974f3aab.md",
       "readme_sha256": "3c7e66077192e72bbf386ac2abe6645425f2aff3c73399a03a634936f1dad1d1",
-      "icon": "icons/7aaf46aa3725d01d0aae0c90c804f3737509f46dfe6822310829dd09031600b5.png"
+      "icon": "icons/7aaf46aa3725d01d0aae0c90c804f3737509f46dfe6822310829dd09031600b5.png",
+      "release_notes": "release-notes/securo-finance--plugin-zapier.json",
+      "release_notes_sha256": "7d571eacf242e13a3b929a4bc20a55b1b5988220590e6fea4dfceea7c9dcc985"
     },
     {
       "id": "wagnermontanini/securo-cartao-mais",
@@ -1830,7 +1906,9 @@
       "readme": "readmes/wagnermontanini--securo-cartao-mais--78f36b24206276c4ebcb56a5504ec5320832d7e1.md",
       "readme_sha256": "a0e0e03fefd4836afe116a80b023c81020e4410c076a8323fce54cc5e4042a51",
       "archive": "archives/wagnermontanini--securo-cartao-mais--78f36b24206276c4ebcb56a5504ec5320832d7e1.tar.gz",
-      "archive_sha256": "0d40d7d6f74ddd5f6633a17483bb8d8a1b0cb3ba38f7f903e3ab08b97029424c"
+      "archive_sha256": "0d40d7d6f74ddd5f6633a17483bb8d8a1b0cb3ba38f7f903e3ab08b97029424c",
+      "release_notes": "release-notes/wagnermontanini--securo-cartao-mais.json",
+      "release_notes_sha256": "33d28e5182c33ee859406bff14dc4f419ef943e94c6dd05216cf3bbb9eaf0405"
     },
     {
       "id": "wagnermontanini/securo-meu-pluggy",
@@ -1868,7 +1946,9 @@
       "readme": "readmes/wagnermontanini--securo-meu-pluggy--82453303a6aa5a9e324a4d9107059f6eff9095b2.md",
       "readme_sha256": "fbc6e6e0b226d03b6047a5ff8fe6dc7916c82747378119a9906ae68872f581f3",
       "archive": "archives/wagnermontanini--securo-meu-pluggy--82453303a6aa5a9e324a4d9107059f6eff9095b2.tar.gz",
-      "archive_sha256": "0476402d71a17ada28b17730bb5503bb12fa274bf08840a3947c66d0b96cb79b"
+      "archive_sha256": "0476402d71a17ada28b17730bb5503bb12fa274bf08840a3947c66d0b96cb79b",
+      "release_notes": "release-notes/wagnermontanini--securo-meu-pluggy.json",
+      "release_notes_sha256": "840e9a2e61353925fdf093bef85acaadbe65cd7b4fc65c251530aca40bffed19"
     },
     {
       "id": "waterlilith0/securo-generic-fints",
@@ -1903,7 +1983,9 @@
       "readme": "readmes/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.md",
       "readme_sha256": "f7977c756f6078013d051cef42b7f182057b1880303314471fa3f3e67e236e49",
       "archive": "archives/waterlilith0--securo-generic-fints--a85a648c93f757652567ac9af977e262f2dd287b.tar.gz",
-      "archive_sha256": "a0ff17cf94e328d05e2d1ae2398d1278737ded16d74ec2f7a110c00b80d19f56"
+      "archive_sha256": "a0ff17cf94e328d05e2d1ae2398d1278737ded16d74ec2f7a110c00b80d19f56",
+      "release_notes": "release-notes/waterlilith0--securo-generic-fints.json",
+      "release_notes_sha256": "b2d9b89b4b0cb542be233d1a56c541a4acaa85d5384d22d0bd7feb52659a364b"
     }
   ]
 }

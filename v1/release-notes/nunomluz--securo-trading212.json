@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-11-21T18:27:09Z",
+  "notes": "First beta release.\n\nSyncs one Trading 212 Invest or Stocks ISA account per API key into Securo as a connected bank, read-only: cash balance, deposits, withdrawals, fees, interest, dividends, positions and the buys and sells behind them.\n\n- Needs Securo 0.20.0 or later with plugins enabled.\n- Create a Trading 212 API key with read-only permissions (account, portfolio, history, metadata).\n- Long histories take several hourly syncs to catch up; holdings appear once the trade history has caught up.\n- Beta: please report positions or gains that don't match Trading 212."
+ }
+]

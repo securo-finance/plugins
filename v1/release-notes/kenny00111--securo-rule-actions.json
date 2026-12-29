@@ -1,0 +1,20 @@
+[
+ {
+  "version": "0.5.1",
+  "release": "v0.5.1",
+  "published_at": "2026-12-01T22:08:13Z",
+  "notes": "Adds opt-in GUI-only named Group markers (e.g. [[securo-group:# Shared expenses]]) using Group name plus ID in the plugin form; fixes coexistence with legacy JSON transfer/Group routes. No automatic changes until enabled and dry-run disabled. Existing workspace restrictions remain. See CHANGELOG.md."
+ },
+ {
+  "version": "0.4.0",
+  "release": "v0.4.0",
+  "published_at": "2026-12-01T07:39:13Z",
+  "notes": "Adds opt-in account-name transfer markers such as [[securo-transfer:Cash Wallet]] directly from Securo rules, without JSON or UUID entry. Requires account_name_markers=true in the connection form. Dry-run remains the default. Also adds strict missing/duplicate/closed/synced/self-transfer guards and preserves existing configured routes. Full changelog: https://github.com/kenny00111/securo-rule-actions/blob/main/CHANGELOG.md"
+ },
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-11-30T18:45:05Z",
+  "notes": "Initial prototype supporting automated transfers and shared Group expenses through Securo rules, with configurable routes, bulk processing and dry-run safeguards."
+ }
+]

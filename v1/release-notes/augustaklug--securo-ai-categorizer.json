@@ -1,0 +1,14 @@
+[
+ {
+  "version": "0.4.0",
+  "release": "v0.4.0",
+  "published_at": "2026-12-03T19:41:13Z",
+  "notes": "## 0.4.0\n\n- Minimum confidence: an optional field, from 0 to 100. A category the model gives with less than that is not applied; the row is flagged with `[ai 60%?] \"Category\": reason` so you can apply it yourself. With a second model set, those rows go to it first. Empty keeps applying every guess.\n\n- \"Run now\" with the day's limit already spent shows an error saying so and when it starts again, instead of ending as a run that worked. The schedule's own runs stay quiet.\n\n## 0.3.0\n\n- Daily time: an optional field runs the routine once a day at the time you choose, instead of every hour.\n- An icon for the catalog, and the README in English and Portuguese.\n\n## 0.2.x\n\n- The best-fitting category is always applied, flagged with its confidence; when none fits, the note carries the name the model would create.\n- A category is found however the model wrote its name (another separator, \"e\" for \"&\", the \"(transfer)\" mark).\n- Interest, yield and dividends are treated as income, not as a transfer.\n- The second model respects the daily limit.\n\n## 0.1.x\n\n- First version: OpenRouter, OpenAI, Anthropic and Google Gemini, with a model you type and check against the provider's list."
+ },
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-12-03T16:46:56Z",
+  "notes": "## 0.3.0\n\n- Daily time: an optional field runs the routine once a day at the time you choose, instead of every hour.\n- An icon for the catalog, and the README in English and Portuguese.\n\n## 0.2.x\n\n- The best-fitting category is always applied, flagged with its confidence; when none fits, the note carries the name the model would create.\n- A category is found however the model wrote its name (another separator, \"e\" for \"&\", the \"(transfer)\" mark).\n- Interest, yield and dividends are treated as income, not as a transfer.\n- The second model respects the daily limit.\n\n## 0.1.x\n\n- First version: OpenRouter, OpenAI, Anthropic and Google Gemini, with a model you type and check against the provider's list."
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.1.1",
+  "release": "v0.1.1",
+  "published_at": "2026-12-25T04:55:09Z",
+  "notes": "First public release.\n\nBrings the accounts, cards, bills and transactions of a second person in the household into the same Securo workspace, read with that person's own free Meu Pluggy access. Read-only. Requires Securo 0.28.0 or later."
+ }
+]

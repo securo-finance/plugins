@@ -1,0 +1,62 @@
+[
+ {
+  "version": "0.3.4",
+  "release": "v0.3.4",
+  "published_at": "2026-12-14T08:18:20Z",
+  "notes": "## What's Changed\n* A security swapped for another (a new ISIN) is a sale and a buy at the old position's average price (0.3.4) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/21\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.3.3...v0.3.4"
+ },
+ {
+  "version": "0.3.3",
+  "release": "v0.3.3",
+  "published_at": "2026-12-06T09:03:31Z",
+  "notes": "## What's Changed\n* CLAUDE.md: check pytr for unknown layouts by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/15\n* A stock split or bonus shares is a buy of the units added at no cost (0.3.3) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/16\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.3.2...v0.3.3"
+ },
+ {
+  "version": "0.3.2",
+  "release": "v0.3.2",
+  "published_at": "2026-11-29T09:07:01Z",
+  "notes": "## What's Changed\n* Older round-up and savings-plan layouts (0.3.2) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/14\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.3.1...v0.3.2"
+ },
+ {
+  "version": "0.3.1",
+  "release": "v0.3.1",
+  "published_at": "2026-11-28T22:52:05Z",
+  "notes": "## What's Changed\n* A trade the plugin can't read names its detail's rows (0.3.1) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/13\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.3.0...v0.3.1"
+ },
+ {
+  "version": "0.3.0",
+  "release": "v0.3.0",
+  "published_at": "2026-11-28T22:29:42Z",
+  "notes": "## What's Changed\n* Require Securo 0.23.0 and declare a complete feed (0.3.0) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/12\n\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.2.3...v0.3.0"
+ },
+ {
+  "version": "0.2.3",
+  "release": "v0.2.3",
+  "published_at": "2026-11-24T07:26:21Z",
+  "notes": "## What's Changed\n* Dependencies: Bump actions/checkout from 4 to 7 by @dependabot[bot] in https://github.com/Marceltov/securo-trade-republic/pull/5\n* Dependencies: Bump actions/attest-build-provenance from 2 to 4 by @dependabot[bot] in https://github.com/Marceltov/securo-trade-republic/pull/4\n* Dependencies: Bump dependabot/fetch-metadata from 2 to 3 by @dependabot[bot] in https://github.com/Marceltov/securo-trade-republic/pull/3\n* Dependencies: Bump astral-sh/setup-uv from 6 to 7 by @dependabot[bot] in https://github.com/Marceltov/securo-trade-republic/pull/6\n* CodeQL through our own workflow, without the tests by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/7\n* CodeQL from the shared workflow by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/8\n* README current with Securo's releases; diagrams; Prettier (0.2.3) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/9\n\n## New Contributors\n* @dependabot[bot] made their first contribution in https://github.com/Marceltov/securo-trade-republic/pull/5\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.2.2...v0.2.3"
+ },
+ {
+  "version": "0.2.2",
+  "release": "v0.2.2",
+  "published_at": "2026-11-23T08:18:58Z",
+  "notes": "## What's Changed\n* Engineering conventions setup; one package; library logs silenced; German texts (0.2.2) by @Marceltov in https://github.com/Marceltov/securo-trade-republic/pull/2\n\n## New Contributors\n* @Marceltov made their first contribution in https://github.com/Marceltov/securo-trade-republic/pull/2\n\n**Full Changelog**: https://github.com/Marceltov/securo-trade-republic/compare/v0.2.1...v0.2.2"
+ },
+ {
+  "version": "0.2.1",
+  "release": "v0.2.1",
+  "published_at": "2026-11-22T07:51:56Z",
+  "notes": "## 0.2.1: fixes from the first real syncs\n\n- **0.2.0 failed every sync** on the document rows of older orders, whose detail is plain text. Fixed.\n- **Transfers in and free shares** are read from Trade Republic's activity log (read-only), so a position that came partly from another bank, or with free shares, adds up. A transfer carries no price: it becomes a buy on the day Trade Republic received it, priced from the position's average buy-in in Trade Republic, so the invested amount matches the app.\n- **Decimal points:** units written as `0.022` were read as thousands. Fixed.\n- **Sold-out positions** whose trades don't come to zero (a stock split Trade Republic doesn't list) come in without history instead of failing the sync. A held position that doesn't add up still fails, naming it.\n\nTested with a full sync against a real account before release."
+ },
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-11-21T20:46:24Z",
+  "notes": "- **Every buy and sale** of each depot position is reported to Securo with its execution date, units, price and fee: orders, savings plan runs, Saveback and round-ups. Cancelled and failed orders are not trades.\n- **Sold-out positions** come in closed, with their trades, so their history and final sale stay in Securo.\n- **Only Trade Republic's numbers.** No other market data source is used.\n- **Fails when the trades don't add up.** If a position's buys minus sales don't give its units in Trade Republic, the sync stops and names the position, rather than leaving a history that silently doesn't match (for example, a transfer of securities in, which this version doesn't map yet).\n- **Fast later syncs.** Trades already read are remembered in the connection's state; only new ones are read in detail. A first sync with a long history may need a second press of Sync to finish reading.\n\nSecuro shows a synced position's history from these trades once it can draw a holding from its provider's trades (securo-finance/securo#1753); until then the trades are stored in the position's ledger."
+ },
+ {
+  "version": "0.1.0",
+  "release": "v0.1.0",
+  "published_at": "2026-11-20T19:52:22Z",
+  "notes": "First release: cash account with timeline transactions (booked and pending), depot positions with current prices. Read-only; syncs only when you press Sync (a login lasts 24 hours and is confirmed in the Trade Republic app)."
+ }
+]

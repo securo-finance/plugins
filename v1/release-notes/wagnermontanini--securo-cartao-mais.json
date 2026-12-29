@@ -1,0 +1,8 @@
+[
+ {
+  "version": "0.2.0",
+  "release": "v0.2.0",
+  "published_at": "2026-12-25T04:55:18Z",
+  "notes": "First public release.\n\nImports the PDF statement of the Brazilian Cartão Mais (Credsystem): purchases, installments, payments and bills. A statement is only imported when its totals match to the cent. The file is read inside Securo, with no network access. Requires Securo 0.28.0 or later.\n\nTested with the statements of a single card. If yours is refused, open an issue with the error message, without attaching the statement."
+ }
+]
