@@ -35,6 +35,10 @@ from pathlib import Path
 TOPIC = "securo-plugin"
 MANIFEST_FILE = "securo-plugin.json"
 MAX_MANIFEST_BYTES = 2 << 20
+#: What an index entry may take from a manifest: Securo refuses an index over 4 MB.
+MAX_ENTRY_BYTES = 16 << 10
+#: As long as Securo accepts for `version`. Python refuses to read a number of thousands of digits.
+MAX_VERSION_LENGTH = 32
 MAX_README_BYTES = 256 << 10
 MAX_ARCHIVE_BYTES = 20 << 20
 MAX_ICON_BYTES = 64 << 10
@@ -56,6 +60,12 @@ class Invalid(Exception):
     """A plugin that can't be listed, and why."""
 
 
+def reason(exc: Exception) -> str:
+    """Why a plugin was skipped: an error nobody expected also says its kind."""
+    # Not its repr: a Unicode error's holds the whole text it failed on.
+    return str(exc) if isinstance(exc, Invalid) else f"{type(exc).__name__}: {exc}"
+
+
 class BadIcon(Exception):
     """An icon that can't be listed: the plugin still is, with Securo's generated badge."""
 
@@ -75,8 +85,10 @@ def sha256(body: bytes) -> str:
 def _text(value, field: str) -> dict[str, str]:
     if isinstance(value, str):
         return {"en": value}
-    if not isinstance(value, dict) or not isinstance(value.get("en"), str):
+    if not isinstance(value, dict) or "en" not in value or not all(isinstance(text, str) for text in value.values()):
         raise Invalid(f"{field} needs text or a locale map with `en`")
+    if bad := [locale for locale in value if not LOCALE_PATTERN.match(locale)]:
+        raise Invalid(f"{field} has {', '.join(bad)[:80]!r}, not a locale like `en` or `pt-BR`")
     return value
 
 
@@ -102,6 +114,20 @@ def _locales(manifest: dict) -> list[str]:
 WORKSPACE_TYPES = ["personal", "business"]
 
 
+def _listed(manifest: dict) -> dict:
+    """What the plugin's index entry takes from its manifest."""
+    return {
+        "name": manifest["name"],
+        "description": manifest["description"],
+        "version": manifest["version"],
+        "license": manifest["license"],
+        "min_securo_version": manifest["min_securo_version"],
+        "contributes": {kind: len(items) for kind, items in manifest["contributes"].items()},
+        "workspaces": manifest.get("workspaces", WORKSPACE_TYPES),
+        "locales": _locales(manifest),
+    }
+
+
 def check_manifest(body: bytes, *, plugin_id: str | None = None, repository: str | None = None) -> dict:
     """The manifest as JSON, if it's one this index can list."""
     if len(body) > MAX_MANIFEST_BYTES:
@@ -125,6 +151,8 @@ def check_manifest(body: bytes, *, plugin_id: str | None = None, repository: str
                            ("min_securo_version", VERSION_PATTERN), ("repository", REPOSITORY_PATTERN)):
         if not isinstance(manifest.get(field), str) or not pattern.match(manifest[field]):
             raise Invalid(f"`{field}` is missing or malformed")
+        if pattern is VERSION_PATTERN and len(manifest[field]) > MAX_VERSION_LENGTH:
+            raise Invalid(f"`{field}` is longer than {MAX_VERSION_LENGTH} characters")
     if not isinstance(manifest.get("license"), str) or not 2 <= len(manifest["license"]) <= 64:
         raise Invalid("`license` is missing")
     _text(manifest.get("name"), "name")
@@ -142,6 +170,9 @@ def check_manifest(body: bytes, *, plugin_id: str | None = None, repository: str
         raise Invalid(f"`id` is {manifest['id']}, expected {plugin_id}")
     if repository is not None and manifest["repository"].lower() != repository.lower():
         raise Invalid(f"`repository` is {manifest['repository']}, expected {repository}")
+    # Here and not when it's written: a release refused later would already have taken another's place.
+    if len(json.dumps(_listed(manifest), indent=2, ensure_ascii=False).encode()) > MAX_ENTRY_BYTES:
+        raise Invalid(f"its name, description and lists take more than {MAX_ENTRY_BYTES // 1024} KB of the index")
     return manifest
 
 
@@ -179,14 +210,7 @@ class Output:
             "commit": commit,
             "manifest": f"manifests/{stem}.json",
             "manifest_sha256": sha256(manifest_body),
-            "name": manifest["name"],
-            "description": manifest["description"],
-            "version": manifest["version"],
-            "license": manifest["license"],
-            "min_securo_version": manifest["min_securo_version"],
-            "contributes": {kind: len(items) for kind, items in manifest["contributes"].items()},
-            "workspaces": manifest.get("workspaces", WORKSPACE_TYPES),
-            "locales": _locales(manifest),
+            **_listed(manifest),
             "topics": topics or [],
             "stars": stars,
             "stars_7d": stars_7d,
@@ -346,19 +370,14 @@ def build_local(folders: list[Path], out: Output) -> int:
         try:
             body = (folder / MANIFEST_FILE).read_bytes()
             manifest = check_manifest(body)
-        except (OSError, Invalid) as exc:
-            print(f"✗ {folder}: {exc}", file=sys.stderr)
-            failed += 1
-            continue
-        readme = next((folder / n for n in README_NAMES if (folder / n).exists()), None)
-        icon = _read_icon(folder)
-        stamp = now()
-        archive = _archive_folder(folder) if "runtime" in manifest else None
-        try:
+            readme = next((folder / n for n in README_NAMES if (folder / n).exists()), None)
+            icon = _read_icon(folder)
+            stamp = now()
+            archive = _archive_folder(folder) if "runtime" in manifest else None
             out.add(manifest, body, readme.read_bytes() if readme else None, commit=_git_commit(folder),
                     release=f"v{manifest['version']}", archive=archive, icon=icon, added_at=stamp, updated_at=stamp)
-        except Invalid as exc:
-            print(f"✗ {folder}: {exc}", file=sys.stderr)
+        except Exception as exc:  # whatever is wrong with one plugin, the others are still listed
+            print(f"✗ {folder}: {reason(exc)}", file=sys.stderr)
             failed += 1
             continue
         print(f"✓ {manifest['id']} {manifest['version']}")
@@ -457,8 +476,8 @@ def _older_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest: d
     """
     try:
         releases = gh.json(f"/repos/{full}/releases?per_page={RELEASES_SEEN}")
-    except (urllib.error.URLError, ValueError) as exc:
-        print(f"! {full}: earlier releases left out ({exc})", file=sys.stderr)
+    except Exception as exc:
+        print(f"! {full}: earlier releases left out ({reason(exc)})", file=sys.stderr)
         return []
     candidates = []
     for release in releases if isinstance(releases, list) else []:
@@ -467,8 +486,8 @@ def _older_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest: d
             continue
         try:
             candidate = _manifest_at(gh, full, repo, urllib.parse.quote(tag, safe=""))[1]
-        except (Invalid, urllib.error.URLError, ValueError) as exc:
-            print(f"! {full} {tag}: left out ({exc})", file=sys.stderr)
+        except Exception as exc:
+            print(f"! {full} {tag}: left out ({reason(exc)})", file=sys.stderr)
             continue
         if version_tuple(candidate["version"]) < version_tuple(manifest["version"]) and not is_hidden(hidden, candidate, repo):
             candidates.append((release, candidate))
@@ -498,8 +517,8 @@ def _earlier_releases(gh: GitHub, full: str, repo: dict, candidates: list[tuple[
             if pinned in commits or pinned_manifest != candidate:
                 continue
             copies = _copies(gh, full, pinned, candidate)
-        except (Invalid, urllib.error.URLError, KeyError, ValueError, TypeError) as exc:
-            print(f"! {full} {release['tag_name']}: left out ({exc})", file=sys.stderr)
+        except Exception as exc:
+            print(f"! {full} {release['tag_name']}: left out ({reason(exc)})", file=sys.stderr)
             continue
         kept.append((release, pinned, body, candidate, *copies))
         floor = version_tuple(candidate["min_securo_version"])
@@ -568,8 +587,8 @@ def build_github(gh: GitHub, out: Output, state: dict,
             history = [h for h in history if h[0][:10] != iso(today)[:10]] + [[iso(today), stars]]
             seen[manifest["id"]] = {"added_at": iso(added_at), "stars": history}
             print(f"✓ {manifest['id']} {manifest['version']} ({tag})")
-        except (Invalid, urllib.error.URLError, KeyError, ValueError) as exc:
-            print(f"✗ {full}: {exc}", file=sys.stderr)
+        except Exception as exc:  # whatever is wrong with one plugin, the others are still listed
+            print(f"✗ {full}: {reason(exc)}", file=sys.stderr)
             failed += 1
             continue
         older = _older_releases(gh, full, repo, release, manifest, hidden)
@@ -578,8 +597,8 @@ def build_github(gh: GitHub, out: Output, state: dict,
             try:
                 out.add(candidate, body, readme, commit=pinned, release=earlier["tag_name"], archive=archive, icon=icon,
                         updated_at=_parse_time(earlier.get("published_at")) or today, **listing)
-            except Invalid as exc:
-                print(f"! {full} {earlier['tag_name']}: left out ({exc})", file=sys.stderr)
+            except Exception as exc:
+                print(f"! {full} {earlier['tag_name']}: left out ({reason(exc)})", file=sys.stderr)
                 continue
             print(f"✓ {candidate['id']} {candidate['version']} ({earlier['tag_name']}, for Securo {candidate['min_securo_version']})")
         out.add_release_notes(manifest["id"], _release_notes([(release, manifest), *older]))
@@ -619,6 +638,9 @@ def main() -> int:
     else:
         failed, hidden_count, state = build_github(GitHub(os.environ.get("GITHUB_TOKEN")), out, load_state(args.state),
                                                    load_hidden(os.environ.get(HIDDEN_ENV)))
+        if failed and not out.entries:  # GitHub is down, or this script is broken
+            print("No plugin could be read: the published index stays as it is.", file=sys.stderr)
+            return 1
         (out.v1 / "state.json").write_text(json.dumps(state, indent=1) + "\n")
         index = out.write(load_revoked(args.revoked))
     plugins = len({entry["id"] for entry in out.entries})
