@@ -256,6 +256,7 @@ class FakeIndexGitHub(FakeGitHub):
     @staticmethod
     def _release(r: dict) -> dict:
         return {"tag_name": r["tag"], "published_at": r.get("published_at"), "draft": r.get("draft", False),
+                "body": r.get("body"),
                 "prerelease": r.get("prerelease", False)}
 
     def json(self, url: str):
@@ -465,6 +466,78 @@ class EarlierReleases(unittest.TestCase):
         ], rules="acme")
         self.assertEqual(self.listed(entries), [("2.0.0", "0.21.0")])
         self.assertNotIn("v1.0.0", log)
+
+
+class ReleaseNotes(unittest.TestCase):
+    """What each release changed, for people with an older one installed (securo#2455)."""
+
+    def run_index(self, releases: list[dict], rules: str = "", **repo) -> tuple[list[dict], list[dict] | None, str]:
+        self.gh, out, log = FakeIndexGitHub({"maria/casa": {"releases": releases, **repo}}), \
+            build_index.Output(Path(tempfile.mkdtemp())), io.StringIO()
+        with contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+            failed, *_ = build_index.build_github(  # type: ignore[arg-type]
+                self.gh, out, {}, build_index.load_hidden(rules))
+        self.assertEqual(failed, 0, log.getvalue())
+        if "release_notes" not in out.entries[0]:
+            self.assertEqual([p.name for p in out.v1.rglob("release-notes/*")], [])
+            return out.entries, None, log.getvalue()
+        body = (out.v1 / out.entries[0]["release_notes"]).read_bytes()
+        self.assertEqual(hashlib.sha256(body).hexdigest(), out.entries[0]["release_notes_sha256"])
+        return out.entries, json.loads(body), log.getvalue()
+
+    def test_every_release_is_there_newest_first_even_one_with_no_entry_of_its_own(self):
+        entries, notes, _ = self.run_index([
+            _release("v0.6.0", "0.20.0", body="Adds rules.\r\n", published_at="2026-12-03T10:00:00Z"),
+            _release("v0.4.0", "0.20.0", body="Fixes a crash."), _release("v0.5.0", "0.20.0"),
+        ])
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["release_notes"], "release-notes/maria--casa.json")
+        self.assertEqual(notes, [
+            {"version": "0.6.0", "release": "v0.6.0", "published_at": "2026-12-03T10:00:00Z", "notes": "Adds rules."},
+            {"version": "0.5.0", "release": "v0.5.0", "published_at": None, "notes": ""},
+            {"version": "0.4.0", "release": "v0.4.0", "published_at": None, "notes": "Fixes a crash."},
+        ])
+
+    def test_every_entry_of_the_plugin_names_the_same_file(self):
+        entries, _, _ = self.run_index([_release("v2.0.0", "0.21.0", body="Two."), _release("v1.0.0", "0.20.0")])
+        self.assertEqual(len(entries), 2)
+        self.assertEqual(entries[0]["release_notes_sha256"], entries[1]["release_notes_sha256"])
+
+    def test_a_plugin_whose_releases_say_nothing_has_no_file(self):
+        _, notes, _ = self.run_index([_release("v2.0.0", "0.20.0", body="  \n"), _release("v1.0.0", "0.20.0")])
+        self.assertIsNone(notes)
+
+    def test_drafts_and_pre_releases_are_left_out(self):
+        _, notes, _ = self.run_index([
+            _release("v3.0.0", "0.20.0", body="Draft.", draft=True),
+            _release("v2.1.0", "0.20.0", body="Beta.", prerelease=True), _release("v2.0.0", "0.20.0", body="Two."),
+        ])
+        self.assertEqual([n["version"] for n in notes or []], ["2.0.0"])
+
+    def test_a_release_matching_the_hidden_list_is_left_out(self):
+        _, notes, _ = self.run_index([
+            _release("v2.0.0", "0.20.0", body="Two."),
+            {"tag": "v1.0.0", "body": "One.", "manifest": {"description": "Made by ACME"}},
+        ], rules="acme")
+        self.assertEqual([n["version"] for n in notes or []], ["2.0.0"])
+
+    def test_two_releases_with_one_version_are_there_once(self):
+        _, notes, _ = self.run_index([
+            _release("v2.0.0", "0.20.0", body="Two."),
+            {"tag": "v1.0.1", "body": "Again.", "manifest": {"version": "1.0.0"}}, _release("v1.0.0", "0.20.0", body="One."),
+        ])
+        self.assertEqual([(n["version"], n["notes"]) for n in notes or []], [("2.0.0", "Two."), ("1.0.0", "Again.")])
+
+    def test_the_oldest_are_dropped_when_the_file_is_too_large(self):
+        long = "x" * (build_index.MAX_NOTES_BYTES // 3)
+        _, notes, log = self.run_index([_release(f"v{n}.0.0", "0.20.0", body=long) for n in range(5, 0, -1)])
+        self.assertEqual([n["version"] for n in notes or []], ["5.0.0", "4.0.0"])
+        self.assertIn("3 oldest", log)
+
+    def test_the_notes_cost_no_api_call(self):
+        self.run_index([_release(f"v{n}.0.0", "0.20.0", body="Notes.") for n in range(9, 0, -1)])
+        api = [url for url in self.gh.asked if not url.startswith("https://raw.githubusercontent.com/")]
+        self.assertEqual(len(api), 4, api)  # latest, its commit, its README, the list of releases
 
 
 if __name__ == "__main__":

@@ -8,7 +8,8 @@ Two modes, one output:
 
 The output is `site/v1/index.json` plus a copy of each plugin's manifest,
 README and icon and, for plugins with code, of its source at the pinned
-commit, each named in the index with its sha256. Serve `site/` with any static
+commit, each named in the index with its sha256. In github mode, the notes of
+each plugin's releases are copied the same way. Serve `site/` with any static
 file server and point `PLUGINS_INDEX_URL` at `.../v1/index.json`.
 
 Only the standard library is used, so authors can run this as is (Python 3.11+).
@@ -37,6 +38,7 @@ MAX_MANIFEST_BYTES = 2 << 20
 MAX_README_BYTES = 256 << 10
 MAX_ARCHIVE_BYTES = 20 << 20
 MAX_ICON_BYTES = 64 << 10
+MAX_NOTES_BYTES = 256 << 10
 README_NAMES = ("README.md", "readme.md", "Readme.md")
 #: A plugin's icon, at the root of its repository like its README.
 ICON_NAMES = ("icon.png", "icon.webp")
@@ -215,6 +217,25 @@ class Output:
             entry |= {"archive": f"archives/{stem}.tar.gz", "archive_sha256": sha256(archive)}
         self.entries.append(entry)
         return entry
+
+    def add_release_notes(self, plugin_id: str, releases: list[dict]) -> None:
+        """What each release of the plugin changed, newest first: one file, named in each of its entries.
+
+        Over MAX_NOTES_BYTES the oldest releases are left out. No file when no release has notes."""
+        kept = list(releases)
+        while len(body := (json.dumps(kept, indent=1, ensure_ascii=False) + "\n").encode(errors="replace")) > MAX_NOTES_BYTES:
+            kept.pop()
+        if len(kept) < len(releases):
+            print(f"! {plugin_id}: the notes of its {len(releases) - len(kept)} oldest release(s) left out "
+                  f"(over {MAX_NOTES_BYTES // 1024} KB)", file=sys.stderr)
+        if not any(release["notes"] for release in kept):
+            return
+        path = f"release-notes/{plugin_id.replace('/', '--')}.json"
+        (self.v1 / "release-notes").mkdir(exist_ok=True)
+        (self.v1 / path).write_bytes(body)
+        for entry in self.entries:
+            if entry["id"] == plugin_id:
+                entry |= {"release_notes": path, "release_notes_sha256": sha256(body)}
 
     def write(self, revoked: dict[str, str], extra: dict | None = None) -> Path:
         for entry in self.entries:
@@ -427,16 +448,12 @@ def _copies(gh: GitHub, full: str, commit: str, manifest: dict) -> tuple[bytes |
     return readme, icon, archive
 
 
-def _earlier_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest: dict, commit: str,
-                      hidden: tuple[frozenset[str], tuple[str, ...]]) -> list[tuple]:
-    """Earlier releases an older Securo still needs, newest first, each with its copies.
+def _older_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest: dict,
+                    hidden: tuple[frozenset[str], tuple[str, ...]]) -> list[tuple[dict, dict]]:
+    """The repository's other published releases with an older version, newest first, each with its manifest.
 
-    Candidates are the repository's other published releases, read by tag from
-    raw.githubusercontent.com (no API quota) and ordered by version, not by date. Going
-    down from the latest, one is kept only when it needs an older Securo than the last
-    release kept: anywhere a newer one runs, it would be picked instead. Only a kept one
-    is resolved to its commit. One that can't be listed is left out on its own: the plugin
-    and its latest release stay.
+    Manifests are read by tag from raw.githubusercontent.com (no API quota), and releases are
+    ordered by version, not by date. One that can't be listed is left out on its own.
     """
     try:
         releases = gh.json(f"/repos/{full}/releases?per_page={RELEASES_SEEN}")
@@ -455,8 +472,18 @@ def _earlier_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest:
             continue
         if version_tuple(candidate["version"]) < version_tuple(manifest["version"]) and not is_hidden(hidden, candidate, repo):
             candidates.append((release, candidate))
-    candidates.sort(key=lambda item: version_tuple(item[1]["version"]), reverse=True)
+    return sorted(candidates, key=lambda item: version_tuple(item[1]["version"]), reverse=True)
 
+
+def _earlier_releases(gh: GitHub, full: str, repo: dict, candidates: list[tuple[dict, dict]], manifest: dict,
+                      commit: str) -> list[tuple]:
+    """Earlier releases an older Securo still needs, newest first, each with its copies.
+
+    Going down from the latest, one of the `candidates` is kept only when it needs an
+    older Securo than the last release kept: anywhere a newer one runs, it would be picked
+    instead. Only a kept one is resolved to its commit. One that can't be listed is left
+    out on its own: the plugin and its latest release stay.
+    """
     kept: list[tuple] = []
     floor, commits = version_tuple(manifest["min_securo_version"]), {commit}
     for release, candidate in candidates:
@@ -480,6 +507,19 @@ def _earlier_releases(gh: GitHub, full: str, repo: dict, latest: dict, manifest:
     return kept
 
 
+def _release_notes(releases: list[tuple[dict, dict]]) -> list[dict]:
+    """What each release says it changed (its GitHub description), one per version: the first listed."""
+    notes: dict[str, dict] = {}
+    for release, manifest in releases:
+        notes.setdefault(manifest["version"], {
+            "version": manifest["version"],
+            "release": release["tag_name"],
+            "published_at": release.get("published_at"),
+            "notes": (release.get("body") or "").strip(),
+        })
+    return list(notes.values())
+
+
 def _manifest_at(gh: GitHub, full: str, repo: dict, ref: str) -> tuple[bytes, dict]:
     body = gh.get(f"https://raw.githubusercontent.com/{full}/{ref}/{MANIFEST_FILE}", limit=MAX_MANIFEST_BYTES)
     return body, check_manifest(body, plugin_id=full.lower(), repository=repo["html_url"])
@@ -490,7 +530,8 @@ def build_github(gh: GitHub, out: Output, state: dict,
     """Lists every tagged repository at the commit of its latest release, but the hidden ones.
 
     Earlier releases an older Securo still needs are listed after it, each its own entry,
-    so an instance that can't run the latest is offered the newest release it can.
+    so an instance that can't run the latest is offered the newest release it can. The notes of
+    all its releases are copied too, so Securo can show what changed since the one installed.
 
     A hidden plugin leaves no trace in what is published: nothing of it is copied, the log doesn't
     name it and the state forgets it. Only the count is printed."""
@@ -531,8 +572,9 @@ def build_github(gh: GitHub, out: Output, state: dict,
             print(f"✗ {full}: {exc}", file=sys.stderr)
             failed += 1
             continue
+        older = _older_releases(gh, full, repo, release, manifest, hidden)
         for earlier, pinned, body, candidate, readme, icon, archive in _earlier_releases(
-                gh, full, repo, release, manifest, commit, hidden):
+                gh, full, repo, older, manifest, commit):
             try:
                 out.add(candidate, body, readme, commit=pinned, release=earlier["tag_name"], archive=archive, icon=icon,
                         updated_at=_parse_time(earlier.get("published_at")) or today, **listing)
@@ -540,6 +582,7 @@ def build_github(gh: GitHub, out: Output, state: dict,
                 print(f"! {full} {earlier['tag_name']}: left out ({exc})", file=sys.stderr)
                 continue
             print(f"✓ {candidate['id']} {candidate['version']} ({earlier['tag_name']}, for Securo {candidate['min_securo_version']})")
+        out.add_release_notes(manifest["id"], _release_notes([(release, manifest), *older]))
     return failed, skipped, seen
 
 
