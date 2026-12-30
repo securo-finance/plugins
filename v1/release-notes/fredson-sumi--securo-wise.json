@@ -1,5 +1,11 @@
 [
  {
+  "version": "0.6.0",
+  "release": "v0.6.0",
+  "published_at": "2026-12-30T19:29:15Z",
+  "notes": "**Needs Securo 0.30.0 or later.** An older Securo keeps being offered 0.5.0.\n\n- **Securo now tells you about payments that need review.** Some payments come in as a 0 row under Needs review, because Wise doesn't give enough detail to record the amount. They were easy to miss. Now each one raises a notification that opens the transaction:\n  - a payment Wise took from several balances, or money it returned to several, without saying how much for each;\n  - a send paid at least partly from outside Wise, when the payments Wise lists don't add up to it.\n- **You hear about each payment once.** A pending payment isn't mentioned until Wise completes it, and one that gets cancelled never is.\n- **Connecting an account doesn't fill the bell.** Payments more than 30 days old when you connect share one notification for each Wise profile, sent once its whole history is read. If more than 20 recent ones need review, the newest get their own and the rest share one.\n- **In English and Portuguese.** The notifications show no amounts, since Securo's privacy mode can't hide them there. To stop them, turn off **Payment to review** in Securo's notification preferences.\n- **If you're updating,** you'll hear about payments from about the last 30 days, including ones you've already dealt with. To find older ones, clear the date filter on Transactions and search for `#wise-needs-review`.\n\nTransaction descriptions, notes and amounts are the same as in 0.5.0. For anyone who wants to translate the notifications: the texts are now in `securo_wise/locales/`, one file per language."
+ },
+ {
   "version": "0.5.0",
   "release": "v0.5.0",
   "published_at": "2026-12-19T15:33:16Z",

@@ -1,0 +1,94 @@
+{
+  "id": "fredson-sumi/securo-ibkr",
+  "name": { "en": "Interactive Brokers", "pt-BR": "Interactive Brokers" },
+  "description": {
+    "en": "Syncs Interactive Brokers as a connected bank through an Activity Flex Query: cash balances, cash activity, positions and trades.",
+    "pt-BR": "Sincroniza a Interactive Brokers como um banco conectado por meio de uma Activity Flex Query: saldos em caixa, movimentações, posições e operações."
+  },
+  "version": "0.5.1",
+  "repository": "https://github.com/fredson-sumi/securo-ibkr",
+  "license": "MIT",
+  "min_securo_version": "0.30.0",
+  "runtime": { "entrypoint": "securo_ibkr.plugin:plugin" },
+  "network": [
+    {
+      "host": "ndcdyn.interactivebrokers.com",
+      "purpose": {
+        "en": "Asks IBKR's Flex Web Service to generate your Activity Flex statement.",
+        "pt-BR": "Pede ao Flex Web Service da IBKR que gere seu extrato Activity Flex."
+      }
+    },
+    {
+      "host": "gdcdyn.interactivebrokers.com",
+      "purpose": {
+        "en": "Downloads the generated Flex statement from IBKR.",
+        "pt-BR": "Baixa o extrato Flex gerado pela IBKR."
+      }
+    }
+  ],
+  "contributes": {
+    "integrations": [
+      {
+        "key": "flex",
+        "name": { "en": "IBKR Flex Query", "pt-BR": "IBKR Flex Query" },
+        "description": {
+          "en": "Use a Flex Web Service token and the ID of an Activity Flex Query with XML output.",
+          "pt-BR": "Use um token do Flex Web Service e o ID de uma Activity Flex Query com saída em XML."
+        },
+        "auth": "credentials",
+        "fields": [
+          { "key": "token", "label": { "en": "Flex Web Service token", "pt-BR": "Token do Flex Web Service" }, "secret": true },
+          {
+            "key": "token_expires",
+            "label": {
+              "en": "Token expiry date, as year-month-day (such as 2027-01-31), to be notified 14 days before",
+              "pt-BR": "Data de vencimento do token, como ano-mês-dia (por exemplo, 2027-01-31), para ser avisado 14 dias antes"
+            },
+            "required": false
+          },
+          { "key": "query_id", "label": { "en": "Activity Flex Query ID", "pt-BR": "ID da Activity Flex Query" } },
+          {
+            "key": "statement_timezone",
+            "label": {
+              "en": "Statement timezone: leave blank unless your account is with IBKR Japan (enter Asia/Tokyo) or IBKR Australia (enter Australia/Sydney)",
+              "pt-BR": "Fuso horário do extrato: deixe em branco, a menos que sua conta seja da IBKR Japão (digite Asia/Tokyo) ou da IBKR Austrália (digite Australia/Sydney)"
+            },
+            "required": false
+          }
+        ],
+        "sync_minutes": 60,
+        "provides": ["accounts", "transactions", "holdings", "trades"]
+      }
+    ],
+    "notifications": [
+      {
+        "key": "token-expiring",
+        "name": { "en": "Flex token about to expire", "pt-BR": "Token do Flex perto de vencer" },
+        "description": {
+          "en": "In the 14 days before the token expiry date you gave in the connection, or when that date looks wrong.",
+          "pt-BR": "Nos 14 dias antes da data de vencimento do token que você informou na conexão, ou quando essa data parece errada."
+        },
+        "mode": "condition"
+      },
+      {
+        "key": "query-to-fix",
+        "name": { "en": "Flex Query to fix", "pt-BR": "Flex Query para corrigir" },
+        "description": {
+          "en": "While your Flex Query leaves out something trades need, so they don't sync.",
+          "pt-BR": "Enquanto faltar na sua Flex Query algo necessário para sincronizar as operações."
+        },
+        "mode": "condition"
+      },
+      {
+        "key": "position-changed",
+        "name": { "en": "Position changed without a trade", "pt-BR": "Posição alterada sem operação" },
+        "description": {
+          "en": "When a split, a transfer, an expired option or the like changes a position, so its average price and gain may be wrong and later trades may not show.",
+          "pt-BR": "Quando um desdobramento, uma transferência, uma opção vencida ou algo parecido muda uma posição, e o preço médio e o ganho podem ficar errados e novas operações podem não aparecer."
+        },
+        "mode": "event"
+      }
+    ]
+  },
+  "logos": { "ibkr": "logos/ibkr.png" }
+}

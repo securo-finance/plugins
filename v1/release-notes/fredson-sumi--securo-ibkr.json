@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.5.1",
+  "release": "v0.5.1",
+  "published_at": "2026-12-30T20:20:26Z",
+  "notes": "**Needs Securo 0.30.0 or later.** An older Securo keeps being offered [v0.4.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.4.0).\n\nThe README's picture of the connection form now shows the **Token expiry date** and **Statement timezone** fields. The README also says where to edit a connection: open the plugin's page in Securo and click **Edit**.\n\nNothing changes in the plugin itself or in what a sync imports.\n\n**Coming from 0.4.0?** See [v0.5.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.5.0) for the new notifications, and add your token's expiry date so Securo can warn you before it runs out."
+ },
+ {
+  "version": "0.5.0",
+  "release": "v0.5.0",
+  "published_at": "2026-12-30T20:15:14Z",
+  "notes": "**Needs Securo 0.30.0 or later.** An older Securo keeps being offered [v0.4.0](https://github.com/fredson-sumi/securo-ibkr/releases/tag/v0.4.0).\n\n## ⚠️ Action needed: add your token's expiry date\n\nIBKR doesn't tell the plugin when your Flex token expires, so it can only warn you if you enter the date.\n\n1. In Securo, open the **Interactive Brokers** plugin and click **Edit** on your connection.\n2. Fill in **Token expiry date** as year-month-day, such as `2027-01-31`. Leave the other fields blank to keep them, token included.\n3. Save. Each time you replace the token, enter its new date too.\n\n## What's new\n\nSecuro now notifies you about things a sync used to leave out without saying so:\n\n- **Flex token about to expire**: from 14 days before the date you entered. It also tells you when that date looks wrong.\n- **Flex Query to fix**: some trades couldn't sync properly because your query has no Trades section, lists trades without the Execution option, or leaves out a field they need. It says what to change in IBKR.\n- **Position changed without a trade**: after a split, a transfer between brokers or an option that expired, for example. The position's average price and gain in Securo may be wrong, and its later trades may not show.\n\nThey come in English and Portuguese and show no amounts, since Securo's privacy mode can't hide them there. You can turn off each one in Securo's notification preferences.\n\n## Fixed\n\n- **Accounts with several models**: when more than one model holds the same instrument, each trade now goes to its own model's position. For this, select **Model** under both Open Positions and Trades in your Flex Query.\n- Currency conversions no longer come in as positions when your query leaves out Asset Class.\n\nTrades already in Securo stay as they are."
+ },
+ {
   "version": "0.4.0",
   "release": "v0.4.0",
   "published_at": "2026-12-14T00:05:08Z",

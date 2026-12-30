@@ -262,6 +262,53 @@
     {
       "id": "fredson-sumi/securo-ibkr",
       "repository": "https://github.com/fredson-sumi/securo-ibkr",
+      "release": "v0.5.1",
+      "commit": "2b98494347f363f5725abd6e03f1ea4c832f5609",
+      "manifest": "manifests/fredson-sumi--securo-ibkr--2b98494347f363f5725abd6e03f1ea4c832f5609.json",
+      "manifest_sha256": "3184a87b4fa5a7ee20308fe35c17e8c22667e81360c6f178589b4b9d203193fe",
+      "name": {
+        "en": "Interactive Brokers",
+        "pt-BR": "Interactive Brokers"
+      },
+      "description": {
+        "en": "Syncs Interactive Brokers as a connected bank through an Activity Flex Query: cash balances, cash activity, positions and trades.",
+        "pt-BR": "Sincroniza a Interactive Brokers como um banco conectado por meio de uma Activity Flex Query: saldos em caixa, movimentações, posições e operações."
+      },
+      "version": "0.5.1",
+      "license": "MIT",
+      "min_securo_version": "0.30.0",
+      "contributes": {
+        "integrations": 1,
+        "notifications": 3
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "ibkr",
+        "interactive-brokers",
+        "securo"
+      ],
+      "stars": 4,
+      "stars_7d": 0,
+      "added_at": "2026-12-25T18:43:09Z",
+      "updated_at": "2026-12-30T20:20:26Z",
+      "readme": "readmes/fredson-sumi--securo-ibkr--2b98494347f363f5725abd6e03f1ea4c832f5609.md",
+      "readme_sha256": "9b8672496a1fa1c4d064d29113e277d8e4120be9c9f96e0bc15af2f9641f9987",
+      "icon": "icons/e1ecd0771faa51861e9f62a260c5592ed53dd9c3a457aeba78dc7d4d66ecf61b.png",
+      "archive": "archives/fredson-sumi--securo-ibkr--2b98494347f363f5725abd6e03f1ea4c832f5609.tar.gz",
+      "archive_sha256": "f442f035b019d095e5b241ef47337bea50e25397d477ddbbdba2d60bd34b40f3",
+      "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
+      "release_notes_sha256": "b67780dd0e9f9e0384ae4e2928f139ed6e41215806bbe914354aa2ffb3c4b65d"
+    },
+    {
+      "id": "fredson-sumi/securo-ibkr",
+      "repository": "https://github.com/fredson-sumi/securo-ibkr",
       "release": "v0.4.0",
       "commit": "221064a48b81f1baae33033735ed9bb497eafeb6",
       "manifest": "manifests/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.json",
@@ -303,7 +350,7 @@
       "archive": "archives/fredson-sumi--securo-ibkr--221064a48b81f1baae33033735ed9bb497eafeb6.tar.gz",
       "archive_sha256": "4deee50e9a6d0440a0b9bdbff18831fcbae8072c0935025ddfaa41dc191251ec",
       "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
-      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
+      "release_notes_sha256": "b67780dd0e9f9e0384ae4e2928f139ed6e41215806bbe914354aa2ffb3c4b65d"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
@@ -349,7 +396,7 @@
       "archive": "archives/fredson-sumi--securo-ibkr--6322fcbbdd53e70fa32b57b4f4612cb2cdeddbb2.tar.gz",
       "archive_sha256": "1c848b81b474f7faec7342dc9487447fa83eea335e0fef84bb9a28492f261f33",
       "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
-      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
+      "release_notes_sha256": "b67780dd0e9f9e0384ae4e2928f139ed6e41215806bbe914354aa2ffb3c4b65d"
     },
     {
       "id": "fredson-sumi/securo-ibkr",
@@ -394,7 +441,56 @@
       "archive": "archives/fredson-sumi--securo-ibkr--fbe203c3753da95697d28aabb52e0d3b8d6000c7.tar.gz",
       "archive_sha256": "7bcf0d6ae244ff8d4f37b4253ab223c3dd2dc377bd1ca1efc8398291093b2e40",
       "release_notes": "release-notes/fredson-sumi--securo-ibkr.json",
-      "release_notes_sha256": "4955ada960ef97bf4ce4892a120517699d7f13f0f4443b30457583a0373a19b6"
+      "release_notes_sha256": "b67780dd0e9f9e0384ae4e2928f139ed6e41215806bbe914354aa2ffb3c4b65d"
+    },
+    {
+      "id": "fredson-sumi/securo-wise",
+      "repository": "https://github.com/fredson-sumi/securo-wise",
+      "release": "v0.6.0",
+      "commit": "41f1429ff7ca18ad357a6ad576b518a3aa4a5f22",
+      "manifest": "manifests/fredson-sumi--securo-wise--41f1429ff7ca18ad357a6ad576b518a3aa4a5f22.json",
+      "manifest_sha256": "d924a77ceddf9d1289dfdf2793a8a1914edaffb92bc7083e538b0ae2b6c4bc90",
+      "name": {
+        "en": "Wise",
+        "pt-BR": "Wise"
+      },
+      "description": {
+        "en": "Syncs Wise as a connected bank with a read-only API token: every currency balance of your personal and business profiles, and their activity.",
+        "pt-BR": "Sincroniza a Wise como um banco conectado com um token de API somente leitura: cada saldo em moeda dos seus perfis pessoal e empresarial, e suas movimentações."
+      },
+      "version": "0.6.0",
+      "license": "MIT",
+      "min_securo_version": "0.30.0",
+      "contributes": {
+        "integrations": 1,
+        "rules": 2,
+        "categories": 1,
+        "notifications": 1
+      },
+      "workspaces": [
+        "personal",
+        "business"
+      ],
+      "locales": [
+        "en",
+        "pt-BR"
+      ],
+      "topics": [
+        "securo",
+        "transferwise",
+        "wise"
+      ],
+      "stars": 4,
+      "stars_7d": 0,
+      "added_at": "2026-11-19T07:37:43Z",
+      "updated_at": "2026-12-30T19:29:15Z",
+      "readme": "readmes/fredson-sumi--securo-wise--41f1429ff7ca18ad357a6ad576b518a3aa4a5f22.md",
+      "readme_sha256": "f47b2b251e5fc08783a264654177d12dd4964ba2929656bd4a26c356ce62ec80",
+      "icon": "icons/3175cca573ca765adaaa9647a37255ca2017ab08e98777e379e8461af4319da5.png",
+      "archive": "archives/fredson-sumi--securo-wise--41f1429ff7ca18ad357a6ad576b518a3aa4a5f22.tar.gz",
+      "archive_sha256": "a6752697ca03e0e2999a42b57c938e8c504cb48ad1bc02af5cfa5eaf20a87ef4",
+      "release_notes": "release-notes/fredson-sumi--securo-wise.json",
+      "release_notes_sha256": "259794d61d0b72fd70d0d43938fc5b2fc6ba2db4f9961bb5042a565912b44b9e"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -442,7 +538,7 @@
       "archive": "archives/fredson-sumi--securo-wise--024124b6057cf8521ff195f6a9b88b74de1c2683.tar.gz",
       "archive_sha256": "0c20a5658e6401e1a5389d2b380a28a7e3f0b0f869aea76fc7c42515decd5682",
       "release_notes": "release-notes/fredson-sumi--securo-wise.json",
-      "release_notes_sha256": "d3e87b277192e10e632d115f04c07ab129eee064ab2d9d30287d764f512cd6ef"
+      "release_notes_sha256": "259794d61d0b72fd70d0d43938fc5b2fc6ba2db4f9961bb5042a565912b44b9e"
     },
     {
       "id": "fredson-sumi/securo-wise",
@@ -489,7 +585,7 @@
       "archive": "archives/fredson-sumi--securo-wise--10fa6a36bcff6bed00f031cb5aad3de9e130701b.tar.gz",
       "archive_sha256": "30ded030532e20280cb546b03fd3243e5b04b3e307ad0ded079165656ad3abd1",
       "release_notes": "release-notes/fredson-sumi--securo-wise.json",
-      "release_notes_sha256": "d3e87b277192e10e632d115f04c07ab129eee064ab2d9d30287d764f512cd6ef"
+      "release_notes_sha256": "259794d61d0b72fd70d0d43938fc5b2fc6ba2db4f9961bb5042a565912b44b9e"
     },
     {
       "id": "jschaufuss/securo-fixed-costs-report",
